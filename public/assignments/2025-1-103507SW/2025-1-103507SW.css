@@ -1,0 +1,77 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: rgba(240, 255, 255, 0.79);
+}
+
+header h1 {
+    color: #032b44;
+    padding: 20px;
+    border-bottom: 2px solid #032b44;
+}
+
+main {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    width: 90%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 20px;
+
+}
+
+.image {
+    width: 20%;
+    
+}
+
+img {
+    border-radius: 15px;
+}
+
+.data {
+    width: 70%;
+}
+
+.bio {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 10px 5px 10px rgba(0, 0, 0, 0.416);
+}
+
+.cv {
+    background-color: white;
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 20px;
+    box-shadow: 10px 5px 10px rgba(0, 0, 0, 0.416);
+}
+
+.bio h2 {
+    color: #032b44;
+    border-bottom: 2px solid #032b44;
+    margin-bottom: 15px;
+}
+.cv h2 {
+    color: #032b44;
+    border-bottom: 2px solid #032b44;
+    margin-bottom: 15px;
+}
+
+hr {
+    border: 1.6px solid #032b44;
+}
+
+.course {
+    margin-bottom: 10px;
+}
+.ahv {
+    margin-top: 10px;
+}

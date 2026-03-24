@@ -1,0 +1,205 @@
+/* ---------- RESET & BASE ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f1f7fe;   /* very light blue background — airy and minimal */
+  font-family: system-ui, -apple-system, 'Segoe UI', 'Helvetica Neue', sans-serif;
+  color: #142d44;
+  line-height: 1.5;
+}
+
+/* main container — feels like a full mini portfolio, not a cramped card */
+.portfolio-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 3rem 2rem;
+}
+
+/* ----- HERO / HEADER SECTION (no card style) ----- */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 2.5rem;
+  margin-bottom: 3rem;
+  border-bottom: 2px solid #d4e2f5;
+  padding-bottom: 2rem;
+}
+
+/* image area — clean, no heavy shadows, just presence */
+.profile-image {
+  flex-shrink: 0;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  overflow: hidden;
+  background: #ffffff;
+  border: 3px solid #bdd9ff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.02);
+}
+
+.profile-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.hero-text h1 {
+  font-size: 2.8rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #0a2f4d;
+  margin-bottom: 0.25rem;
+}
+
+.hero-tag {
+  font-size: 1rem;
+  color: #2c6e9e;
+  background: #e5f0ff;
+  display: inline-block;
+  padding: 0.2rem 1rem;
+  border-radius: 30px;
+  font-weight: 470;
+  margin-top: 0.3rem;
+}
+
+/* ----- INFO GRID — open, minimal, clean lines ----- */
+.info-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+  margin: 2rem 0 2rem 0;
+}
+
+.info-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  padding-bottom: 0.7rem;
+  border-bottom: 1px solid #e2edfc;
+}
+
+.info-label {
+  width: 140px;
+  font-weight: 540;
+  color: #1a5885;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.info-value {
+  flex: 1;
+  color: #1c405e;
+  font-size: 1rem;
+  font-weight: 460;
+  word-break: break-word;
+}
+
+/* matric number gets a subtle monospace style */
+.matric-highlight {
+  font-family: 'SF Mono', 'JetBrains Mono', monospace;
+  background: #eff6ff;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  display: inline-block;
+  font-size: 0.95rem;
+  letter-spacing: 0.2px;
+}
+
+/* academic details block (faculty, school, level) grouped elegantly */
+.accent-block {
+  background: #f9fcff;
+  padding: 1.3rem 1.6rem;
+  border-left: 4px solid #3a7eb6;
+  margin: 1.8rem 0 1.5rem 0;
+  border-radius: 16px;
+}
+
+.accent-block p {
+  margin: 0.3rem 0;
+  font-size: 0.95rem;
+  color: #1f4c73;
+}
+
+.accent-block strong {
+  font-weight: 600;
+  color: #0c3e60;
+}
+
+/* simple divider (minimal) */
+.divider-light {
+  height: 1px;
+  background: #dceafe;
+  margin: 1rem 0 1.2rem 0;
+}
+
+/* little description / statement — adds portfolio feel */
+.bio-statement {
+  margin-top: 1.2rem;
+  font-size: 0.95rem;
+  color: #2a577b;
+  line-height: 1.5;
+  background: transparent;
+  padding: 0.5rem 0;
+}
+
+/* footer minimal */
+.portfolio-footer {
+  margin-top: 2.8rem;
+  font-size: 0.7rem;
+  color: #8aadcf;
+  text-align: left;
+  border-top: 1px solid #e2edfc;
+  padding-top: 1.2rem;
+}
+
+/* simple hover on info-row for subtle interactivity */
+.info-row:hover {
+  background-color: #fafdff;
+  transition: 0.1s ease;
+}
+
+/* responsive: stack hero on mobile, keep everything airy */
+@media (max-width: 680px) {
+  .portfolio-container {
+    padding: 1.8rem 1.2rem;
+  }
+  .hero {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.2rem;
+  }
+  .hero-text h1 {
+    font-size: 2rem;
+  }
+  .info-label {
+    width: 100%;
+    margin-bottom: 4px;
+  }
+  .info-row {
+    flex-direction: column;
+    gap: 4px;
+  }
+  .accent-block {
+    padding: 1rem;
+  }
+}
+
+/* no gradients, no emojis, only blue variants + light background */
+a {
+  text-decoration: none;
+}
+
+img {
+  max-width: 100%;
+}
