@@ -8,7 +8,7 @@ export const students = [
   { id: 7, stuID: "UBT251107", firstName: "OKEZIE", lastName: "CHISOM", fullName: "OKEZIE CHISOM", matricNo: null, submitted: false, course: "Software Engineering", type: "Full Time" },
   { id: 8, stuID: "UBT251108", firstName: "ABDULRAHMAN", lastName: "ABI", fullName: "ABDULRAHMAN ABI", matricNo: null, submitted: false, course: "Software Engineering", type: "Full Time" },
   { id: 9, stuID: "UBT251109", firstName: "IMRAN", lastName: "AHMAD", fullName: "IMRAN AHMAD", matricNo: null, submitted: false, course: "Software Engineering", type: "Full Time" },
-  { id: 10, stuID: "UBT251110", firstName: "GANGUM", lastName: "SAMSUCCESS", fullName: "GANGUM SAMSUCCESS", matricNo: null, submitted: false, course: "Software Engineering", type: "Full Time" },
+  { id: 10, stuID: "UBT251110", firstName: "GANGUM", lastName: "SAMSUCCESS", fullName: "GANGUM SAMSUCCESS", matricNo: "2025-1-104456SW", submitted: true, course: "Software Engineering", type: "Full Time" },
   { id: 11, stuID: "UBT251111", firstName: "REX-OKETA", lastName: "ROY", fullName: "REX-OKETA ROY", matricNo: null, submitted: false, course: "Software Engineering", type: "Full Time" },
   { id: 12, stuID: "UBT251112", firstName: "TYUNGU", lastName: "SUGHNEN", fullName: "TYUNGU SUGHNEN", matricNo: null, submitted: false, course: "Software Engineering", type: "Full Time" },
   { id: 13, stuID: "UBT251113", firstName: "ILIYA", lastName: "MIRACLE", fullName: "ILIYA MIRACLE", matricNo: null, submitted: false, course: "Software Engineering", type: "Full Time" },
