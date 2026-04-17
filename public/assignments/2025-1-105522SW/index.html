@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+           
+            <img src="2025-1-105522SW.jpeg" alt="My Picture" class="profile-img">
+            
+            
+            <h1>Joseph Yetu Joshua</h1>
+            <p class="subtitle">100 Level Front-End Developer</p>
+        </header>
+
+        <div class="card">
+            <h2>Personal Information</h2>
+            
+            <div class="info-row">
+                <span class="info-label">Date of Birth:</span>
+                <span class="info-value">April 17, 2008</span>
+            </div>
+
+            <div class="info-row">
+                <span class="info-label">Matric Number:</span>
+                <!-- REPLACE: Your matric/trick number -->
+                <span class="info-value">2025/1/105522SW</span>
+            </div>
+
+            <div class="info-row">
+                <span class="info-label">Department:</span>
+                <span class="info-value">Software Enginering</span>
+            </div>
+
+            <div class="info-row">
+                <span class="info-label">School:</span>
+                <span class="info-value">Federal University of Technology, Minna</span>
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>About Me</h2>
+            
+            <p>
+                I am a 100 level student passionate about web development. 
+                I am currently learning HTML, CSS, and JavaScript to build 
+                responsive and user-friendly websites. I enjoy solving problems 
+                with code and I hope to become a full-stack developer.
+            </p>
+        </div>
+
+        <div class="card">
+            <h2>Skills</h2>
+            <p>HTML, CSS, Basic JavaScript, Problem Solving, Teamwork</p>
+        </div>
+
+        <footer>
+            <p>&copy; <span class="year"></span> My Portfolio. Built for Front-End Dev Assignment.</p>
+        </footer>
+    </div>
+
+    <script>
+    
+        document.querySelector('.year').textContent = new Date().getFullYear();
+        console.log("Portfolio loaded successfully!");
+    </script>
+</body>
+</html>

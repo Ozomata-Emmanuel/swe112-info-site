@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Abdulmajid's Webpage</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        display: flex;
+        background: #0f172a;
+        color: #e2e8f0;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        width: 280px;
+        height: 100vh;
+        background: #020617;
+        padding: 20px;
+        text-align: center;
+        border-right: 2px solid #1e293b;
+      }
+
+      .sidebar img {
+        width: 140px;
+        height: 140px;
+        border-radius: 50%;
+        border: 3px solid #38bdf8;
+        object-fit: cover;
+        margin-bottom: 10px;
+      }
+
+      .sidebar h2 {
+        margin: 10px 0;
+      }
+
+      .tag {
+        font-size: 14px;
+        color: #38bdf8;
+      }
+
+      input[type="file"] {
+        margin-top: 10px;
+        color: white;
+      }
+
+      /* Main content */
+      .main {
+        flex: 1;
+        padding: 30px;
+      }
+
+      .section {
+        background: #020617;
+        padding: 20px;
+        margin-bottom: 20px;
+        border-radius: 12px;
+        box-shadow: 0 0 10px rgba(56, 189, 248, 0.1);
+      }
+
+      .section h2 {
+        margin-bottom: 10px;
+        color: #38bdf8;
+        border-bottom: 1px solid #1e293b;
+        padding-bottom: 5px;
+      }
+
+      .section p,
+      li {
+        margin: 6px 0;
+        font-size: 15px;
+      }
+
+      ul {
+        margin-left: 20px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <img src="2025-1-103486SW.jpeg" alt="Profile picture" />
+
+      <h2>SALIHU ABDULMAJID</h2>
+      <p class="tag">Dedicated Web Developer</p>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main">
+      <div class="section">
+        <h2>BIO-DATA</h2>
+        <p>Matric number: 2025/1/103486SW</p>
+        <p>Student ID: UBT251168</p>
+        <p>State of origin: Kogi</p>
+        <p>L.G.A: Okene</p>
+        <p>Gender: Male</p>
+        <p>Email: abdulmajidsalihu22@gmail.com</p>
+        <p>Phone: +2347042342295</p>
+      </div>
+
+      <div class="section">
+        <h2>EDUCATION</h2>
+        <p>Primary: NDA Staff School, Kaduna</p>
+        <p>Secondary: NDA Staff Secondary School, Kaduna</p>
+        <p>University: Federal University of Technology, Minna</p>
+        <ul>
+          <li>Faculty: School of ICT</li>
+          <li>Department: Software Engineering</li>
+        </ul>
+      </div>
+
+      <div class="section">
+        <h2>ACHIEVEMENT</h2>
+        <p>Certificates: Primary, Secondary, WAEC, NECO, Graphic Design</p>
+      </div>
+    </div>
+
+    <script>
+      function loadImage(event) {
+        const image = document.getElementById("profilePic");
+        image.src = URL.createObjectURL(event.target.files[0]);
+      }
+    </script>
+  </body>
+</html>
