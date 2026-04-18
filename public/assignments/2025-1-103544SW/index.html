@@ -3,85 +3,191 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Me - Obaweiki Emmanuella</title>
+    <title>Emmanuella's Profile</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f6f9;
+        * {
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
         }
-        header {
-            background-color: #4CAF50;
-            color: white;
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            color: #333;
+            min-height: 100vh;
             padding: 20px;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        h1 {
             text-align: center;
+            color: #2575fc;
+            margin-bottom: 15px;
+            font-size: clamp(22px, 3vw, 32px);
         }
-        section {
-            padding: 20px;
-            margin: 20px;
-            background: white;
+
+        h2 {
+            text-align: center;
+            color: #2575fc;
+            margin-bottom: 10px;
+            font-size: 20px;
+        }
+
+        .profile-img-holder{
+            background-color: gray;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            width: 140px;
+            height: 140px;
+            margin: 15px auto;
+            border-radius: 100%;
+            border: 4px solid #164ba7a6;
+        }
+
+        .profile-img {
+            display: block;
+            width: 150%;
+            height: 150%;
+            object-fit: cover;
+        }
+
+        .section {
+            margin-top: 25px;
+            padding: 15px;
             border-radius: 10px;
-            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            background: #f9f9ff;
         }
+
+        .info p {
+            font-size: 15px;
+            line-height: 1.7;
+            margin: 6px 0;
+        }
+
+        .label {
+            font-weight: 600;
+            color: #6a11cb;
+        }
+
+        ul {
+            padding-left: 20px;
+            line-height: 1.8;
+        }
+
+        a {
+            color: #2575fc;
+            text-decoration: none;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
         footer {
             text-align: center;
-            padding: 10px;
-            background-color: #333;
-            color: white;
+            margin-top: 25px;
+            font-size: 13px;
+            color: #777;
         }
-        h2 {
-            color: #4CAF50;
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .container {
+                width: 95%;
+                padding: 18px;
+            }
+
+            .profile-img {
+                width: 120px;
+                height: 120px;
+            }
+
+            .section {
+                padding: 12px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 10px;
+            }
+
+            .container {
+                padding: 15px;
+            }
+
+            .info p {
+                font-size: 14px;
+            }
         }
     </style>
 </head>
 <body>
 
-<header>
-    <h1>Obaweiki Emmanuella</h1>
-    <p>Welcome to My Personal Webpage</p>
-</header>
+<div class="container">
+    <h1>My Personal Profile</h1>
 
-<section>
-    <h2>About Me</h2>
-    <p>Hello! My name is <strong>Obaweiki Emmanuella</strong>.</p>
-    <p>I am a student with a passion for learning and personal development.</p>
-</section>
+    <div class="profile-img-holder">
+        <img src="2025-1-103544SW.jpeg" alt="" class="profile-img">
+    </div>
 
-<section>
-    <h2>Academic Information</h2>
-    <p><strong>Matric Number:</strong> 2025/1/103544SW</p>
-    <p><strong>Department:</strong> Software engineering</p>
-    <p><strong>University:</strong> Federal University of Technology, Minna</p>
-</section>
+    <div class="section info">
+        <h2>Personal Information</h2>
+        <p><span class="label">Full Name:</span> Obaweiki Emmanuella</p>
+        <p><span class="label">Matric Number:</span> 2025/1/103544SW</p>
+        <p><span class="label">Email:</span> <a href="mailto:emmanuellaobaweiki@gmail.com">emmanuellaobaweiki@gmail.com</a></p>
+        <p><span class="label">Phone:</span> <a href="tel:08036008289">08036007289</a></p>
+        <p><span class="label">Date of Birth:</span> February 15</p>
+    </div>
 
-<section>
-    <h2>Skills</h2>
-    <ul>
-        <li>Communication</li>
-        <li>Problem Solving</li>
-        <li>Basic Computer Skills</li>
-    </ul>
-</section>
+    <div class="section">
+        <h2>Education</h2>
+        <p><span class="label">Primary School:</span> Wisdom International School</p>
+        <p><span class="label">Secondary School:</span> Bishop James Yisa Memorial School</p>
+        <p><span class="label">University:</span> Federal University of Technology, Minna</p>
+        <p><span class="label">Department:</span> Software Engineering (SICT)</p>
+        <p><span class="label">Level:</span> 100 Level</p>
+    </div>
 
-<section>
-    <h2>Hobbies</h2>
-    <ul>
-        <li>Reading</li>
-        <li>Listening to music</li>
-        <li>Learning new things</li>
-    </ul>
-</section>
+    <div class="section">
+        <h2>About Me</h2>
+        <p>
+            I am a young aspiring software engineer with a strong passion for technology 
+            and innovation. I enjoy learning new skills, solving problems, and building 
+            creative solutions using code. My goal is to become a highly skilled software 
+            engineer who contributes positively to the tech industry.
+        </p>
+    </div>
 
-<section>
-    <h2>contact</h2>
-    <p>Email: emmanuellaobaweiki@gmail.com</p>
-    <p>Phone: 08036007289</p>
-</section>
+    <div class="section">
+        <h2>Hobbies & Interests</h2>
+        <ul>
+            <li>Watching movies</li>
+            <li>Listening to music</li>
+            <li>Exploring technology</li>
+            <li>Learning new programming skills</li>
+        </ul>
+    </div>
 
-<footer>
-    <p>&copy; 2026 Obaweiki Emmanuella. All rights reserved.</p>
-</footer>
+    <footer>
+        <p>© 2026 Obaweiki Emmanuella | Future Software Engineer</p>
+    </footer>
+</div>
 
 </body>
 </html>
