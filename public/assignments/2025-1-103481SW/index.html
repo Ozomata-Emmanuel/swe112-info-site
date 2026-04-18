@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AUTA's Profile</title>
+
+  <!-- Google Fonts -->
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Source+Serif+4:ital,wght@0,300;0,400;0,600;1,300&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── MAIN CONTENT ── -->
+  <main>
+
+    <!-- Page Title -->
+    <div class="page-title-band">
+      <h2>AUTA JOTHAM's Profile</h2>
+    </div>
+
+    <!-- Top Grid: Avatar + Biodata -->
+    <div class="profile-grid">
+
+      <!-- Avatar Card -->
+      <div class="avatar-card">
+        <img src="my_image.jpeg" alt="My photo">
+        <div class="avatar-status">Student · <span>Active</span></div>
+      </div>
+
+      <!-- Biodata Card -->
+      <div class="card">
+        <div class="card-header">
+          <h3>Biodata</h3>
+        </div>
+        <div class="card-body">
+          <table class="bio-table">
+            <tr>
+              <td class="label">Name</td>
+              <td class="colon">:</td>
+              <td class="value" id="bio-name">AUTA JOTHAM SUI-DARR</td>
+            </tr>
+            <tr>
+              <td class="label">DOB</td>
+              <td class="colon">:</td>
+              <td class="value" id="bio-dob">25th MARCH 2009</td>
+            </tr>
+            <tr>
+              <td class="label">Matric</td>
+              <td class="colon">:</td>
+              <td class="value" id="bio-matric">
+                <p >2025/1/103481SW</p>
+              </td>
+            </tr>
+            <tr>
+              <td class="label">Email</td>
+              <td class="colon">:</td>
+              <td class="value">
+                <p id="bio-email">jothamauta76@gmail.com</p>
+              </td>
+            </tr>
+            <tr>
+              <td class="label">Phone</td>
+              <td class="colon">:</td>
+              <td class="value" id="bio-phone">+234 8067612441</td>
+            </tr>
+          </table>
+        </div>
+      </div>
+
+    </div><!-- /.profile-grid -->
+
+    <!-- CV / Schools Attended Card -->
+    <div class="card">
+      <div class="card-header">
+        <h3>CV / Schools Attended</h3>
+      </div>
+      <div class="card-body">
+
+        <!-- School List -->
+        <div id="school-list">
+          <div class="school-row">
+            <span class="school-badge">High School</span>
+            <div class="school-info">
+              <div class="school-name">BAPTIST MODEL HIGH SCHOOL, JOS</div>
+              <div class="school-detail">Graduated · 2025</div>
+            </div>
+          </div>
+          <div class="school-row">
+            <span class="school-badge">College</span>
+            <div class="school-info">
+              <div class="school-name">FEDERAL UNIVERSITY OF TECHNOLOGY MINNA</div>
+              <div class="school-detail">Software Engineering · Expected 2029</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Achievements -->
+        <div class="achievements-section">
+          <div class="achievements-label">Achievements</div>
+          <div class="achievement-chips" id="achievements-list">
+            <span class="chip add-chip" onclick="openModal('achievement')">+ Add</span>
+          </div>
+        </div>
+
+      </div>
+    </div><!-- /.card -->
+
+  </main>
+
+  <!-- ── MODAL: Add Achievement ── -->
+  <div class="modal-overlay" id="modal-achievement">
+    <div class="modal">
+      <div class="modal-header">
+        <h4>Add Achievement</h4>
+        <button class="modal-close" onclick="closeModal('achievement')">×</button>
+      </div>
+      <div class="modal-body">
+        <input type="text" id="edit-achievement" placeholder="e.g. Best Graduation Project 2025" />
+        <div class="btn-row">
+          <button class="btn btn-secondary" onclick="closeModal('achievement')">Cancel</button>
+          <button class="btn btn-primary"   onclick="saveAchievement()">Add</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- JavaScript — loaded at end of body for best performance -->
+  <script src="script.js"></script>
+
+</body>
+</html>

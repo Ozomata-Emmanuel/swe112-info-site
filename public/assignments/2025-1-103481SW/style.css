@@ -1,0 +1,469 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ── CSS VARIABLES ── */
+:root {
+  --navy:        #1a2744;
+  --navy-mid:    #2c3e6b;
+  --gold:        #b8973a;
+  --gold-light:  #d4af5a;
+  --cream:       #f7f4ef;
+  --cream-dark:  #ede8e0;
+  --text:        #2a2a2a;
+  --text-muted:  #6b6b6b;
+  --white:       #ffffff;
+  --card-shadow: 0 2px 20px rgba(26, 39, 68, 0.08);
+  --radius:      12px;
+}
+
+/* ── BASE ── */
+body {
+  font-family: 'Source Serif 4', Georgia, serif;
+  background: var(--cream);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+
+/* ── MAIN LAYOUT ── */
+main {
+  max-width: 960px;
+  margin: 2rem auto;
+  padding: 0 1.25rem 3rem;
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* ── PAGE TITLE BAND ── */
+.page-title-band {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid var(--navy);
+}
+
+.page-title-band h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.45rem;
+  color: var(--navy);
+  letter-spacing: 0.01em;
+}
+
+.page-title-band .accent-dot {
+  width: 8px;
+  height: 8px;
+  background: var(--gold);
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ── TWO-COLUMN GRID ── */
+.profile-grid {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+/* ── AVATAR CARD ── */
+.avatar-card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--card-shadow);
+  overflow: hidden;
+  border: 1px solid var(--cream-dark);
+  position: relative;
+}
+
+.avatar-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  display: block;
+  background: #e8e4dc;
+}
+
+.avatar-card .avatar-placeholder {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  background: linear-gradient(135deg, #e8e4dc 0%, #d5cfc4 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 4rem;
+}
+
+.avatar-status {
+  padding: 0.75rem 1rem;
+  background: var(--navy);
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 0.7rem;
+  text-align: center;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.avatar-status span {
+  color: var(--gold-light);
+}
+
+/* ── CARD BASE ── */
+.card {
+  background: var(--white);
+  border-radius: var(--radius);
+  box-shadow: var(--card-shadow);
+  border: 1px solid var(--cream-dark);
+  overflow: hidden;
+}
+
+.card-header {
+  padding: 1.1rem 1.5rem 0.9rem;
+  border-bottom: 2px solid var(--navy);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.card-header h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  color: var(--navy);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.card-header .icon {
+  font-size: 1rem;
+}
+
+.card-body {
+  padding: 1.25rem 1.5rem;
+}
+
+/* ── BIODATA TABLE ── */
+.bio-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.bio-table tr {
+  border-bottom: 1px solid var(--cream-dark);
+  transition: background 0.15s;
+}
+
+.bio-table tr:last-child {
+  border-bottom: none;
+}
+
+.bio-table tr:hover {
+  background: var(--cream);
+}
+
+.bio-table td {
+  padding: 0.65rem 0.5rem;
+  font-size: 0.92rem;
+  vertical-align: middle;
+}
+
+.bio-table .label {
+  color: var(--text-muted);
+  font-weight: 300;
+  font-style: italic;
+  width: 90px;
+  white-space: nowrap;
+}
+
+.bio-table .colon {
+  color: var(--text-muted);
+  padding: 0 0.3rem;
+  width: 10px;
+}
+
+.bio-table .value {
+  color: var(--text);
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.bio-table .value a {
+  color: var(--navy-mid);
+  text-decoration: none;
+  border-bottom: 1px dotted var(--gold);
+}
+
+.bio-table .value a:hover {
+  color: var(--gold);
+}
+
+/* ── CV / SCHOOLS ── */
+.school-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0.8rem 0;
+  border-bottom: 1px solid var(--cream-dark);
+}
+
+.school-row:last-child {
+  border-bottom: none;
+}
+
+.school-badge {
+  background: var(--navy);
+  color: var(--gold-light);
+  font-size: 0.65rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 0.25rem 0.55rem;
+  border-radius: 4px;
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-top: 0.1rem;
+}
+
+.school-info .school-name {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: var(--navy);
+}
+
+.school-info .school-detail {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  font-style: italic;
+  margin-top: 0.15rem;
+}
+
+/* ── ACHIEVEMENTS ── */
+.achievements-section {
+  margin-top: 1.25rem;
+}
+
+.achievements-label {
+  font-family: 'Playfair Display', serif;
+  font-size: 0.88rem;
+  color: var(--navy);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.achievements-label::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--cream-dark);
+}
+
+.achievement-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.chip {
+  padding: 0.3rem 0.75rem;
+  border: 1.5px solid var(--navy-mid);
+  border-radius: 999px;
+  font-size: 0.78rem;
+  color: var(--navy-mid);
+  cursor: default;
+  transition: all 0.2s;
+  font-style: italic;
+}
+
+.chip:hover {
+  background: var(--navy);
+  color: var(--gold-light);
+  border-color: var(--navy);
+}
+
+.chip.add-chip {
+  border-style: dashed;
+  border-color: var(--gold);
+  color: var(--gold);
+  cursor: pointer;
+  font-style: normal;
+}
+
+.chip.add-chip:hover {
+  background: var(--gold);
+  color: var(--white);
+  border-style: solid;
+}
+
+
+/* ── MODAL ── */
+.modal-overlay {
+  display: none;
+  position: fixed;
+  inset: 0;
+  background: rgba(26, 39, 68, 0.55);
+  backdrop-filter: blur(4px);
+  z-index: 200;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.modal-overlay.open {
+  display: flex;
+}
+
+.modal {
+  background: var(--white);
+  border-radius: var(--radius);
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  animation: modalIn 0.25s ease;
+}
+
+@keyframes modalIn {
+  from { transform: translateY(20px); opacity: 0; }
+  to   { transform: translateY(0);    opacity: 1; }
+}
+
+.modal-header {
+  background: var(--navy);
+  color: var(--white);
+  padding: 1rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.modal-header h4 {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  color: var(--gold-light);
+}
+
+.modal-close {
+  background: none;
+  border: none;
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 1.4rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.modal-close:hover {
+  color: var(--white);
+}
+
+.modal-body {
+  padding: 1.25rem;
+}
+
+.modal-body input {
+  width: 100%;
+  padding: 0.6rem 0.9rem;
+  border: 1.5px solid var(--cream-dark);
+  border-radius: 6px;
+  font-family: 'Source Serif 4', serif;
+  font-size: 0.9rem;
+  margin-bottom: 0.75rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.modal-body input:focus {
+  border-color: var(--navy);
+}
+
+.modal-body .btn-row {
+  display: flex;
+  gap: 0.6rem;
+  justify-content: flex-end;
+}
+
+/* ── BUTTONS ── */
+.btn {
+  padding: 0.5rem 1.1rem;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  font-family: 'Source Serif 4', serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.18s;
+}
+
+.btn-primary {
+  background: var(--navy);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--navy-mid);
+}
+
+.btn-secondary {
+  background: var(--cream);
+  color: var(--text);
+}
+
+.btn-secondary:hover {
+  background: var(--cream-dark);
+}
+
+/* ── RESPONSIVE ── */
+@media (max-width: 640px) {
+  main {
+    margin: 1rem auto;
+    padding: 0 0.85rem 2rem;
+    gap: 1rem;
+  }
+
+  .profile-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .avatar-card {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    border-radius: var(--radius);
+    overflow: hidden;
+  }
+
+  .avatar-card .avatar-placeholder {
+    aspect-ratio: auto;
+    min-height: 120px;
+  }
+
+  .avatar-status {
+    grid-column: 1 / -1;
+    padding: 0.5rem;
+  }
+
+  .page-title-band h2 {
+    font-size: 1.15rem;
+  }
+
+  .card-body {
+    padding: 1rem;
+  }
+
+  .card-header {
+    padding: 0.9rem 1rem 0.75rem;
+  }
+
+  .bio-table .label {
+    width: 70px;
+    font-size: 0.82rem;
+  }
+
+  .bio-table .value {
+    font-size: 0.85rem;
+  }
+}
