@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ILIYA MIRACLE BWEHALI</title>
+
+    <!-- Mobile Friendly -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            background: #f9fafb;
+            scroll-behavior: smooth;
+        }
+
+        /* NAVBAR */
+        nav {
+            background: #1e3a8a;
+            padding: 15px;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        /* HEADER */
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: linear-gradient(to right, #1e3a8a, #3b82f6);
+            color: white;
+        }
+
+        /* SECTIONS */
+        section {
+            padding: 20px;
+        }
+
+        /* CARDS */
+        .card {
+            background: white;
+            padding: 20px;
+            margin: 15px auto;
+            max-width: 600px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        /* HOVER ANIMATION */
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+        .profile {
+            width: 200px;
+            border-radius: 50%;
+            margin-top: 15px;
+            border: 3px solid white;
+            height: 200px;
+            object-fit: cover;
+        }
+        #popup {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+}
+
+#popup img {
+    width: 80%;
+    max-width: 400px;
+    border-radius: 10px;
+}
+        /* BUTTON */
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #3b82f6;
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: #2563eb;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<!-- HEADER -->
+<header>
+    <h1>ILIYA MIRACLE</h1>
+   <a href="image.html">
+    <img src="IMG-20260216-WA0076.jpg" class="profile">
+</a>
+
+<div id="popup" onclick="closeImage()">
+    <img src="IMG-20260216-WA0076.jpg">
+</div>
+    <p>Student | Developer</p>
+    <p>Matric No. : 2025/1/104729SW</p>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+    <div class="card">
+        <h2>About Me</h2>
+        <p>D.O.B: 13/01</p>
+        <p>Schools Attended
+        <li>Primary: Peniel School</li>
+        <li>Secondary School: Faith Academy,Goshen</li>
+        <li>University: Federal University of Technology,Minna </li></p>
+        <p>State of Origin: Plateau</p>   
+        <p>Place of Birth: Asokoro,Abuja</p>
+        <p>~I am a passionate student learning web development and programming~</p>
+    </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+    <div class="card">
+        <h2>Skills</h2>
+        <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+</ul>
+    </div>
+</section>
+<section id="projects">
+    <div class="card">
+        <h2>Projects</h2>
+        <p>Personal Website</p>
+        <p>Cat Photo App</p>
+        <p>More coming soon...</p>
+    </div>
+</section>
+<!-- CONTACT -->
+<section id="contact">
+    <div class="card">
+        <h2>Contact</h2>
+        <p>Email: iliyambubt251113@st.futminna.edu.ng</p>
+        <p>Mobile No. : 07035598940</p>
+        <a href="#" class="btn">Message Me</a>
+    </div>
+</section>
+</body>
+</html>
