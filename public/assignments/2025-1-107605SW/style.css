@@ -1,0 +1,66 @@
+
+        body{
+          background: whitesmoke;
+          border: 10px solid black;
+          border-radius: 40px;
+          padding: 30px;
+          m
+        }
+          h1{
+            color: black;
+            font-size: 50px;
+            font-weight: bolder;
+            text-align: center;
+          }
+          h2{
+            font-weight: bolder;
+          }
+          img{
+            width: 400px;
+            border-radius: 20px;
+            display: flex;
+            padding: 4px;
+            height:765px;
+            object-fit: cover;
+            border: 5px solid black;
+            
+           }
+           .biodata{
+             background: white;
+             padding: 20px;
+             border-radius:20px;
+             margin-right: auto;
+             margin-left: 50px;
+             margin-top: 5px;
+             border: 5px solid black;
+           }
+           .school{
+             background: White;
+             padding: 20px;
+             border-radius: 20px;
+             margin-right: auto;
+             margin-left: 50px;
+             margin-top: 10px;
+             border:5px solid black;
+           }
+           hr{
+             background:red;
+             height: 3px;
+           }
+           .container{
+            margin-inline:10px;
+            display: flex;
+             }
+            .card{
+              width: 100%;
+            }
+           p{
+             font-size: 24px;
+             font-style: italic;
+           }
+           #class{
+             background: blue;
+             font-weight: bolder;
+             padding: 4px;
+           }
+    

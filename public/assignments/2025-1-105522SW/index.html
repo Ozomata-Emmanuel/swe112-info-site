@@ -1,72 +1,144 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio</title>
-    <link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Joe</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style></style>
 </head>
 <body>
+  <nav class="navbar">
+    <div class="nav-brand">SWE112</div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#profile">Profile</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="home" class="section hero">
     <div class="container">
-        <header>
-           
-            <img src="2025-1-105522SW.jpeg" alt="My Picture" class="profile-img">
-            
-            
-            <h1>Joseph Yetu Joshua</h1>
-            <p class="subtitle">100 Level Front-End Developer</p>
-        </header>
-
-        <div class="card">
-            <h2>Personal Information</h2>
-            
-            <div class="info-row">
-                <span class="info-label">Date of Birth:</span>
-                <span class="info-value">April 17, 2008</span>
-            </div>
-
-            <div class="info-row">
-                <span class="info-label">Matric Number:</span>
-                <!-- REPLACE: Your matric/trick number -->
-                <span class="info-value">2025/1/105522SW</span>
-            </div>
-
-            <div class="info-row">
-                <span class="info-label">Department:</span>
-                <span class="info-value">Software Enginering</span>
-            </div>
-
-            <div class="info-row">
-                <span class="info-label">School:</span>
-                <span class="info-value">Federal University of Technology, Minna</span>
-            </div>
+      <div class="hero-grid">
+        <div class="hero-text">
+          <span class="eyebrow">Hello, I'm</span>
+          <h1>JOSEPH YETU JOSHUA </h1>
+          <p class="role">Frontend Developer</p>
+          <p class="tagline">Building clean, responsive web experiences with modern HTML & CSS. Passionate about UI design and user-focused development.</p>
         </div>
-
-        <div class="card">
-            <h2>About Me</h2>
-            
-            <p>
-                I am a 100 level student passionate about web development. 
-                I am currently learning HTML, CSS, and JavaScript to build 
-                responsive and user-friendly websites. I enjoy solving problems 
-                with code and I hope to become a full-stack developer.
-            </p>
+        <div class="hero-image">
+          <img src="imgg.jpeg" alt="My Picture" class="profile-pic">
         </div>
-
-        <div class="card">
-            <h2>Skills</h2>
-            <p>HTML, CSS, Basic JavaScript, Problem Solving, Teamwork</p>
-        </div>
-
-        <footer>
-            <p>&copy; <span class="year"></span> My Portfolio. Built for Front-End Dev Assignment.</p>
-        </footer>
+      </div>
+      <div class="hero-cta">
+        <a href="#profile" class="btn-primary">View Profile</a>
+        <a href="#contact" class="btn-secondary">Contact Me</a>
+      </div>
     </div>
+  </section>
 
-    <script>
-    
-        document.querySelector('.year').textContent = new Date().getFullYear();
-        console.log("Portfolio loaded successfully!");
-    </script>
+  <section id="profile" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">01</span>
+        <h2>Profile Details</h2>
+      </div>
+      <div class="list-wrap">
+        <div class="list-item">
+          <span class="label">Full Name</span>
+          <p>Joseph Yetu Joshua</p>
+        </div>
+        <div class="list-item">
+          <span class="label">Matric Number</span>
+          <p>2025/1/105522SW</p>
+        </div>
+        <div class="list-item">
+          <span class="label">Email Address</span>
+          <p>josephyetujoshua@gmail.com</p>
+        </div>
+        <div class="list-item">
+          <span class="label">Phone Number</span>
+          <p>07073663458</p>
+        </div>
+        <div class="list-item">
+          <span class="label">Date of Birth</span>
+          <p>17/4/2008</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">02</span>
+        <h2>About & Skills</h2>
+      </div>
+      <div class="card-grid">
+        <div class="info-card">
+          <h3>About Me</h3>
+          <p> I'm a Software Engineering student at FUTM focused on frontend development. I love turning designs into functional, aesthetic websites.</p>
+        </div>
+        <div class="info-card">
+          <h3>Core Skills</h3>
+          <p>HTML5, CSS3, Responsive Design, UI Design</p>
+        </div>
+        <div class="info-card">
+          <h3>Career Goal</h3>
+          <p>To become a top frontend engineer building products people love.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">03</span>
+        <h2>Education</h2>
+      </div>
+      <div class="list-wrap">
+        <div class="list-item">
+          <h3>Federal University of Technology, Minna</h3>
+          <p class="sub">B.Tech Software Engineering — In Progress</p>
+        </div>
+        <div class="list-item">
+          <h3>Nsp Staff School</h3>
+          <p class="sub">Secondary School Certificate</p>
+        </div>
+        <div class="list-item">
+          <h3>Frontend Dev Freecodecamp</h3>
+          <p class="sub">Additional Certification</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-num">04</span>
+        <h2>Additional Information</h2>
+      </div>
+      <div class="list-wrap">
+        <div class="list-item">
+          <span class="label">Availability</span>
+          <p>Open to internships and projects</p>
+        </div>
+        <div class="list-item">
+          <span class="label">Location</span>
+          <p>Minna, Nigeria</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>FUTM-SWE112 HTML/CSS Assignment — April 2026</p>
+  </footer>
 </body>
 </html>
+

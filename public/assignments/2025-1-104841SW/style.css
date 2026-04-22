@@ -1,0 +1,321 @@
+/* ─── Design Tokens ─────────────────────────────────── */
+:root {
+  --clr-deep: #2d1b69; /* deep indigo-purple */
+  --clr-mid: #7b5ea7; /* mid lavender-purple */
+  --clr-bloom: #c9b8e8; /* soft lilac bloom */
+  --clr-surface: #f7f4fd;
+  --clr-white: #ffffff;
+  --clr-text: #1a1130;
+  --clr-muted: #6b5f8a;
+
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "DM Sans", sans-serif;
+
+  --radius-card: 20px;
+  --radius-pill: 50px;
+  --shadow-soft: 0 8px 32px rgba(45, 27, 105, 0.12);
+  --shadow-card: 0 2px 16px rgba(45, 27, 105, 0.09);
+}
+
+/* ─── Reset ─────────────────────────────────────────── */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--clr-surface);
+  color: var(--clr-text);
+  min-height: 100vh;
+  padding: 2rem 1rem 4rem;
+}
+
+/* ─── Page ───────────────────────────────────────────── */
+.page {
+  max-width: 780px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* ─── Hero Card ──────────────────────────────────────── */
+.hero {
+  background: linear-gradient(135deg, var(--clr-deep) 0%, var(--clr-mid) 100%);
+  border-radius: var(--radius-card);
+  padding: 2.5rem 2rem 2rem;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  box-shadow: var(--shadow-soft);
+  position: relative;
+  overflow: hidden;
+}
+
+/* decorative circle */
+.hero::after {
+  content: "";
+  position: absolute;
+  width: 260px;
+  height: 260px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.06);
+  bottom: -80px;
+  right: -60px;
+  pointer-events: none;
+}
+
+.hero__avatar-wrap {
+  flex-shrink: 0;
+}
+
+.hero__avatar {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid rgba(255, 255, 255, 0.35);
+  display: block;
+  background: var(--clr-bloom);
+  /* fallback placeholder */
+}
+
+/* SVG placeholder shown when no real image is provided */
+.hero__avatar-placeholder {
+  width: 120px;
+  height: 120px;
+  border-radius: 100%;
+  border: 4px solid rgba(255, 255, 255, 0.35);
+  background: var(--clr-bloom);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.hero__avatar-placeholder img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: bottom;
+}
+
+.hero__info {
+  flex: 1;
+}
+
+.hero__name {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 4vw, 2.2rem);
+  color: var(--clr-white);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+}
+
+.hero__matric {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--clr-bloom);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.2rem 0.75rem;
+  border-radius: var(--radius-pill);
+}
+
+.hero__socials {
+  display: flex;
+  gap: 0.65rem;
+  margin-top: 1.2rem;
+  list-style: none;
+}
+
+.hero__social-link {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--clr-white);
+  text-decoration: none;
+  transition:
+    background 0.2s,
+    transform 0.2s;
+}
+
+.hero__social-link:hover {
+  background: rgba(255, 255, 255, 0.28);
+  transform: translateY(-2px);
+}
+
+.hero__social-link svg {
+  width: 16px;
+  height: 16px;
+  fill: currentColor;
+}
+
+/* ─── Grid (2-col on wide) ───────────────────────────── */
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+@media (max-width: 560px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+  .hero__socials {
+    justify-content: center;
+  }
+  .grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ─── Card ───────────────────────────────────────────── */
+.card {
+  background: var(--clr-white);
+  border-radius: var(--radius-card);
+  padding: 1.6rem 1.8rem;
+  box-shadow: var(--shadow-card);
+}
+
+.card--full {
+  grid-column: 1 / -1;
+}
+
+.card__label {
+  font-size: 0.7rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--clr-mid);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.card__label::before {
+  content: "";
+  display: inline-block;
+  width: 18px;
+  height: 3px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--clr-deep), var(--clr-bloom));
+}
+
+/* ─── Contact List ───────────────────────────────────── */
+.contact {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.contact__item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.contact__icon {
+  width: 34px;
+  height: 34px;
+  flex-shrink: 0;
+  border-radius: 10px;
+  background: linear-gradient(135deg, var(--clr-deep), var(--clr-mid));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact__icon svg {
+  width: 15px;
+  height: 15px;
+  fill: var(--clr-white);
+}
+
+.contact__key {
+  font-size: 0.72rem;
+  color: var(--clr-muted);
+  font-weight: 500;
+  display: block;
+  margin-bottom: 0.1rem;
+  letter-spacing: 0.04em;
+}
+
+.contact__val {
+  font-size: 0.92rem;
+  color: var(--clr-text);
+  font-weight: 400;
+  word-break: break-all;
+}
+
+/* ─── Bio ────────────────────────────────────────────── */
+.bio__text {
+  font-size: 0.95rem;
+  line-height: 1.75;
+  color: var(--clr-muted);
+}
+
+/* ─── Education ──────────────────────────────────────── */
+.education {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.education__item {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.education__dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--clr-deep), var(--clr-mid));
+  margin-top: 0.35rem;
+  flex-shrink: 0;
+}
+
+.education__degree {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: var(--clr-text);
+}
+
+.education__school {
+  font-size: 0.84rem;
+  color: var(--clr-mid);
+  margin-top: 0.1rem;
+}
+
+.education__year {
+  font-size: 0.75rem;
+  color: var(--clr-muted);
+  margin-top: 0.15rem;
+  display: inline-block;
+  background: var(--clr-surface);
+  padding: 0.1rem 0.55rem;
+  border-radius: var(--radius-pill);
+}

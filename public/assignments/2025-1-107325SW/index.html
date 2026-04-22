@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sooter Mike-Abur | Portfolio</title>
+<link rel="stylesheet" href="Style.css">
+<style>
+
+/* ROOT THEME */
+:root{
+    --black:#0b0b0f;
+    --soft-black:#121218;
+    --gold:#d4af37;
+    --gold-soft:#f5e6a3;
+    --white:#f8f8f8;
+    --muted:#b8b8b8;
+}
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* BODY */
+body{
+    font-family:'Segoe UI', sans-serif, Times New Roman;
+    background: radial-gradient(circle at top, #1a1a22, var(--black));
+    color:var(--white);
+}
+
+/* LAYOUT */
+.container{
+    display:flex;
+    min-height:100vh;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:340px;
+    padding:40px 25px;
+    text-align:center;
+    background:rgba(18,18,24,0.8);
+    backdrop-filter:blur(20px);
+    border-right:1px solid rgba(212,175,55,0.15);
+}
+
+/* PROFILE IMAGE */
+.profile-wrapper{
+    padding:5px;
+    border-radius:18px;
+    background:linear-gradient(45deg,var(--gold),var(--gold-soft));
+    margin-bottom:18px;
+    box-shadow:0 0 25px rgba(212,175,55,0.25);
+}
+
+.profile-wrapper img{
+    width:190px;
+    height:240px;
+    object-fit:cover;
+    border-radius:14px;
+}
+
+/* NAME */
+.sidebar h1{
+    font-size:22px;
+    margin-top:10px;
+}
+
+/* ROLE */
+.role{
+    font-size:13px;
+    color:var(--gold);
+    margin-bottom:18px;
+}
+
+/* CONTACT */
+.contact p{
+    font-size:13px;
+    margin:7px 0;
+    color:var(--muted);
+}
+
+/* SOCIALS */
+.socials{
+    margin-top:15px;
+}
+
+.socials a{
+    display:inline-block;
+    margin:5px;
+    padding:6px 10px;
+    font-size:12px;
+    border:1px solid rgba(212,175,55,0.3);
+    border-radius:8px;
+    color:var(--white);
+    text-decoration:none;
+    transition:0.3s;
+}
+
+/* CTA */
+.cta{
+    margin-top:15px;
+}
+
+.cta button{
+    margin-top:8px;
+    width:100%;
+    padding:10px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:bold;
+    border:none;
+}
+
+.btn-primary{
+    background:var(--gold);
+    color:#000;
+}
+
+.btn-secondary{
+    background:transparent;
+    border:1px solid var(--gold);
+    color:var(--white);
+}
+
+/* MAIN CONTENT */
+.main-content{
+    flex:1;
+    padding:60px;
+}
+
+/* HERO */
+.hero{
+    margin-bottom:30px;
+}
+
+.hero.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+.hero h2{
+    font-size:30px;
+    color:var(--gold);
+    margin-bottom:10px;
+}
+
+.hero p{
+    color:var(--muted);
+    max-width:650px;
+}
+
+/* SKILLS */
+.skills{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin:25px 0 35px;
+}
+
+.skill{
+    padding:6px 12px;
+    border-radius:20px;
+    font-size:12px;
+    background:rgba(212,175,55,0.1);
+    border:1px solid rgba(212,175,55,0.3);
+}
+
+/* CARDS */
+.card{
+    position:relative;
+    padding:25px;
+    margin-bottom:25px;
+    border-radius:14px;
+    background:rgba(18,18,24,0.7);
+    backdrop-filter:blur(15px);
+}
+
+/* TEXT */
+.card h2{
+    color:var(--gold);
+    margin-bottom:10px;
+}
+
+.card p, .card li{
+    color:#ddd;
+    line-height:1.6;
+}
+
+.card ul{
+    padding-left:18px;
+}
+
+/*(ROOT IDENTITY)*/
+.footer{
+    text-align:center;
+    padding:25px 15px;
+    margin-top:40px;
+    border-top:1px solid rgba(212,175,55,0.15);
+    background:rgba(18,18,24,0.6);
+    backdrop-filter:blur(10px);
+}
+
+.footer .brand{
+    font-size:13px;
+    color:var(--gold);
+    letter-spacing:1px;
+    margin-bottom:6px;
+}
+
+.footer .meta{
+    font-size:12px;
+    color:var(--muted);
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- SIDEBAR -->
+<aside class="sidebar">
+
+    <div class="profile-wrapper">
+        <img src="profile.jpg" alt="profile">
+    </div>
+
+    <h1>Sooter Mike-Abur</h1>
+    <p class="role">AI Engineer • Gospel Rapper • Digital Creator</p>
+
+    <div class="contact">
+        <p>📧 abursooter@gmail.com</p>
+        <p>📱 07043105596</p>
+        <p>🆔 2025/1/107325SW</p>
+        <p>🎂 11th January</p>
+    </div>
+
+    <div class="socials">
+        <a href="https://www.instagram.com/smaw_d_official?igsh=MXMwbGxoZWRiMXc1Ng==">IG</a>
+        <a href="https://youtube.com/@smatravels?si=x8VmUpQixAuoGOiF">YouTube</a>
+        <a href="https://github.com/SMA-SOOTER">GitHub</a>
+    </div>
+
+    <div class="cta">
+        <button class="btn-primary">Hire Me</button>
+        <button class="btn-secondary">Download CV</button>
+    </div>
+
+</aside>
+
+<!-- MAIN -->
+<main class="main-content">
+
+    <div class="hero fade-in">
+        <h2><p><em>MEET BOBO GIST</em></p> Building intelligent systems with creative expression 🔥⚡</h2>
+        <p>
+            I combine AI engineering with music and storytelling to create impact-driven digital experiences.
+        </p>
+    </div>
+
+    <div class="skills fade-in">
+        <div class="skill">AI Engineering</div>
+        <div class="skill">Python</div>
+        <div class="skill">JavaScript Libraries</div>
+<div class="skill">Hip-hop/Rap</div>
+        <div class="skill">Content Creation</div>
+        <div class="skill">FL Studio</div>
+        <div class="skill">Creative Thinking</div>
+        <div class="skill">Reliable worker</div>
+    </div>
+
+    <section class="card fade-in">
+        <h2>About Me</h2>
+        <p>I build intelligent systems while expressing creativity through music and storytelling.</p>
+         <p> As an upcoming AI engineer and Music artist, I mix my love for creating with solving digital solutions at all times.<p/>
+         <p> Step into my world and let's create the world you want to live in. <b> Na as u want am, e go be!! </b>
+<p> THIS IS <em><b>BOBO-GIST<b/>!!</em> </p>
+    </section>
+
+    <section class="card fade-in">
+        <h2>Education</h2>
+         <ul>
+            <li><p> PRIMARY EDUCATION 📌</p>Royal Family Academy, Abuja
+<p> <h5>5+ years of primary school education.</h5></li>
+            <li><p/> SECONDARY EDUCATION 📌</p>Kings College, Lagos.<p> Salem Academy, Lugbe, Abuja.</p><p> <h5><b/>Graduated and excelled with all Distinctions and a verified WASSCE certificate.</b></h5></p></li>
+            <li><p> TERTIARY EDUCATION📌</P>Federal University of Technology, Minna.(Software Engineering)<p> <b>2025-Present</b> </p></li>
+        </ul>
+    </section>
+
+    <section class="card fade-in">
+        <h2>Highlights</h2>
+        <ul>
+            <li>AI Engineer in progress</li>
+            <li>Gospel Hip-Hop Artist</li>
+            <li>Digital Builder</li>
+<li>Creative Thinker</li>
+<li>Upcoming Content Creator</li>
+        </ul>
+    </section>
+
+</main>
+
+</div>
+
+<!-- FOOTER -->
+<footer class="footer">
+    <p class="brand">© 2026 Sooter Mike-Abur</p>
+    <p class="meta">School of Information and Communication Technology (SICT) • FUT Minna</p>
+</footer>
+</body>
+</html>

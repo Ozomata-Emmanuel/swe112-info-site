@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Profile</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <main class="page" role="main">
+      <!-- ── Hero ── -->
+      <header class="hero" role="banner">
+        <!-- Profile image placeholder (swap src for a real photo) -->
+        <figure class="hero__avatar-wrap">
+          <div class="hero__avatar-placeholder" aria-label="Oyewole Anuoluwapo">
+            <img src="oyewole_anuoluwapo.jpeg" alt="Oyewole Anuoluwapo" />
+          </div>
+        </figure>
+
+        <div class="hero__info">
+          <h1 class="hero__name">Oyewole Anuoluwapo</h1>
+          <span class="hero__matric">2025/1/104841SW</span>
+
+          <!-- Social Icons -->
+          <nav aria-label="Social media links">
+            <ul class="hero__socials">
+              <!-- LinkedIn -->
+              <li>
+                <a href="https://www.linkedin.com/in/oyewole-anuoluwapo-3942273b2/" class="hero__social-link" aria-label="LinkedIn">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.13 1.45-2.13 2.94v5.67H9.37V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.35-1.85 3.58 0 4.24 2.36 4.24 5.43v6.31zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zm1.78 13.02H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z" />
+                  </svg>
+                </a>
+              </li>
+
+              <!-- Instagram -->
+              <li>
+                <a href="https://www.instagram.com/anuoluwapo088?igsh=MWJza3JpZGFpeGs2cA==" class="hero__social-link" aria-label="Instagram">
+                  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                    <path
+                      d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                  </svg>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </header>
+
+      <!-- ── Grid Section ── -->
+      <section class="grid" aria-label="Profile details">
+        <!-- Contact Details -->
+        <article class="card" aria-labelledby="contact-label">
+          <p class="card__label" id="contact-label">Contact Info</p>
+          <ul class="contact">
+            <li class="contact__item">
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M20 4H4a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z" /></svg>
+              </span>
+              <span>
+                <span class="contact__key">Email</span>
+                <span class="contact__val">oyewoleaoubt251118@st.futminna.edu.ng</span>
+              </span>
+            </li>
+
+            <li class="contact__item">
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24">
+                  <path
+                    d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.01-.24c1.12.37 2.33.57 3.58.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1C10.61 21 3 13.39 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.58a1 1 0 0 1-.25 1.01l-2.2 2.2z" />
+                </svg>
+              </span>
+              <span>
+                <span class="contact__key">Phone</span>
+                <span class="contact__val">+234 704 307 9235</span>
+              </span>
+            </li>
+
+            <li class="contact__item">
+              <span class="contact__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 2a7 7 0 0 1 7 7c0 5.25-7 13-7 13S5 14.25 5 9a7 7 0 0 1 7-7zm0 9.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z" /></svg>
+              </span>
+              <span>
+                <span class="contact__key">Date of Birth</span>
+                <span class="contact__val">11 October</span>
+              </span>
+            </li>
+          </ul>
+        </article>
+
+        <!-- Short Bio -->
+        <article class="card" aria-labelledby="bio-label">
+          <p class="card__label" id="bio-label">About Me</p>
+          <p class="bio__text">
+            I am a passionate Software Engineering student with a keen interest in artificial intelligence and human-computer interaction. I love turning complex problems into elegant software
+            solutions and am always eager to collaborate, learn, and contribute to communities that push technology forward.
+          </p>
+        </article>
+
+        <!-- Education (full width) -->
+        <article class="card card--full" aria-labelledby="edu-label">
+          <p class="card__label" id="edu-label">Education</p>
+          <ul class="education">
+            <li class="education__item">
+              <span class="education__dot" aria-hidden="true"></span>
+              <div>
+                <p class="education__degree">B.Tech. Software Engineering</p>
+                <p class="education__school">Federal University of Technology Minna, Niger State</p>
+                <span class="education__year">2025 – Present</span>
+              </div>
+            </li>
+
+            <li class="education__item">
+              <span class="education__dot" aria-hidden="true"></span>
+              <div>
+                <p class="education__degree">West African Senior School Certificate (WASSCE)</p>
+                <p class="education__school">Olaitan Zion College, Offa Kwara State</p>
+                <span class="education__year">2025</span>
+              </div>
+            </li>
+
+            <li class="education__item">
+              <span class="education__dot" aria-hidden="true"></span>
+              <div>
+                <p class="education__degree">First School Leaving Certificate</p>
+                <p class="education__school">Bishop James Olaoti Akinola Anglican Nursery and Primary School, Oke-ola Oro, Kwara State</p>
+                <span class="education__year">2010 – 2017</span>
+              </div>
+            </li>
+          </ul>
+        </article>
+      </section>
+    </main>
+  </body>
+</html>

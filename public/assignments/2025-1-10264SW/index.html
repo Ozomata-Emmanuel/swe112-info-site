@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kase Abraham Aondogemga</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0f172a;
+            color: #e2e8f0;
+            min-height: 100vh;
+            padding: 20px 10px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: #1e2937;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .container:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 35px 70px rgba(0, 0, 0, 0.55), 
+                        0 0 0 8px rgba(96, 165, 250, 0.15);
+        }
+
+        .header {
+            background: linear-gradient(135deg, #1e40af, #60a5fa);
+            color: white;
+            padding: 40px 20px;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+            flex-wrap: wrap;
+            justify-content: center;
+
+        }
+
+        .profile-pic {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 6px solid #334155;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+            object-fit: cover;
+        }
+
+        .header-info h1 {
+            font-size: 2.2rem;
+            margin-bottom: 8px;
+            text-align: center;
+        }
+
+        .matric {
+            font-size: 1.1rem;
+            opacity: 0.9;
+            text-align: center;
+        }
+
+        .main-content {
+            padding: 40px 25px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+        }
+
+        .section-title {
+            font-size: 1.45rem;
+            color: #93c5fd;
+            margin-bottom: 18px;
+            border-bottom: 3px solid #334155;
+            padding-bottom: 10px;
+        }
+
+        .info-item {
+            margin-bottom: 16px;
+            display: flex;
+            font-size: 1.05rem;
+            flex-wrap: wrap;
+        }
+
+        .info-label {
+            font-weight: 600;
+            width: 140px;
+            color: #cbd5e1;
+        }
+
+        .info-value {
+            flex: 1;
+            color: #e2e8f0;
+        }
+
+        .email {
+            color: #60a5fa;
+            text-decoration: none;
+        }
+
+        .email:hover {
+            text-decoration: underline;
+            font-size: 1.1em;
+        }
+
+        .education-list li {
+            padding: 11px 0;
+            border-bottom: 1px solid #334155;
+            font-size: 1.05rem;
+        }
+
+        .education-list li:last-child {
+            border-bottom: none;
+        }
+
+       
+
+       
+        @media (max-width: 768px) {
+            .header {
+                padding: 35px 15px;
+                gap: 20px;
+            }
+            
+            .profile-pic {
+                width: 150px;
+                height: 150px;
+            }
+
+            .header-info h1 {
+                font-size: 1.9rem;
+            }
+
+            .main-content {
+                grid-template-columns: 1fr;
+                padding: 35px 20px;
+                gap: 35px;
+            }
+
+            .info-item {
+                flex-direction: column;
+                margin-bottom: 14px;
+            }
+
+            .info-label {
+                width: 100%;
+                margin-bottom: 4px;
+            }
+
+            .section-title {
+                font-size: 1.35rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 15px 8px;
+            }
+            
+            .main-content {
+                padding: 30px 18px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <img src="profile.png" alt="Kase Abraham Aondogemga" class="profile-pic">
+            <div class="header-info">
+                <h1>Kase Abraham Aondogemga</h1>
+                <p class="matric">Matric Number: 2025/1/102649SW</p>
+            </div>
+        </div>
+
+        <div class="main-content">
+            <div>
+                <div class="section">
+                    <h2 class="section-title">Contact Information</h2>
+                    <div class="info-item">
+                        <div class="info-label">Email:</div>
+                        <div class="info-value">
+                            <a href="mailto:kaseaaubt252838@st.futminna.edu.ng" class="email">kaseaaubt252838@st.futminna.edu.ng</a>
+                        </div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Phone:</div>
+                        <div class="info-value">08034087538</div>
+                    </div>
+                    <div class="info-item">
+                        <div class="info-label">Date of Birth:</div>
+                        <div class="info-value">17th July, 2007</div>
+                    </div>
+                </div>
+            </div>
+
+            <div>
+                <div class="section">
+                    <h2 class="section-title">Education</h2>
+                    <ul class="education-list">
+                        <li><strong>Primary School:</strong> Airforce Primary School, Makurdi</li>
+                        <li><strong>Secondary School:</strong> Airforce Secondary School, Makurdi</li>
+                        <li><strong>University:</strong> Federal University of Technology, Minna</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+    
+    </div>
+</body>
+</html>
