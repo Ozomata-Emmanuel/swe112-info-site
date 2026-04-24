@@ -1,312 +1,341 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <style>
-        body {
-            background-color: #272626;
-        }
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        background-color: #272626;
+        margin: 0;
+      }
+
+      nav {
+        position: fixed;
+        left: 0;
+        top: 0;
+        right: 0;
+        background-color: #0d0d0d;
+        height: 100px;
+        z-index: 1000;
+      }
+
+      nav p {
+        color: white;
+      }
+
+      .div-alpha {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 10px;
+        padding: 0 20px;
+        flex-wrap: wrap;
+      }
+
+      .name {
+        color: rgba(255, 255, 255, 0.705);
+        font-weight: bold;
+        font-family: arial;
+        margin-left: 0;
+      }
+
+      .div1 {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 30px;
+        margin-right: 0;
+        flex-wrap: wrap;
+      }
+
+      .div1 p {
+        font-family: arial;
+        font-weight: bold;
+        color: rgba(255, 255, 255, 0.726);
+        font-size: 14px;
+      }
+
+      .div-image {
+        width: 200px;
+        height: 200px;
+        margin: 150px auto 0;
+        border: 4px solid #4e4e4e;
+        border-radius: 50%;
+        overflow: hidden;
+      }
+
+      .image {
+        object-fit: cover;
+        width: 100%;
+        height: 100%;
+      }
+
+      h1 {
+        color: white;
+        text-align: center;
+        font-weight: bold;
+        font-family: arial;
+        padding: 0 15px;
+      }
+
+      .intro,
+      .fav,
+      .css {
+        color: rgb(146, 145, 145);
+        text-align: center;
+        font-family: arial;
+        font-weight: bold;
+        padding: 0 15px;
+      }
+
+      .ola {
+        color: rgb(146, 145, 145);
+        text-align: center;
+        font-family: arial;
+        font-weight: bold;
+        line-height: 30px;
+        margin: 20px auto;
+        padding: 15px;
+        max-width: 800px;
+        border-radius: 10px;
+        background-color: rgba(128, 128, 128, 0.199);
+        border: 1px solid rgba(173, 216, 230, 0.158);
+      }
+
+      .about {
+        color: white;
+        font-family: arial;
+        font-weight: bold;
+        text-align: center;
+        margin-top: 50px;
+      }
+
+      .date-div,
+      .school-div,
+      .course-div,
+      .level-div,
+      .faculty-div {
+        color: rgba(255, 255, 255, 0.678);
+        font-weight: bold;
+        font-family: arial;
+        line-height: 20px;
+        padding: 15px;
+        max-width: 700px;
+        margin: 10px auto;
+        border-radius: 8px;
+        background-color: rgba(128, 128, 128, 0.199);
+        border: 1px solid rgba(173, 216, 230, 0.158);
+      }
+
+      .course,
+      .level {
+        color: white;
+        font-weight: bold;
+        font-family: arial;
+        line-height: 30px;
+        padding: 15px;
+        border-radius: 10px;
+        background-color: rgba(128, 128, 128, 0.199);
+        margin: 10px auto;
+        text-align: center;
+        max-width: 300px;
+      }
+
+      .skills {
+        text-align: center;
+        color: white;
+        font-family: arial;
+        font-weight: bold;
+        margin-top: 30px;
+      }
+
+      .button-div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-top: 25px;
+        gap: 10px;
+        flex-wrap: wrap;
+        padding: 0 10px;
+      }
+
+      .button-div button {
+        padding: 10px 15px;
+        border: none;
+        background-color: black;
+        color: white;
+        font-family: arial;
+        font-weight: bold;
+        border-radius: 15px;
+        font-size: 14px;
+      }
+
+      .number {
+        font-family: arial;
+        font-weight: bold;
+        color: rgba(255, 255, 255, 0.678);
+        text-align: center;
+        margin-top: 40px;
+        padding: 0 10px;
+      }
+
+      .number span:hover {
+        cursor: pointer;
+        color: white;
+      }
+
+      .footer-div,
+      .social-div {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+        padding: 10px;
+        text-align: center;
+      }
+
+      .footer-div p,
+      .portfolio,
+      .social-div p,
+      .social {
+        color: rgba(255, 255, 255, 0.678);
+        font-weight: bold;
+        font-family: arial;
+      }
+
+      .footer-div .portfolio,
+      .social-div .social,
+      .social-div .X {
+        border-right: 2px solid rgba(255, 255, 255, 0.678);
+        padding-right: 10px;
+      }
+
+      .footer-div p:hover {
+        color: white;
+        cursor: pointer;
+      }
+
+      .horizontal {
+        border: 1px solid rgba(128, 128, 128, 0.349);
+        margin: 30px auto;
+        width: 90%;
+        max-width: 800px;
+      }
+
+      /* MOBILE TWEAKS */
+      @media (max-width: 600px) {
         nav {
-            position: fixed;
-            left: 0;
-            top: 0;
-            right: 0;
-            background-color: #0D0D0D;
-            height: 100px;
+          height: auto;
+          padding-bottom: 10px;
         }
-        nav p {
-            color: white;
-        }
+
         .div-alpha {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-top: 10px;
+          flex-direction: column;
+          gap: 10px;
         }
-        .name {
-            color: rgba(255, 255, 255, 0.705);
-            font-weight: bold;
-            font-family: arial;
-            margin-left: 150px;
-        }
+
         .div1 {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            margin-right: 180px;
-            gap: 70px;
+          justify-content: center;
+          gap: 15px;
         }
-        .div1 p {
-            font-family: arial;
-            font-weight: bold;
-            color: rgba(255, 255, 255, 0.726);
+
+        .div-image {
+          width: 150px;
+          height: 150px;
+          margin-top: 170px;
         }
-        .image {
-            width: 250px;
-            height: 250px;
-            object-fit: cover;
-            border-radius: 50%;
-            text-align: center;
-            display: block;
-            margin: 180px auto 0;
-            border: 4px solid #4e4e4e;
-        }
+
         h1 {
-            color: white;
-            text-align: center;
-            font-weight: bold;
-            font-family: arial;
+          font-size: 20px;
         }
-        .intro {
-            color: rgb(146, 145, 145) ;
-            text-align: center;
-            font-family: arial;
-            font-weight: bold;
-        }
-        .fav {
-            color: rgb(146, 145, 145);
-            text-align: center;
-            font-family: arial;
-            font-weight: bold;
-        }
-        .css {
-            color: rgb(146, 145, 145);
-            text-align: center;
-            font-family: arial;
-             font-weight:bold ;
-        }
+
         .ola {
-            color: rgb(146, 145, 145);
-            text-align: center;
-            font-family: arial;
-            font-weight: bold;
-            line-height: 40px;
-            margin-left: 150px;
-            margin-right: 150px;
-            border-radius: 10px;
-            background-color: rgba(128, 128, 128, 0.199);
-            border: 1px solid rgba(173, 216, 230, 0.158); 
+          font-size: 14px;
         }
-        .about {
-            color: white;
-            font-family: arial;
-            font-weight: bold;
-            text-align: center;
-            margin-top: 50px;
-        }
-        .date-div {
-            color: rgba(255, 255, 255, 0.678);
-            font-weight: bold;
-            font-family: arial;
-            line-height: 20px;
-            padding-top: 12px;
-            padding-bottom: 12px;
-            padding-left: 50px;
-            width: 700px;
-            margin-left: 300px;
-            border-radius: 8px;
-            background-color: rgba(128, 128, 128, 0.199);   
-            border: 1px solid rgba(173, 216, 230, 0.158);
-        }
-        .school-div, .course-div, .level-div, .faculty-div {
-            color: rgba(255, 255, 255, 0.678);
-            font-weight: bold;
-            font-family: arial;
-            line-height: 15px;
-            padding-top: 15px;
-            padding-bottom: 15px;
-            padding-left: 50px;
-            width: 700px;
-            margin-left: 300px;
-            border-radius: 8px;
-            margin-top: 10px;
-            line-height: 20px;
-            background-color: rgba(128, 128, 128, 0.199);
-            border: 1px solid rgba(173, 216, 230, 0.158); 
-        }
-        .course {
-            color: white;
-            font-weight: bold;
-            font-family: arial;
-            line-height: 30px;
-            padding-top: 18px;
-            padding-bottom: 18px;
-            padding-left: 15px;
-            padding-right: 50px;
-            border-radius: 10px;
-            background-color: rgba(128, 128, 128, 0.199);
-            margin-left: 100px;
-            text-align: center;
-        }
-        .level {
-             color: white;
-            font-weight: bold;
-            font-family: arial;
-            line-height: 30px;
-            padding-top: 18px;
-            padding-bottom: 18px;
-            padding-left: 70px;
-            padding-right: 70px;
-            border-radius: 10px;
-            background-color: rgba(128, 128, 128, 0.199);
-            margin-left: 100px;
-            text-align: center;
-        }
-        .skills {
-            text-align: center;
-            color: white;
-            font-family: arial;
-            font-weight: bold;
-            margin-top: 30px;
-        }
-        .button-div {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            margin-top: 25px;
-            gap: 10px;
-        }
-        .button-div button {
-            padding-top: 10px;
-            padding-bottom: 10px;
-            padding-left: 15px;
-            padding-right: 15px;
-            border: none;
-            background-color: black;
-            color: white;
-            font-family: arial;
-            font-weight: bold;
-            border-radius: 15px;
-        }
-        .number {
-            font-family: arial;
-            font-weight: bold;
-            color: rgba(255, 255, 255, 0.678);
-            text-align: center;
-            margin-top: 40px;
-        }
-        .number span:hover {
-            cursor: pointer;
-            color: white;
-        }
-        .footer-div {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 15px;
-        }
-        .footer-div p, .portfolio {
-            color: rgba(255, 255, 255, 0.678);
-            font-weight: bold;
-            font-family: arial;
-        }
-        .footer-div .portfolio {
-            border-right: 2px solid rgba(255, 255, 255, 0.678);;
-            padding-right: 20px;
-        }
-        .social-div {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 15px;
-        }
-        .social-div p, .social {
-            color: rgba(255, 255, 255, 0.678);
-            font-weight: bold;
-            font-family: arial;
-        }
-        .social-div .social {
-            border-right: 2px solid rgba(255, 255, 255, 0.678);;
-            padding-right: 20px;
-        }
-        .social-div .X {
-            border-right: 2px solid rgba(255, 255, 255, 0.678);;
-            padding-right: 20px;
-        }
-        .footer-div p:hover {
-            color: white;
-            cursor: pointer;
-        }
-        .horizontal {
-            border: 1px solid rgba(128, 128, 128, 0.349);
-            margin-left: 150px;
-            margin-right: 150px;
-        }
+      }
     </style>
-</head>
-<body>
+  </head>
+  <body>
     <nav>
-        <div class="div-alpha">
-        <h1 class="name">
-            Oluwagbemisola
-        </h1>
+      <div class="div-alpha">
+        <h1 class="name">Oluwagbemisola</h1>
         <div class="div1">
-        <p>Home</p>
-        <p>About me</p>
-        <p>Contact</p>
+          <p>Home</p>
+          <p>About me</p>
+          <p>Contact</p>
         </div>
-        </div>
+      </div>
     </nav>
     <div class="div-image">
-        <img class="image" src="new-images/Gbemisola.jpg" alt="">
+      <img class="image" src="avatar.jpeg" alt="" />
     </div>
-    <h1>
-        Hi, i'm Oluwagbemisola Idowu Owoeye
-    </h1>
-    <p class="intro">
+    <h1>Hi, i'm Oluwagbemisola Idowu Owoeye</h1>
+    <p class="intro"></p>
+    <p class="ola">
+      An upcoming Web Devloper, Content Creator and Videographer <br />
+      I am a passionate 100-level student and an aspiring web developer,
+      dedicated to building modern and user-friendly websites. <br />
+      Alongside my tech journey, I am also a content creator who enjoys sharing
+      ideas and connecting with people. <br />
+      Friendly and easygoing, As I brings a positive vibe wherever I go and
+      always great to be around.
     </p>
-   <p class="ola">
-    An upcoming Web Devloper, Content Creator and Videographer <br>
-    I am a passionate 100-level student and an aspiring web developer, dedicated to building modern and user-friendly websites. <br> Alongside my tech journey, I am also a content creator who enjoys sharing ideas and connecting with people. <br> Friendly and easygoing, As I brings a positive vibe wherever I go and always great to be around.
-   </p>
-   <h2 class="about">About Me</h2>
+    <h2 class="about">About Me</h2>
     <div class="date-div">
-    <p>Name: <br> Idowu Oluwagbemisola Owoeye</p>
-   </div>
-   <div class="school-div">
-    <p>Date of Birth: <br>July 23rd</p>
-   </div>
-   <div class="course-div">
-    <p>Matric Number: <br>2025/1/107907SW</p>
-   </div>
-   <div class="course-div">
-    <p>Phone No: <br>  0911 657 3380</p>
-   </div>
-   <div class="level-div">
-    <p>eMail: <br> gbemisola107@gmail.com</p>
-   </div>
-   <div class="faculty-div">
-    <p>Faculty: <br> School of Information and Communication Technology (SICT)</p>
-   </div>
-   <h2 class="skills">Skills</h2>
-   <div class="button-div">
-    <button>
-        HTML
-    </button>
-    <button>
-        CSS
-    </button>
-    <button>
-        JavaScript 
-    </button>
-    <button>
-        Content Creator
-    </button>
-   </div>
-   <p class="number">
-    Call: <span>0911 657 3380</span>  or  <span>09063135804</span>
-   </p>
-   <hr class="horizontal">
-   <div class="footer-div">
-    <p class="portfolio">2026 portfolio</p>
-    <p>All rights Reserved</p>
-   </div>
-   <div class="social-div">
-    <p class="social">Facebook</p>
-    <p class="X">X</p>
-    <p>Whatsapp</p>
-   </div>
-</body>
+      <p>
+        Name: <br />
+        Idowu Oluwagbemisola Owoeye
+      </p>
+    </div>
+    <div class="school-div">
+      <p>Date of Birth: <br />July 23rd</p>
+    </div>
+    <div class="course-div">
+      <p>Matric Number: <br />2025/1/107907SW</p>
+    </div>
+    <div class="course-div">
+      <p>
+        Phone No: <br />
+        0911 657 3380
+      </p>
+    </div>
+    <div class="level-div">
+      <p>
+        eMail: <br />
+        gbemisola107@gmail.com
+      </p>
+    </div>
+    <div class="faculty-div">
+      <p>
+        Faculty: <br />
+        School of Information and Communication Technology (SICT)
+      </p>
+    </div>
+    <h2 class="skills">Skills</h2>
+    <div class="button-div">
+      <button>HTML</button>
+      <button>CSS</button>
+      <button>JavaScript</button>
+      <button>Content Creator</button>
+    </div>
+    <p class="number">
+      Call: <span>0911 657 3380</span> or <span>09063135804</span>
+    </p>
+    <hr class="horizontal" />
+    <div class="footer-div">
+      <p class="portfolio">2026 portfolio</p>
+      <p>All rights Reserved</p>
+    </div>
+    <div class="social-div">
+      <p class="social">Facebook</p>
+      <p class="X">X</p>
+      <p>Whatsapp</p>
+    </div>
+  </body>
 </html>

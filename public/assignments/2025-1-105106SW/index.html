@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aluku Moses Ochiche — Profile</title>
+  <style>
+    /* ===== RESET & BASE ===== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Georgia', serif;
+      background-color: #f5f4f0;
+      color: #1a1a1a;
+      min-height: 100vh;
+      padding: 40px 20px 60px;
+    }
+
+    /* ===== PAGE WRAPPER ===== */
+    .page {
+      max-width: 780px;
+      margin: 0 auto;
+      background: #ffffff;
+      border: 1px solid #ddd;
+      border-radius: 4px;
+      overflow: hidden;
+      box-shadow: 0 4px 24px rgba(0,0,0,0.08);
+    }
+
+    /* ===== HEADER ===== */
+    .header {
+      background-color: #1a2e4a;
+      color: #ffffff;
+      padding: 40px 40px 32px;
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .header img {
+      width: 130px;
+      height: 130px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid #ffffff;
+      flex-shrink: 0;
+    }
+
+    .header-text h1 {
+      font-size: 1.9rem;
+      font-weight: bold;
+      letter-spacing: 0.5px;
+      margin-bottom: 6px;
+    }
+
+    .header-text p.tagline {
+      font-size: 0.95rem;
+      color: #a8c0d6;
+      font-style: italic;
+      line-height: 1.5;
+    }
+
+    /* ===== CONTENT AREA ===== */
+    .content {
+      padding: 36px 40px;
+    }
+
+    /* ===== SECTION ===== */
+    .section {
+      margin-bottom: 32px;
+    }
+
+    .section h2 {
+      font-size: 0.75rem;
+      font-family: 'Arial', sans-serif;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #1a2e4a;
+      border-bottom: 2px solid #1a2e4a;
+      padding-bottom: 6px;
+      margin-bottom: 16px;
+    }
+
+    /* ===== INFO GRID ===== */
+    .info-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px 24px;
+    }
+
+    .info-item label {
+      display: block;
+      font-family: 'Arial', sans-serif;
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      color: #888;
+      margin-bottom: 3px;
+    }
+
+    .info-item span {
+      font-size: 0.97rem;
+      color: #1a1a1a;
+      font-weight: 500;
+    }
+
+    .info-item a {
+      color: #1a2e4a;
+      text-decoration: none;
+    }
+
+    .info-item a:hover {
+      text-decoration: underline;
+    }
+
+    /* ===== ABOUT ===== */
+    .about-text {
+      font-size: 0.97rem;
+      line-height: 1.8;
+      color: #333;
+    }
+
+    /* ===== EDUCATION ===== */
+    .edu-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+
+    .edu-icon {
+      width: 36px;
+      height: 36px;
+      background-color: #0c3a7a;
+      border-radius: 50%;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 0.85rem;
+      font-family: Arial, sans-serif;
+      font-weight: bold;
+    }
+
+    .edu-details h3 {
+      font-size: 0.97rem;
+      font-weight: bold;
+      color: #1a1a1a;
+    }
+
+    .edu-details p {
+      font-size: 0.85rem;
+      color: #666;
+      margin-top: 2px;
+    }
+
+    /* ===== EXTRAS / INTERESTS ===== */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      background-color: #eef2f7;
+      color: #1a2e4a;
+      font-family: Arial, sans-serif;
+      font-size: 0.82rem;
+      padding: 6px 14px;
+      border-radius: 20px;
+      border: 1px solid #c8d6e5;
+    }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background-color: #1a2e4a;
+      color: #a8c0d6;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      font-size: 0.78rem;
+      padding: 16px;
+      letter-spacing: 0.5px;
+    }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 560px) {
+      .header {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 24px;
+      }
+      .info-grid {
+        grid-template-columns: 1fr;
+      }
+      .content {
+        padding: 28px 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+
+    <!-- HEADER -->
+    <div class="header">
+      <img src="avatar.jpeg" alt="Photo of Aluku Moses Ochiche" />
+      <div class="header-text">
+        <h1>Aluku Moses Ochiche</h1>
+        <p class="tagline">
+          100L Software Engineering Student &middot; Problem Solver in Training &middot; Football Lover ⚽<br/>
+          Federal University of Technology, Minna
+        </p>
+      </div>
+    </div>
+
+    <!-- CONTENT -->
+    <div class="content">
+
+      <!-- PERSONAL INFORMATION -->
+      <div class="section">
+        <h2>Personal Information</h2>
+        <div class="info-grid">
+          <div class="info-item">
+            <label>Full Name</label>
+            <span>Aluku Moses Ochiche</span>
+          </div>
+          <div class="info-item">
+            <label>Matric Number</label>
+            <span>2025/1/105106SW</span>
+          </div>
+          <div class="info-item">
+            <label>Email Address</label>
+            <span><a href="mailto:mosesaluku17@gmail.com">mosesaluku17@gmail.com</a></span>
+          </div>
+          <div class="info-item">
+            <label>Phone Number</label>
+            <span><a href="tel:+2349169280474">09169280474</a></span>
+          </div>
+          <div class="info-item">
+            <label>Date of Birth</label>
+            <span>13th February</span>
+          </div>
+          <div class="info-item">
+            <label>Department</label>
+            <span>Software Engineering</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- ABOUT ME -->
+      <div class="section">
+        <h2>About Me</h2>
+        <p class="about-text">
+          I am a 100-Level Software Engineering student with a passion for building meaningful solutions through code.
+          Currently exploring the vast world of programming, I am on a mission to develop skills that will allow me to
+          create technology that truly matters. I approach every challenge with curiosity and persistence — always learning,
+          occasionally sleeping, and constantly moving forward. Off the keyboard, you'll find me on the football pitch,
+          channeling the same teamwork, having fun, and strategy into the beautiful game.
+        </p>
+      </div>
+
+      <!-- EDUCATION -->
+      <div class="section">
+        <h2>Education</h2>
+
+        <div class="edu-item">
+          <div class="edu-icon">U</div>
+          <div class="edu-details">
+            <h3>Federal University of Technology, Minna (FUTMINNA)</h3>
+            <p>B.Tech, Software Engineering &mdash; 100 Level &middot; 2025 &ndash; Present</p>
+          </div>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-icon">S</div>
+          <div class="edu-details">
+            <h3>Secondary School Education</h3>
+            <p>West African Senior School Certificate (WAEC/NECO) &mdash; O'Level Result Holder</p>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- INTERESTS & EXTRAS -->
+      <div class="section">
+        <h2>Interests &amp; Skills</h2>
+        <div class="tags">
+          <span class="tag">⚽ Football</span>
+          <span class="tag">💻 Web Development</span>
+          <span class="tag">🧩 Problem Solving</span>
+          <span class="tag">📖 Continuous Learning</span>
+          <span class="tag">🤝 Teamwork</span>
+          <span class="tag">🚀 Software Engineering</span>
+        </div>
+      </div>
+
+    </div><!-- end .content -->
+
+    <!-- FOOTER -->
+    <div class="footer">
+      &copy; 2025 Aluku Moses Ochiche &mdash; FUTM-SWE112 Assignment &middot; Federal University of Technology, Minna
+    </div>
+
+  </div><!-- end .page -->
+
+</body>
+</html>

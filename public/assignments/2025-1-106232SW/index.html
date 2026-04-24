@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nelson Portfolio Project</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+  /* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* COLOR SYSTEM */
+:root {
+  --primary: blueviolet;
+  --secondary: mediumorchid;
+  --dark: indigo;
+  --accent: rebeccapurple;
+  --light: lavender;
+  --text: white;
+}
+
+/* BODY */
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--dark);
+  color: var(--text);
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: var(--accent);
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+}
+
+.nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav a {
+  text-decoration: none;
+  color: white;
+  padding: 5px 10px;
+}
+
+.nav a:hover {
+  background: var(--secondary);
+  border-radius: 5px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 50px;
+  flex-wrap: wrap;
+}
+
+.hero-text h1 {
+  font-size: 40px;
+}
+
+.hero-text h2 {
+  font-size: 30px;
+  color: var(--secondary);
+}
+
+.hero-text p {
+  margin: 15px 0;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  background: var(--primary);
+  color: white;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: var(--secondary);
+}
+
+/* HERO IMAGE */
+.hero-img {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.circle {
+  background: var(--primary);
+  box-shadow: 0 0 40px var(--secondary);
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+/* ABOUT */
+.about {
+  padding: 50px;
+  text-align: center;
+  background: var(--accent);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* PROJECTS */
+.projects {
+  padding: 50px;
+  text-align: center;
+}
+
+.project-container {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: var(--accent);
+  padding: 20px;
+  border-radius: 15px;
+  width: 250px;
+  width: inherit;
+}
+
+/* CONTACT */
+.contact {
+  padding: 50px;
+  text-align: center;
+  background: var(--accent);
+}
+
+/* FOOTER */
+.footer {
+  text-align: center;
+  padding: 20px;
+  background: var(--primary);
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .nav {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
+
+.card:hover{
+  box-shadow: 0 0 10px black;
+}
+
+.gyug65443{
+  border:2px solid indigo;width: 200px;border-radius: 20px;
+}
+.gyug65443:hover{
+  box-shadow: 0 0 5px black;
+}
+  </style>
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="logo">Portfolio</div>
+
+  <nav class="nav">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h1>Hello</h1>
+    <h2>I'm Nelson Olamide</h2>
+    <p>A Web and app developer & future technological entrepreneur</p>
+    <button class="btn">Hire Me;</button>
+    <button class="btn">Student profile</button>
+  
+  </div>
+  <div class="hero-img">
+      <img class="circle" src="avatar.jpeg" alt="">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <h2 class="gyug65443">About Me</h2>
+  <div class="About Me-container">
+    <div class="card">
+  I am a devoted and solution driven web and app developer who's aim is to critically solve app and web related problem and provide real time solutions to tech-needs as well as to ensure relaibility and efficiency in offering worldwide services to the needs of the nation and world at large.
+
+  </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <h2>My Projects</h2>
+
+  <div class="project-container">
+    <div class="card">
+      <h3>Portfolio Website</h3>
+      <p>A modern responsive portfolio design.</p>
+    </div>
+
+    <div class="card">
+      <h3>UI Design</h3>
+      <p>Clean and user-friendly interface designs.</p>
+    </div>
+
+    <div class="card">
+      <h3>UNIVERSITY OF STUDY</h3>
+      <p> Studying in the Federal University Of Technology, MINNA.</p>
+    </div>
+  </div>
+</section>
+<section class="projects" id="projects">
+  <h2><buttonclass="btn>Personal Information</button></h2>
+
+  <div class="project-container">
+    <div class="card">
+      <h3>Date Of Birth</h3>
+      <p>DATE: 01 of January
+        <margin-bottom:30px;>  <br/>PLACE: Kaduna State</margin-bottom:30px>
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>Matric Number</h3>
+      <p> My Matriculation number is: 2025/1/106232SW.</p>
+    </div>
+
+    <div class="card">
+      <h3> Phone Number/Email address</h3>
+      <p>phone no:<br/>08068787845
+        Email address:<br/>nlsonayodele448@gmail.com</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <h2>Contact Me</h2>
+  <button class="btn">Email Me</button>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <p>© 2026 NELSON</p>
+</footer>
+
+</body>
+</html>

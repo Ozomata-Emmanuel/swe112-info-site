@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SWE112 ASSIGNMENT</title>
+    <style>
+        :root {
+            --bg: #0a0510;
+            --card-bg: #0e0f0e;
+            --primary: #8b5cf6;
+            --secondary: #a78bfa;
+            --text: #e2e8f0;
+            --muted: #e5ecf5;
+            --border: rgba(10, 8, 14, 0.2)
+        }
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body { 
+            font-family: 'Inter', -apple-system, sans-serif; 
+            background: var(--bg); 
+            color: var(--text); 
+            line-height: 1.6; 
+            padding: 2rem 1rem;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .container { 
+            max-width: 900px; 
+            width: 100%;
+            background: var(--card-bg); 
+            border-radius: 2rem; 
+            overflow: hidden; 
+            box-shadow: 0 25px 50px -12px rgba(1, 46, 0, 0.5); 
+            border: 1px solid var(--border);
+            position: relative;
+        }
+        .container::before {
+            content: '';
+            position: absolute;
+            top: -100px;
+            right: -100px;
+            width: 300px;
+            height: 300px;
+            background: radial-gradient(circle, rgba(139, 92, 246, 0.1) 0%, transparent 70%);
+            z-index: 0;
+        }
+        .profile-img-container {
+            width: 150px;
+            height: 150px;
+            margin: 0 auto 1.5rem;
+            border-radius: 50%;
+            border: 4px solid var(--primary);
+            overflow: hidden;
+            background: rgba(139, 92, 246, 0.1);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 0 20px rgba(139, 92, 246, 0.3);
+        }
+        .profile-img-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        header { 
+            background: linear-gradient(135deg, #012611 0%, #1a1025 100%); 
+            color: white; 
+            padding: 4rem 2rem; 
+            text-align: center;
+            border-bottom: 1px solid var(--border);
+            position: relative;
+            z-index: 1;
+        }
+        header h1 { 
+            font-size: 2.5rem; 
+            margin-bottom: 0.5rem; 
+            background: linear-gradient(to right, #fff, var(--primary));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            letter-spacing: -0.02em;
+        }
+        header p { color: var(--secondary); font-weight: 600; text-transform: uppercase; letter-spacing: 0.1em; font-size: 0.9rem; }
+        .matric { 
+            display: inline-block; 
+            margin-top: 1.5rem; 
+            background: rgba(13, 18, 1, 0.1); 
+            padding: 0.5rem 1.25rem; 
+            border-radius: 2rem; 
+            font-size: 0.85rem; 
+            border: 1px solid var(--border);
+            color: var(--secondary);
+            font-weight: 500;
+        }
+        .grid { display: grid; grid-template-columns: 1fr; position: relative; z-index: 1; }
+        @media (min-width: 768px) { .grid { grid-template-columns: 300px 1fr; } }
+        .sidebar { padding: 3rem 2rem; background: rgba(2, 64, 3, 0.2); border-right: 1px solid var(--border); }
+        .main { padding: 3rem 2rem; }
+        section { margin-bottom: 3rem; }
+        h2 { 
+            font-size: 0.7rem; 
+            text-transform: uppercase; 
+            letter-spacing: 0.2em; 
+            color: var(--primary); 
+            margin-bottom: 1.5rem; 
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        h2::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+        .info-item { margin-bottom: 1.25rem; }
+        .info-label { color: var(--muted); font-weight: 700; display: block; font-size: 0.65rem; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 4px; }
+        .info-value { font-size: 0.95rem; font-weight: 500; }
+        .edu-item { position: relative; padding-left: 2rem; margin-bottom: 2rem; }
+        .edu-item::before { 
+            content: ''; 
+            position: absolute; 
+            left: 0; 
+            top: 0.4rem; 
+            width: 12px; 
+            height: 12px; 
+            background: var(--card-bg); 
+            border: 2px solid var(--primary);
+            border-radius: 4px; 
+            z-index: 2;
+        }
+        .edu-item::after { 
+            content: ''; 
+            position: absolute; 
+            left: 5px; 
+            top: 1.2rem; 
+            bottom: -1.5rem; 
+            width: 1px; 
+            background: var(--border); 
+            z-index: 1;
+        }
+        .edu-item:last-child::after { display: none; }
+        .edu-title { font-weight: 700; font-size: 1.1rem; color: white; margin-bottom: 4px; }
+        .edu-sub { font-size: 0.9rem; color: var(--secondary); font-weight: 500; }
+        .summary-box {
+            background: linear-gradient(135deg, rgba(187, 233, 220, 0.05) 0%, rgba(0,0,0,0) 100%);
+            padding: 2rem;
+            border-radius: 1.5rem;
+            border: 1px solid var(--border);
+        }
+        .summary { font-size: 1rem; color: var(--muted); font-style: italic; line-height: 1.8; }
+        footer { 
+            text-align: center; 
+            padding: 2rem; 
+            font-size: 0.7rem; 
+            color: var(--muted); 
+            text-transform: uppercase; 
+            letter-spacing: 0.3em; 
+            border-top: 1px solid var(--border);
+            background: rgba(174, 232, 206, 0.3);
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="profile-img-container">
+                <img src="avatar.jpg" alt="Reuben Dominic" referrerPolicy="no-referrer">
+            </div>
+            <h1>REUBEN DOMINIC</h1>
+            <p>Software Engineering Student</p>
+            <div class="matric">2025/1/107607SW</div>
+        </header>
+        <div class="grid">
+            <div class="sidebar">
+                <section>
+                    <h2>Contact</h2>
+                    <div class="info-item">
+                        <span class="info-label">Email</span>
+                        <span class="info-value">reubendominic09@gmail.com</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Phone</span>
+                        <span class="info-value">08126978934</span>
+                    </div>
+                </section>
+                <section>
+                    <h2>Biodata</h2>
+                    <div class="info-item"><span class="info-label">DOB</span><span class="info-value">29th October </span></div>
+                    <div class="info-item"><span class="info-label">Nationality</span><span class="info-value">Nigerian</span></div>
+                    <div class="info-item"><span class="info-label">State</span><span class="info-value">Benue</span></div>
+                    <div class="info-item"><span class="info-label">Religion</span><span class="info-value">Christian</span></div>
+                    <div class="info-item"><span class="info-label">Tribe</span><span class="info-value">Idoma</span></div>
+                </section>
+            </div>
+            <div class="main">
+                <section>
+                    <h2 style="font-size: 1.5rem; color: white; text-transform: none; border: none; letter-spacing: -0.02em; margin-bottom: 2rem;">Education</h2>
+                    <div class="edu-item">
+                        <div class="edu-title">Federal University of Technology Minna</div>
+                        <div class="edu-sub">B.Tech Software Engineering (Current)</div>
+                    </div>
+                    <div class="edu-item">
+                        <div class="edu-title">Day Secondary School, Pyata</div>
+                        <div class="edu-sub">Secondary Education</div>
+                    </div>
+                    <div class="edu-item">
+                        <div class="edu-title">Nyikangbe primary school</div>
+                        <div class="edu-sub">Primary Education</div>
+                    </div>
+                </section>
+                <section>
+                    <div class="summary-box">
+                        <h2 style="font-size: 1.2rem; color: white; text-transform: none; border: none; letter-spacing: -0.02em; margin-bottom: 1rem;">Vision</h2>
+                        <p class="summary">
+                            "Driven by a Love for technology and a curiosity into tech, I aim to use my Software Engineering background to build solutions that make a meaningful impact in the digital landscape."
+                        </p>
+                    </div>
+                </section>
+            </div>
+        </div>
+        <footer>
+            Created by Reuben Dominic • 2025/1/107607SW
+        </footer>
+    </div>
+</body>
+</html>

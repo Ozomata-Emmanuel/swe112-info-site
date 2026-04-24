@@ -1,0 +1,131 @@
+/* Default Light Mode */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #4facfe, #00f2fe);
+    margin: 0;
+    padding: 0;
+}
+
+/* Card */
+.card {
+    width: 90%;
+    max-width: 500px;
+    background: white;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: scale(1.03);
+}
+
+/* Image */
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 4px solid #4facfe;
+    transition: transform 0.3s;
+}
+
+.profile-img:hover {
+    transform: scale(1.1);
+}
+
+/* Text */
+h1 {
+    margin: 10px 0 5px;
+    color: #333;
+}
+
+.title {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.info p {
+    margin: 6px 0;
+    font-size: 14px;
+}
+
+/* Sections */
+.section {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.section h2 {
+    border-left: 5px solid #4facfe;
+    padding-left: 10px;
+    color: #333;
+}
+
+.section p, .section li {
+    font-size: 14px;
+    color: #444;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* Button */
+.btn {
+    margin-top: 20px;
+    padding: 10px 20px;
+    border: none;
+    background: #4facfe;
+    color: white;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #007bff;
+    transform: translateY(-2px);
+}
+
+/* 📱 Mobile Responsiveness */
+@media (max-width: 500px) {
+    .card {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 20px;
+    }
+
+    .profile-img {
+        width: 100px;
+        height: 100px;
+    }
+}
+
+/* 🌙 Dark Mode */
+@media (prefers-color-scheme: dark) {
+    body {
+        background: #121212;
+    }
+
+    .card {
+        background: #1e1e1e;
+        color: white;
+    }
+
+    .section h2 {
+        color: #4facfe;
+    }
+
+    .section p, .section li, .info p {
+        color: #ddd;
+    }
+
+    .title {
+        color: #aaa;
+    }
+}

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile </title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+button {
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    background: grey;
+    color: white;
+    cursor: pointer;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+}
+#modeBtn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+}
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+           background: url("C:\Users\HomePC\Downloads\4k-tech-is47tflksnjppr5v.jpg") no-repeat center/cover;
+            background-color: #777;
+        }
+ /* Dark Mode */
+        .dark {
+            background: #444 !important;
+            color: rgba(247, 249, 245, 0.601);
+        }
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        .card {
+            background: #d6d2d2;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+ .dark .card {
+            background: rgba(21, 20, 20, 0.8);
+            color: #fff;
+        }
+ .dark .header h1 ¨{
+    color: #fff;
+ }
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            color: #fff;
+            border-radius: 15px;
+        }
+
+        header img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #333;
+            margin-bottom: 10px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+            color: rgb(84, 37, 37);
+        }
+
+        header p {
+            font-size: 14px;
+            color: #333;
+        }s
+
+        h2 {
+            margin-bottom: 10px;
+            color: blue;
+        }
+
+        .info p {
+            margin: 6px 0;
+            font-size: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 6px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 22px;
+            }
+
+            .card {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+<body onload="welcomeMessage()"></body>
+<div class="container">
+
+    <!-- Header -->
+    <header class="card">
+        <img src="1776884385657.jpg" alt="profile Photo">
+        <h1>Okezie Chisom Lawrence</h1>
+        <p><strong>Matric Number: 2025/1/102630SW </strong></p>
+    </header>
+
+    <!-- Contact Info -->
+    <div class="card info">
+        <h2>Contact Information</h2>
+        <p><strong>Email:</strong> okezielaw70@gmail.com</p>
+        <p><strong>Phone:</strong> +234-9138869765</p>
+        <p><strong>Date of Birth:</strong> October 27</p>
+    </div>
+
+    <!-- About -->
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I am an aspiring AI Engineer with a growing passion for Artificial Intelligence and training and building AI models. Even with the fact that I'm still learner in this field of endeavour, I have acheived a role of a python Intermidiate programmer, and have had experience with Machine learning softwares like Jupyter  
+            and continuously expanding my knowledge in AI and machine Learning. I also strive to create both simple and complex responsive AI and Machine Learning models; and also learning new technologies that improve user experience. I am motivated to develop my skills and become a professional AI Engineer in the tech industry in its fast growing economy.
+    </div>
+
+    <!-- Education -->
+    <div class="card">
+        <h2>Education</h2>
+        <ul>
+            <li><strong>University Attended:</strong> Federal University of Technology, Minna, Niger State. </li>
+            <li><strong>Secondary School Attended:</strong> Peculiar International College, Jos, Plateau State.</li>
+           
+        </ul>
+    </div>
+
+    <!-- Extra -->
+    <div class="card">
+        <h2>Additional Information</h2>
+        <p>
+            Skills: Python, Basic JavaScript, HTML and CSS. <br>
+            Hobbies: Coding, Reading, Gaming. <br>
+            Goal: Aspiring Artificial Intelligence(AI) Engineer.
+        </p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Okezie Chisom</p>
+    </footer>
+
+</div>
+
+
+</body>
+</html>

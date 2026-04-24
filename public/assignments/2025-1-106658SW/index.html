@@ -1,78 +1,128 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Samuel Lakamo · Mini Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Samuel Lakamo — Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
+<div class="page">
 
-<div class="portfolio-container">
+  <!-- HERO -->
   <div class="hero">
-    <div class="profile-image">
-  
-      <img 
-        src="profile.jpg" 
-        alt="Samuel Lakamo portrait"
-        loading="lazy"
-      >
+    <div class="photo-wrap">
+      <img src="profile.jpeg" alt="Samuel Lakamo">
+      <div class="photo-ring"></div>
     </div>
-    <div class="hero-text">
-      <h1>Samuel Lakamo</h1>
-      <div class="hero-tag">software engineering · builder · FUT Minna</div>
-    </div>
-  </div>
-
-  <div class="info-grid">
-    <div class="info-row">
-      <div class="info-label">Matric No.</div>
-      <div class="info-value">
-        <span class="matric-highlight">2025/1/106658SW</span>
+    <div class="hero-info">
+      <h1 class="name">Samuel <em>Lakamo</em></h1>
+      <div class="role-line">
+        <span class="role-chip">Software Engineering</span>
+        <div class="role-dot"></div>
+        <span class="role-chip">FUT Minna</span>
+        <div class="role-dot"></div>
+        <span class="role-chip">100 Level</span>
       </div>
     </div>
+  </div>
 
-    <div class="info-row">
-      <div class="info-label">Department</div>
-      <div class="info-value">Software Engineering</div>
+  <!-- CONTACT -->
+  <section>
+    <div class="sec-label">Contact & Identity</div>
+    <div class="contact-grid">
+      <div class="contact-cell">
+        <div class="cell-label">Full Name</div>
+        <div class="cell-value">Samuel Lakamo</div>
+      </div>
+      <div class="contact-cell">
+        <div class="cell-label">Matric Number</div>
+        <div class="cell-value mono">2025/1/106658SW</div>
+      </div>
+      <div class="contact-cell">
+        <div class="cell-label">Email Address</div>
+        <div class="cell-value">lakamosamuel7@gmail.com</div>
+      </div>
+      <div class="contact-cell">
+        <div class="cell-label">Phone Number</div>
+        <div class="cell-value">09132709107</div>
+      </div>
+      <div class="contact-cell">
+        <div class="cell-label">Date of Birth</div>
+        <div class="cell-value">19th September</div>
+      </div>
+      <div class="contact-cell">
+        <div class="cell-label">Portfolio</div>
+        <div class="cell-value"><a href="https://bigsammy.vercel.app" style="color:var(--gold); text-decoration:none;">bigsammy.vercel.app</a></div>
+      </div>
     </div>
-  </div>
+  </section>
 
-  <div class="accent-block">
-    <p><strong>Faculty</strong> &nbsp;·&nbsp; School of Information and Communication Technology (SICT)</p>
-    <p><strong>Institution</strong> &nbsp;·&nbsp; Federal University of Technology, Minna (FUT Minna)</p>
-    <p><strong>Current Level</strong> &nbsp;·&nbsp; 100 Level</p>
-  </div>
+  <!-- ABOUT -->
+  <section>
+    <div class="sec-label">About</div>
+    <p class="about-text">"I build software the way a craftsman builds furniture — with deliberate care for every joint and surface."</p>
+    <p class="about-normal">
+      My name is Samuel Lakamo, a Software Engineering student at the Federal University of Technology, Minna. I am driven by a deep curiosity for how technology works at its core — from the logic of algorithms to the elegance of a well-crafted interface. I approach every problem with patience and a desire to understand it fully before writing a single line of code.
+      <br><br>
+      Beyond academics, I am actively building skills in frontend and backend development, working toward becoming an engineer who can architect scalable systems and design interfaces that feel genuinely intuitive. I believe in learning in public, shipping real things, and growing through deliberate practice.
+    </p>
+  </section>
 
-  <div class="bio-statement">
-    <span style="font-weight: 500; color: #1f6392;">▹ focus areas</span> — clean code, system fundamentals, and front-end craftsmanship. Building a strong foundation in software engineering with a passion for minimal, purposeful design.
-  </div>
-
-  <div class="divider-light"></div>
-
-  <div style="margin-top: 0.5rem;">
-    <p style="font-size: 0.85rem; color: #306e9a; letter-spacing: 0.3px; margin-bottom: 0.7rem;">CURRENT EXPLORATIONS</p>
-    <div style="display: flex; flex-wrap: wrap; gap: 0.8rem;">
-      <span style="background: #eef3fc; padding: 0.25rem 1rem; border-radius: 40px; font-size: 0.8rem; color: #1a5a86;">Frontend - React.js</span>
-      <span style="background: #eef3fc; padding: 0.25rem 1rem; border-radius: 40px; font-size: 0.8rem; color: #1a5a86;">UI simplicity</span>
-         <span style="background: #eef3fc; padding: 0.25rem 1rem; border-radius: 40px; font-size: 0.8rem; color: #1a5a86;">Backend Node.js</span>
-      <span style="background: #eef3fc; padding: 0.25rem 1rem; border-radius: 40px; font-size: 0.8rem; color: #1a5a86;">algorithmic thinking</span>
-       <span style="background: #eef3fc; padding: 0.25rem 1rem; border-radius: 40px; font-size: 0.8rem; color: #1a5a86;">Scalable system design & Architecture</span>
-       <span style="background: #eef3fc; padding: 0.25rem 1rem; border-radius: 40px; font-size: 0.8rem; color: #1a5a86;">Dev Oops</span>
+  <!-- EDUCATION -->
+  <section>
+    <div class="sec-label">Education</div>
+    <div class="edu-list">
+      <div class="edu-item">
+        <div>
+          <div class="edu-name">Federal University of Technology, Minna</div>
+          <div class="edu-sub">B.Tech Software Engineering &nbsp;·&nbsp; SICT &nbsp;·&nbsp; 100 Level</div>
+        </div>
+        <div class="edu-badge">University</div>
+      </div>
+      <div class="edu-item">
+        <div>
+          <div class="edu-name">Government Secondary School, Gawu Abaji</div>
+          <div class="edu-sub">Area Council, Abuja &nbsp;·&nbsp; Secondary Education</div>
+        </div>
+        <div class="edu-badge">Secondary</div>
+      </div>
     </div>
-  </div>
+  </section>
 
-  <div style="display: flex; margin-top: 20px; align-items: center; text-align: center; gap: 7px;">
-    <div style="font-size: 1rem; color: #306e9a; letter-spacing: 0.3px; margin-bottom: 0.7rem;">
-        Get more info: 
+  <!-- EXPLORATIONS -->
+  <section>
+    <div class="sec-label">Current Explorations</div>
+    <div class="skills-wrap">
+      <span class="skill-tag">React.js</span>
+      <span class="skill-tag">Node.js</span>
+      <span class="skill-tag">UI / UX Design</span>
+      <span class="skill-tag">Algorithmic Thinking</span>
+      <span class="skill-tag">System Architecture</span>
+      <span class="skill-tag">DevOps Fundamentals</span>
+      <span class="skill-tag">Clean Code Principles</span>
     </div>
-    <div style="font-size: 1rem;letter-spacing: 0.3px; margin-bottom: 0.7rem;""><a href="https://bigsammy.vercel.app">view porfolio</a></div>
-  </div>
+  </section>
 
-  <div class="portfolio-footer">
-    Samuel Lakamo · mini portfolio · SICT, FUT Minna
-  </div>
+  <!-- ADVICE -->
+  <section>
+    <div class="sec-label">A Note to Self</div>
+    <div class="advice-card">
+      <div class="advice-icon">◈</div>
+      <div class="advice-text">
+        <strong>Start deep, not wide.</strong> At 100 level, the temptation is to chase every framework and trend. Resist it. Master the fundamentals — data structures, how the web works, clean logic — and every tool you pick up later will feel intuitive. The engineers who stand out five years from now are the ones who understood <em>why</em>, not just <em>how</em>.
+      </div>
+    </div>
+  </section>
+
 </div>
+
+<!-- FOOTER -->
+<footer style="max-width:860px; margin:0 auto; padding: 0 40px 40px;">
+  <div class="footer-name">Samuel Lakamo</div>
+  <div class="footer-link"><a href="https://bigsammy.vercel.app" target="_blank">↗ View Full Portfolio</a></div>
+</footer>
 
 </body>
 </html>

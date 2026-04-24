@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile | FUTM-SWE112</title>
+    <style>
+        :root {
+            /* Deep Espresso Background */
+            --bg-primary: #12100e;
+            /* Subtle warm gradient for depth */
+            --bg-gradient: radial-gradient(circle at top right, #2a2018 0%, #1a1510 40%, #12100e 100%);
+
+            /* Dark Coffee Card Background */
+            --card-bg: #1a1612;
+            /* Warm dark brown border */
+            --card-border: #332a22;
+
+            /* Warm Off-White Text */
+            --text-primary: #f5f0e6;
+            /* Muted Beige/Gold Text */
+            --text-secondary: #a89b8c;
+
+            /* Terracotta/Bronze Accent (Matching the sweater) */
+            --accent: #c47f4a;
+            /* Soft Bronze Glow */
+            --accent-glow: rgba(196, 127, 74, 0.15);
+
+            --divider: #3e3228;
+
+            /* Elegant Serif Font */
+            --font-heading: Georgia, 'Times New Roman', serif;
+            --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--font-body);
+            background: var(--bg-primary);
+            background-image: var(--bg-gradient);
+            color: var(--text-primary);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 2rem 1rem;
+            line-height: 1.6;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 720px;
+            background: var(--card-bg);
+            border: 1px solid var(--card-border);
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(196, 127, 74, 0.08);
+            overflow: hidden;
+        }
+
+        .profile-header {
+            text-align: center;
+            padding: 2.5rem 2rem 1.5rem;
+            background: linear-gradient(180deg, var(--accent-glow) 0%, transparent 100%);
+            border-bottom: 1px solid var(--card-border);
+        }
+
+        .profile-image-wrapper {
+            width: 140px;
+            height: 140px;
+            margin: 0 auto 1.5rem;
+            border-radius: 50%;
+            padding: 4px;
+            /* Updated gradient to match the warm sweater tone */
+            background: linear-gradient(135deg, var(--accent), #a05e2e);
+            box-shadow: 0 0 25px var(--accent-glow);
+        }
+
+        .profile-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 3px solid var(--card-bg);
+            display: block;
+        }
+
+        .name {
+            font-family: var(--font-heading);
+            font-size: 2.4rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            color: var(--text-primary);
+            margin-bottom: 0.3rem;
+        }
+
+        .matric {
+            color: var(--accent);
+            font-size: 0.95rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+        }
+
+        .profile-content {
+            padding: 2rem;
+        }
+
+        section {
+            margin-bottom: 2rem;
+        }
+
+        section:last-child {
+            margin-bottom: 0;
+        }
+
+        h2 {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            margin-bottom: 1rem;
+            position: relative;
+            padding-bottom: 0.6rem;
+        }
+
+        h2::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 50px;
+            height: 3px;
+            /* Gradient underline matching the warm theme */
+            background: linear-gradient(90deg, var(--accent), transparent);
+            border-radius: 2px;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        li {
+            margin-bottom: 0.8rem;
+            color: var(--text-secondary);
+        }
+
+        li strong {
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        p {
+            color: var(--text-secondary);
+        }
+
+        .contact-info li {
+            display: flex;
+            gap: 0.5rem;
+            align-items: baseline;
+        }
+
+        .contact-info li::before {
+            content: '◆';
+            color: var(--accent);
+            font-size: 0.6rem;
+            margin-right: 0.5rem;
+            opacity: 0.8;
+        }
+
+        .profile-footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: #0f0d0b;
+            border-top: 1px solid var(--card-border);
+            color: var(--text-secondary);
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                border-radius: 12px;
+            }
+
+            .name {
+                font-size: 1.9rem;
+            }
+
+            .profile-content {
+                padding: 1.5rem;
+            }
+
+            h2 {
+                font-size: 1.3rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="profile-header">
+            <div class="profile-image-wrapper">
+                <img src="Pro.jpg" alt="Profile Picture" class="profile-image">
+            </div>
+            <h1 class="name">Shankyula Orbem Victor</h1>
+            <p class="matric">2025/1/103038SW</p>
+        </header>
+
+        <main class="profile-content">
+            <section class="contact-info">
+                <h2>Contact Details</h2>
+                <ul>
+                    <li><strong>Email:</strong> orbemshankyula@gmail.com</li>
+                    <li><strong>Phone:</strong> 08054525200</li>
+                    <li><strong>Date of Birth:</strong> 13th August</li>
+                </ul>
+            </section>
+
+            <section class="about">
+                <h2>About Me</h2>
+                <p>I design and launch AI-powered web apps, combine tech with business, and focus on skills that make
+                    money—always learning, always improving and also love sports.</p>
+            </section>
+
+            <section class="education">
+                <h2>Education</h2>
+                <ul>
+                    <li><strong>University:</strong> Federal University of Technology, Minna B.Tec. Software Engineering
+                        (2025 – Present)</li>
+                    <li><strong>High School:</strong> Vaatia College Makurdi (2022 – 2025)</li>
+                    <li><strong>Certifications:</strong> Web design and Development (SACS Computers, 2023)</li>
+                </ul>
+            </section>
+
+            <section class="additional">
+                <h2>Additional Information</h2>
+                <p>Skills: Web Development, Digital Marketing, <br>
+                    Interests: Coding, Basketball, Tech<br>
+                    Languages: English (Fluent), French (Intermediate), Tiv</p>
+            </section>
+        </main>
+
+        <footer class="profile-footer">
+            &copy; 2026 shanksdev | FUTM-SWE112 Assignment
+        </footer>
+    </div>
+</body>
+
+</html>
