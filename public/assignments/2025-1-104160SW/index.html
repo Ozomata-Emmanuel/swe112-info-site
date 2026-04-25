@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Halima Damilola Oyeyemi | Profile Card</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: linear-gradient(145deg, #f5f7fc 0%, #e9eef4 100%);
+            font-family: 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+            padding: 2rem 1.5rem;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* main card container */
+        .profile-card {
+            max-width: 980px;
+            width: 100%;
+            margin: 0 auto;
+            background-color: #ffffff;
+            border-radius: 2rem;
+            box-shadow: 0 25px 45px -12px rgba(0, 0, 0, 0.2), 0 8px 18px rgba(0, 0, 0, 0.05);
+            overflow: hidden;
+            transition: all 0.2s ease;
+        }
+
+        /* header / top accent */
+        .accent-header {
+            background: #2c3e66;
+            height: 8px;
+            width: 100%;
+        }
+
+        /* main inner content */
+        .content-inner {
+            padding: 2rem 2rem 2.5rem 2rem;
+        }
+
+        /* flex layout: image + main info */
+        .hero-section {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+            margin-bottom: 2.2rem;
+            border-bottom: 2px solid #f0f2f7;
+            padding-bottom: 1.8rem;
+        }
+
+        .image-area {
+            flex-shrink: 0;
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 170px;
+            height: 170px;
+            object-fit: cover;
+            border-radius: 50%;
+            box-shadow: 0 12px 24px -8px rgba(0, 0, 0, 0.25);
+            border: 4px solid white;
+            background: #f8f9fc;
+            transition: transform 0.2s;
+        }
+
+        .profile-img:hover {
+            transform: scale(1.02);
+        }
+
+        .name-title h1 {
+            font-size: 2.1rem;
+            font-weight: 700;
+            color: #1e2a3e;
+            letter-spacing: -0.3px;
+            margin-bottom: 0.5rem;
+        }
+
+        .matric-badge {
+            display: inline-block;
+            background: #eef2fa;
+            color: #2c3e66;
+            padding: 0.3rem 1rem;
+            border-radius: 60px;
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-top: 0.25rem;
+        }
+
+        .contact-details {
+            margin-top: 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1rem;
+            row-gap: 0.6rem;
+        }
+
+        .contact-chip {
+            background: #f7f9fd;
+            border-radius: 100px;
+            padding: 0.4rem 1rem;
+            font-size: 0.85rem;
+            font-weight: 500;
+            color: #1f2b48;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            border: 1px solid #e2e8f2;
+        }
+
+        .contact-chip span:first-child {
+            font-weight: 600;
+            color: #4a5b7a;
+        }
+
+        /* short write-up section */
+        .write-up {
+            background: #fafcff;
+            padding: 1rem 1.4rem;
+            border-radius: 1.5rem;
+            margin: 1.8rem 0 2rem 0;
+            border-left: 5px solid #2c3e66;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.02);
+        }
+
+        .write-up p {
+            font-size: 1rem;
+            line-height: 1.5;
+            color: #2d3a4b;
+            font-weight: 450;
+        }
+
+        /* info grid: education + extra */
+        .info-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.8rem;
+            margin-top: 0.8rem;
+        }
+
+        .info-card {
+            flex: 1;
+            min-width: 200px;
+            background: #ffffff;
+            border-radius: 1.2rem;
+            padding: 1.2rem 1.5rem;
+            border: 1px solid #eef2f8;
+            box-shadow: 0 5px 12px rgba(0, 0, 0, 0.02);
+            transition: all 0.2s;
+        }
+
+        .info-card h3 {
+            font-size: 1.25rem;
+            font-weight: 600;
+            margin-bottom: 0.9rem;
+            color: #1f2c46;
+            border-left: 3px solid #8ba0c0;
+            padding-left: 12px;
+        }
+
+        .info-card p, .info-card li {
+            color: #2c3e50;
+            font-size: 0.95rem;
+            line-height: 1.45;
+        }
+
+        .edu-detail {
+            margin-bottom: 0.5rem;
+        }
+
+        .additional-list {
+            list-style-type: none;
+            padding-left: 0;
+        }
+        .additional-list li {
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .bullet-icon {
+            display: inline-block;
+            width: 6px;
+            height: 6px;
+            background-color: #2c3e66;
+            border-radius: 50%;
+            margin-right: 8px;
+        }
+
+        hr {
+            margin: 1rem 0 0.5rem;
+            border: none;
+            border-top: 1px solid #e9edf2;
+        }
+
+        .dob-highlight {
+            background: #fef6e0;
+            border-radius: 24px;
+            padding: 0.1rem 1rem;
+            width: fit-content;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 0.7rem;
+            color: #8b9ab0;
+            margin-top: 2rem;
+            border-top: 1px solid #edf2f8;
+            padding-top: 1.2rem;
+        }
+
+        @media (max-width: 680px) {
+            .content-inner {
+                padding: 1.5rem;
+            }
+            .name-title h1 {
+                font-size: 1.6rem;
+            }
+            .hero-section {
+                flex-direction: column;
+                text-align: center;
+            }
+            .contact-details {
+                justify-content: center;
+            }
+            .info-card {
+                text-align: left;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-card">
+        <div class="accent-header"></div>
+        <div class="content-inner">
+            <!-- hero section : photo + personal intro -->
+            <div class="hero-section">
+                <div class="image-area">
+                    <img src="image.jpeg.jpeg" alt="Oyeyemi Halima Damilola portrait" class="profile-img" onerror="this.onerror=null; this.src='https://placehold.co/400x400?text=📷+Your+Photo'; this.style.objectFit='cover';">
+                </div>
+                <div>
+                    <div class="name-title">
+                        <h1>Oyeyemi Halima Damilola</h1>
+                        <div class="matric-badge">🎓 2025/1/104160SW</div>
+                    </div>
+                    <div class="contact-details">
+                        <div class="contact-chip"><span>📧 Email</span> halimaoyeyemi2006@gmail.com</div>
+                        <div class="contact-chip"><span>📞 Phone</span> 08133446842</div>
+                        <div class="contact-chip"><span>🎂 Date of Birth</span> 05 / 09</div>
+                    </div>
+                </div>
+            </div>
+            <!-- education + additional info (two column layout) -->
+            <div class="info-grid">
+                <!-- left side: Education details -->
+                <div class="info-card">
+                    <h3>📚 Education</h3>
+                    <div class="edu-detail">
+                        <p><strong>Federal University of Technology Minna</strong><br>Niger State, Nigeria</p>
+                        <p style="margin-top: 8px; font-size: 0.9rem;">Bachelor's degree candidate · Information Technology / Software Engineer pathway</p>
+                        <p style="margin-top: 4px; opacity: 0.8;">🌍 Niger State, Nigeria</p>
+                    </div>
+                </div>
+
+                <!-- right side: Additional information (personal flair + hobbies) -->
+                <div class="info-card">
+                    <h3>✨ Additional info</h3>
+                    <ul class="additional-list">
+                        <li>📖 <strong>Avid reader</strong> — fiction, personal growth, and tech articles.</li>
+                        <li>👗 <strong>Fashion design enthusiast</strong> — sketching & tailoring modern styles.</li>
+                        <li>💻 <strong>Tech explorer</strong> — learning front-end development & UI concepts.</li>
+                        <li>🌱 Always curious, always growing — loves learning languages and design tools.</li>
+                        <li>🏆 Fun fact: I combine aesthetics from fashion into user-friendly digital experiences.</li>
+                    </ul>
+                    <hr>
+                    <div class="dob-highlight" style="margin-top: 10px;">
+                        🧁 Born on 5th September | Virgo · detail-oriented & creative
+                    </div>
+                </div>
+            </div>
+                          <!-- short write-up about myself -->
+            <div class="write-up">
+                <p>✨ <strong>About me</strong> — I love reading books and discovering new things every day. Apart from that, I’m deeply into fashion designing and I also have a strong passion for tech. I believe creativity blends beautifully with logic, and I strive to bring that balance into everything I do.</p>
+            </div>
+            <!-- mini extra row: languages / interest summary (optional but adds warmth) -->
+            <div style="display: flex; flex-wrap: wrap; gap: 1rem; justify-content: space-between; margin-top: 1.2rem; background: #fefef9; border-radius: 24px; padding: 0.8rem 1.2rem;">
+                <div style="font-size: 0.85rem;"><span style="font-weight:600;">💡 Current focus:</span> HTML/CSS & responsive design</div>
+                <div style="font-size: 0.85rem;"><span style="font-weight:600;">🎯 Goal:</span> Build elegant interfaces & fashion-tech projects</div>
+                <div style="font-size: 0.85rem;"><span style="font-weight:600;">📍 Location:</span> Minna, Niger State</div>
+            </div>
+            <footer>
+                © 2026 — Oyeyemi Halima Damilola | simple profile | HTML & CSS only
+            </footer>
+        </div>
+    </div>
+</body>
+</html>

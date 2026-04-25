@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daniel Enyia | Portfolio</title>
+    <style>
+        /* NEON ORANGE & DEEP BLACK THEME */
+        :root {
+            --bg-color: #050505;       
+            --card-bg: #0a0a0a;        
+            --accent-color: #f97316;   
+            --glow-color: rgba(249, 115, 22, 0.5);
+            --text-primary: #ffffff;
+            --text-secondary: #a1a1aa;
+        }
+
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-primary);
+            margin: 0;
+            padding: 50px 20px;
+            display: flex;
+            justify-content: center;
+        }
+
+        /* 1. GLOWING CARD */
+        .card {
+            background: var(--card-bg);
+            max-width: 800px;
+            width: 100%;
+            border-radius: 24px;
+            box-shadow: 0 0 20px rgba(0,0,0,1);
+            overflow: hidden;
+            border: 1px solid #222;
+            transition: all 0.4s ease;
+        }
+
+        .card:hover {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 30px var(--glow-color);
+        }
+
+        /* 2. IMAGE EFFECTS */
+        .image-wrapper {
+            width: 100%;
+            height: 400px;
+            overflow: hidden;
+            background: #000;
+            position: relative;
+            border-bottom: 2px solid #111;
+        }
+
+        .profile-img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: blur(5px) brightness(0.4) grayscale(100%);
+            transform: scale(1.1);
+            transition: all 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .image-wrapper:hover .profile-img {
+            filter: blur(0px) brightness(1) grayscale(0%);
+            transform: scale(1);
+        }
+
+        .content {
+            padding: 40px;
+        }
+
+        /* 3. NEON TEXT */
+        h1 {
+            margin: 0;
+            font-size: 2.8em;
+            text-align: center;
+            color: #fff;
+        
+            letter-spacing: -1px;
+        }
+
+        .tagline {
+            display: block;
+            text-align: center;
+            color: var(--accent-color);
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            font-weight: bold;
+            margin-bottom: 30px;
+            text-shadow: 0 0 8px var(--glow-color);
+        }
+
+        /* 4. GRID LAYOUT */
+        .info-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 40px;
+        }
+
+        .info-item {
+            background: #111;
+            padding: 15px;
+            border-radius: 12px;
+            border: 1px solid #222;
+            transition: all 0.3s ease;
+        }
+
+        .info-item:hover {
+            background: #161616;
+            border-color: var(--accent-color);
+            box-shadow: 0 0 15px rgba(249, 115, 22, 0.2);
+            transform: translateY(-5px);
+        }
+
+        .info-item b {
+            display: block;
+            color: var(--accent-color);
+            font-size: 0.75em;
+            margin-bottom: 5px;
+            text-transform: uppercase;
+        }
+
+        /* 5. SECTIONS */
+        .section-header {
+            color: #fff;
+            font-size: 1.4em;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin: 40px 0 20px 0;
+        }
+
+        .section-header::after {
+            content: "";
+            height: 2px;
+            flex-grow: 1;
+            background: linear-gradient(to right, var(--accent-color), transparent);
+            box-shadow: 0 0 10px var(--accent-color);
+        }
+
+        .bio-box {
+            background: #0f0f0f;
+            padding: 25px;
+            border-radius: 12px;
+            line-height: 1.8;
+            border: 1px solid #1a1a1a;
+            color: var(--text-secondary);
+        }
+
+        .bio-box.accent-right {
+            border-right: 3px solid var(--accent-color);
+            box-shadow: inset -5px 0 15px rgba(249, 115, 22, 0.05);
+        }
+
+        .edu-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .edu-list li {
+            padding: 15px;
+            margin-bottom: 10px;
+            border-radius: 10px;
+            background: #111;
+            border: 1px solid #222;
+            transition: all 0.3s ease;
+        }
+
+        .edu-list li:hover {
+            border-color: var(--accent-color);
+            box-shadow: 0 0 10px rgba(249, 115, 22, 0.2);
+            transform: translateX(10px);
+            color: var(--accent-color);
+        }
+
+        @media (max-width: 600px) {
+            .info-grid { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="image-wrapper">
+            <img src="avatar.jpeg" alt="Daniel Enyia" class="profile-img">
+        </div>
+
+        <div class="content">
+            <header>
+                <h1>Daniel Enyia</h1>
+                <span class="tagline">Creative Explorer | Web Developer</span>
+            </header>
+
+            <div class="info-grid">
+                <div class="info-item">
+                    <b>Matric Number</b>
+                    <span>2025/1/102393SW</span>
+                </div>
+                <div class="info-item">
+                    <b>Official Email</b>
+                    <span>enyiadiubt251133@st.futminna.edu.ng</span>
+                </div>
+                <div class="info-item">
+                    <b>Contact</b>
+                    <span>08136967199</span>
+                </div>
+                <div class="info-item">
+                    <b>Date of Birth</b>
+                    <span>September 1st, 2008</span>
+                </div>
+            </div>
+
+            <h2 class="section-header">Personal Profile</h2>
+            <div class="bio-box">
+                I am a unique individual studying at the Federal University of Technology, Minna. 
+                I thrive at the intersection of logic and imagination, turning complex ideas into clean, interactive digital experiences. 
+                I enjoy coding, competitive gaming, and am the proud only boy among my three siblings.
+            </div>
+
+            <h2 class="section-header">Education</h2>
+            <ul class="edu-list">
+                <li><strong>University:</strong> Federal University of Technology, Minna</li>
+                <li><strong>High School:</strong> The Incubators Secondary Academy</li>
+                <li><strong>Primary School:</strong> The Incubators Academy</li>
+            </ul>
+
+            <h2 class="section-header">Expertise</h2>
+            <div class="bio-box accent-right" style="text-align: right;">
+                I bridge the gap between <strong>Visual Design</strong> and <strong>Technical Implementation</strong>. 
+                I am passionate about clean layouts, modern typography, and building digital products 
+                that are as intuitive as they are beautiful.
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

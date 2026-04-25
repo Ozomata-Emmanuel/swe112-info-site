@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Profile</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+    margin: 0;
+}
+
+/* HEADER */
+.header {
+    background: linear-gradient(135deg, #020617, #1e293b);
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    position: relative;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+.header p {
+    margin-top: 8px;
+    color: #cbd5e1;
+}
+
+/* TOGGLE BUTTON */
+.toggle-btn {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: #1e293b;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 1000px;
+    margin: -60px auto 20px;
+    padding: 20px;
+}
+
+/* PROFILE SECTION */
+.profile {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* IMAGE BOX */
+.image-box {
+    background: #1e293b;
+    padding: 50px;
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-top: 0 !important;
+}
+
+.light-mode body {
+    background: white;
+    color: black;
+}
+
+.light-mode .header {
+    background: white;
+    color: black;
+}
+/* PICTURE */
+.image-box img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-top: 0 !important;
+    display: block;
+    margin-right: auto;
+    margin-left: auto;
+    object-position:  center 0%;
+    border: 3px solid rgba(255, 255, 255, 0.2);
+
+}
+
+/* SOCIAL LINKS */
+.social {
+    margin-top: 10px;
+}
+
+.social a {
+    color: #8b5cf6;
+    margin: 0 5px;
+    text-decoration: none;
+}
+
+/* CARD */
+.card {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 15px;
+    flex: 1;
+}
+
+/* BIODATA GRID */
+.info {
+    display: grid;
+    grid-template-columns: 120px 1fr;
+    gap: 10px;
+}
+
+.label {
+    font-weight: bold;
+}
+
+/* SKILLS */
+.skills span {
+    background: #6366f1;
+    padding: 5px 10px;
+    border-radius: 20px;
+    margin: 5px;
+    display: inline-block;
+}
+
+/* LIGHT MODE */
+.light-mode {
+    background: #f4f6f8;
+    color: black;
+}
+
+.light-mode .card,
+.light-mode .image-box {
+    background: white;
+    color: black;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+    <button onclick="toggleMode()" class="toggle-btn">🌙</button>
+
+    <h1>My Profile</h1>
+
+</div>
+
+<div class="container">
+
+    <div class="profile">
+
+      <!-- AVATAR BOX -->
+        <div class="image-box">
+          <img src="avatar.jpeg" alt="Amande selfat frederic's image">
+            <h2>Amande Selfat Frederic</h2>
+            <p>Software Engineering Student</p>
+
+            <div class="social">
+
+                <a href="https://facebook.com" target="_blank">Facebook</a>
+            </div>
+        </div>
+
+        <!-- BIODATA CARD -->
+        <div class="card">
+            <h3>Biodata</h3>
+            <div class="info">
+               <div class="label">Full name:</div>
+               <div>Amande Selfat Frederic</div>
+               <div class="label">Matriculation number:</div>
+                <div>2025/1/106103SW</div>
+
+                <div class="label">Email</div>
+                <div>selfatfredericamande@gmail.com</div>
+                
+                <div class="label">Phone:</div>
+                <div>+234 813 808 9763</div>
+
+                <div class="label">Date of birth:</div>
+                <div>December 19th, 2007</div>
+
+            </div>
+
+            <h3>Skills</h3>
+            <div class="skills">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
+        </div>
+                <div class="card">
+    <h3>About Me</h3>
+    <p>
+        I am a software engineering student passionate about building clean and modern web applications.
+        I enjoy coding, learning new technologies, and improving my skills every day.
+    </p>
+</div>
+    </div> <!-- End profile -->
+
+</div> <!-- End container -->
+
+<script>
+function toggleMode() {
+    document.body.classList.toggle('light-mode');
+    const btn = document.querySelector('.toggle-btn');
+    if (document.body.classList.contains('light-mode')) {
+        btn.textContent = '🌙';
+    } else {
+        btn.textContent = '☀️';
+    }
+}
+</script>
+
+</body>
+</html>

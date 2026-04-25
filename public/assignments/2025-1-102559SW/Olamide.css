@@ -1,0 +1,224 @@
+body {
+    background-color: rgb(12, 12, 12);
+}
+nav {
+    position: fixed;
+    left: 0;
+    top: 0;
+    right: 0;
+    background: rgba(0, 0, 0, 0.514); 
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+     height: 100px;
+}
+.root-div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.name-div { 
+    display: flex;
+    align-items: center;
+}
+.root-div h1 {
+    color: #1D9BF0;
+    font-weight: bold;
+    font-family: arial;
+    margin-left: 150px;
+    margin-top: 31px;
+}
+.gear {
+    width: 40px;
+    margin-left: 13px;
+    margin-top: 12px;
+}
+.sub-div {
+    display: flex;
+    align-items: center;
+    gap: 70px;
+    margin-right: 300px;
+}
+.sub-div p {
+    font-family: arial;
+    font-weight: bold;
+    color: #128ddf;
+}
+.sub-div p:hover {
+    cursor: pointer;
+    color: #23a4fa;
+}
+.picture {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.picture img {
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 3px solid #1D9BF0;
+    margin-top: 200px;
+    object-fit: cover;
+}
+.header h1 {
+    text-align: center;
+    font-family: arial;
+    font-weight: bold;
+    color: #1D9BF0;
+}
+.para {
+    background: rgba(0, 0, 0, 0.514); 
+    border: #128ddf;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+    border-radius: 20px;
+}
+.para p {
+    text-align: center;
+    font-weight: bold;
+    font-family: arial;
+    color: rgba(255, 255, 255, 0.781);
+}
+ .gear {
+    color: white;
+}
+.ola {
+    color: #128ddf;
+    cursor: pointer;
+}
+.profile {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.profile h2 {
+    font-family: arial;
+    font-weight: bold;
+    color: #1D9BF0;
+    margin-top: 40px;
+}
+.date-div {
+    color: #1D9BF0;
+    font-weight: bold;
+    font-family: arial;
+    line-height: 26px;
+    padding-top: 12px;
+    padding-bottom: 12px;
+    padding-left: 50px;
+    width: 700px;
+    margin-left: 300px;
+    border-radius: 8px;
+    background: rgba(0, 0, 0, 0.514); 
+    border: #128ddf; 
+}
+.school-div, .course-div, .level-div, .faculty-div {
+    color: #1D9BF0;
+    font-weight: bold;
+    font-family: arial;
+    line-height: 15px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+    padding-left: 50px;
+    width: 700px;
+    margin-left: 300px;
+    border-radius: 8px;
+    margin-top: 10px;
+    line-height: 26px;
+    background: rgba(0, 0, 0, 0.514); 
+    border: #128ddf; 
+}
+.contact {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: 100px;
+}
+.contact h3 {
+    font-family: arial;
+    font-weight: bold;
+    color: #1D9BF0;
+}
+.horizontal {
+    margin-top: 20px;
+    border: 1px solid rgba(128, 128, 128, 0.425);
+    margin-left: 100px;
+    margin-right: 100px;
+}
+.footer-div {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+.footer-div .google, .instagram, .twitter {
+    width: 32px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+.copyright {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-top: px;
+}
+.copyright h5 {
+    font-family: arial;
+    font-weight: bold;
+    color: rgba(128, 128, 128, 0.815);
+}
+* {
+    box-sizing: border-box;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+@media (max-width: 768px) {
+    .root-div {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        margin-right: 0;
+        overflow-x: auto;
+
+    }
+    .name-div {
+        margin-left: 10px;
+    }
+    .sub-div {
+        display: flex;
+        flex-direction: row;
+    }
+    .sub-div p {
+        margin-left: 80px;
+    }
+    nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 10px 15px;
+        height: auto;
+    }
+    .picture img {
+        width: 140px;
+        height: 140px;
+        margin-top: 150px;
+    }
+    .para {
+        margin-left: 20px;
+        margin-right: 20px;
+        padding: 15px;
+    }
+    .date-div, .school-div, .course-div, .level-div, .faculty-div {
+        width: auto;
+        margin-left: 20px;
+        margin-right: 20px;
+        padding-left: 20px;
+    }
+    .horizontal {
+        margin-left: 20px;
+        margin-right: 20px;
+    }
+}

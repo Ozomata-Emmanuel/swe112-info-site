@@ -1,0 +1,87 @@
+/* Styling for a modern, clean look */
+body {
+    background-color: #f4f4f9;
+    color: #333;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+.profile-container {
+    background-color: #fff;
+    max-width: 700px;
+    width: 100%;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    padding: 40px;
+}
+
+.profile-header {
+    text-align: center;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+/* Image styling - matches "Clear picture" requirement */
+.profile-img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #0056b3;
+    margin-bottom: 15px;
+}
+
+h1 {
+    margin: 10px 0 5px;
+    color: #0056b3;
+}
+
+.matric {
+    font-weight: bold;
+    color: #666;
+}
+
+.info-section {
+    margin-bottom: 25px;
+}
+
+h2 {
+    font-size: 1.2rem;
+    color: #0056b3;
+    border-left: 4px solid #0056b3;
+    padding-left: 10px;
+    margin-bottom: 15px;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+
+.info-item {
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+footer {
+    text-align: center;
+    font-size: 0.8rem;
+    color: #aaa;
+    margin-top: 30px;
+}

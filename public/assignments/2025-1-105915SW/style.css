@@ -1,0 +1,111 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #eed2f2, #dbd2f0);
+    margin: 0;
+    padding: 0;
+}
+
+/* Main container */
+.container {
+    width: 90%;
+    max-width: 750px;
+    margin: 50px auto;
+    background: rgba(254, 236, 231, 0.85);
+    padding: 35px;
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+/* Name */
+h1 {
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+    color: #1f2937;
+    margin-bottom: 5px;
+}
+
+h1::after {
+    content: "Software Engineering Student";
+    display: block;
+    font-size: 14px;
+    font-weight: 400;
+    color: #6b7280;
+    margin-top: 5px;
+}
+
+/* Profile Image */
+.profile-img {
+    display: block;
+    margin: 20px auto;
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 4px solid #2c5302;
+}
+
+/* Info box */
+.info {
+    background: #f2a4f7;
+    padding: 18px;
+    border-radius: 10px;
+    border-left: 4px solid #2c5302;
+}
+
+.info p {
+    margin: 10px 0;
+    font-size: 15px;
+    color: #374151;
+}
+
+.info strong {
+    color: #111827;
+}
+
+/* Sections */
+.section {
+    margin-top: 30px;
+}
+
+h2 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2c5364;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+h2::after {
+    content: "";
+    width: 40px;
+    height: 3px;
+    background: #2c5302;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+}
+
+/* Text */
+.section p {
+    font-size: 15px;
+    color: #4b5599;
+    line-height: 1.7;
+}
+
+/* List */
+ul {
+    padding-left: 20px;
+    color: #4b5563;
+    font-size: 15px;
+}
+
+ul li {
+    margin-bottom: 6px;
+}
+
+/* Subtle interaction */
+.container:hover {
+    box-shadow: 0 12px 35px rgba(0,0,0,0.12);
+}

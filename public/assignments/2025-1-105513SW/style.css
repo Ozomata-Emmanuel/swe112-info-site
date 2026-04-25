@@ -1,0 +1,169 @@
+:root {
+  --bg: #0b1220;
+  --panel: #111a2e;
+  --text: #e6ecff;
+  --muted: #8fa0c7;
+  --accent: #3ddc97;
+  --accent-soft: rgba(61, 220, 151, 0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* NAV */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 1.5rem 3rem;
+}
+
+.logo {
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: var(--accent);
+}
+
+.nav-links {
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: var(--muted);
+  transition: 0.3s;
+}
+
+.nav-links a:hover {
+  color: var(--accent);
+}
+
+/* HERO */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 4rem 3rem;
+  align-items: center;
+}
+
+.hero-left h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3.5rem;
+}
+
+.hero-left em {
+  color: var(--accent);
+  font-style: normal;
+}
+
+.intro {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.tagline {
+  margin: 1rem 0 2rem;
+  color: var(--muted);
+  max-width: 400px;
+}
+
+.hero-meta div {
+  margin-bottom: 0.5rem;
+}
+
+.hero-meta span {
+  color: var(--accent);
+  margin-right: 0.5rem;
+}
+
+.image-wrap {
+  position: relative;
+  width: 260px;
+}
+
+.image-wrap img {
+  width: 100%;
+  border-radius: 12px;
+}
+
+.image-wrap::after {
+  content: '';
+  position: absolute;
+  inset: -10px;
+  border: 1px solid var(--accent);
+  opacity: 0.3;
+}
+
+/* SECTIONS */
+.section {
+  padding: 4rem 3rem;
+}
+
+.section h2 {
+  font-size: 2rem;
+  margin-bottom: 2rem;
+  color: var(--accent);
+}
+
+/* ABOUT */
+.about-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 3rem;
+}
+
+.contact span {
+  color: var(--accent);
+  display: block;
+  font-size: 0.8rem;
+  text-decoration-line: none;
+}
+
+.contact p {
+  text-decoration: dotted;
+  text-decoration-line: underline;
+}
+
+/* TIMELINE */
+.timeline {
+  border-left: 2px solid var(--accent-soft);
+  padding-left: 2rem;
+}
+
+.item {
+  margin-bottom: 2rem;
+}
+
+.item h3 {
+  font-size: 1.2rem;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 2rem;
+  color: var(--muted);
+}
+
+/* RESPONSIVE */
+@media(max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+}

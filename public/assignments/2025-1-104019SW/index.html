@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile </title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+button {
+    font-size: 20px;
+    padding: 10px;
+    border: none;
+    background: grey;
+    color: white;
+    cursor: pointer;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+}
+#modeBtn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+           background-color: burlywood;
+            
+        }
+ /* Dark Mode */
+        .dark {
+            background: #111 !important;
+            color: white;
+        }
+        .container {
+            width: 90%;
+            max-width: 900px;
+            margin: 30px auto;
+        }
+
+        .card {
+            background: #fff;
+            border-radius: 15px;
+            padding: 25px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+ .dark .card {
+            background: rgba(0,0,0,0.8);
+            color: #fff;
+        }
+ .dark header h1 ¨{
+    font-size: 28px;
+            margin-bottom: 5px;
+            color: white;
+ }
+        header {
+            text-align: center;
+            padding: 30px 20px;
+            background: linear-gradient(135deg, #4facfe, #00f2fe);
+            color: #fff;
+            border-radius: 15px;
+        }
+
+        header img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #333;
+            margin-bottom: 10px;
+        }
+
+        header h1 {
+            font-size: 28px;
+            margin-bottom: 5px;
+            color: blue;
+        }
+
+        header p {
+            font-size: 14px;
+            color: #333;
+        }
+
+        h2 {
+            margin-bottom: 10px;
+            color: blue;
+        }
+
+        .info p {
+            margin: 6px 0;
+            font-size: 15px;
+        }
+
+        ul {
+            padding-left: 20px;
+        }
+
+        ul li {
+            margin-bottom: 6px;
+        }
+
+        footer {
+            text-align: center;
+            font-size: 14px;
+            color: #777;
+        }
+
+        /* Responsive */
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 22px;
+            }
+
+            .card {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+<body onload="welcomeMessage()"></body>
+<div class="container">
+
+    <!-- Header -->
+    <header class="card">
+        <img src="avatar.jpeg" alt="profile Photo">
+        <h1>Daniel Magaji Agwom</h1>
+        <p><strong>Matric Number: 2025/1/104019SW </strong></p>
+       <button onclick="toggleMode()" id="modeBtn">🌙</button>
+    </header>
+
+    <!-- Contact Info -->
+    <div class="card info">
+        <h2>Contact Information</h2>
+        <p><strong>Email:</strong> nieldrip76@gmail.com</p>
+        <p><strong>Phone:</strong> +234-9131485310</p>
+        <p><strong>Date of Birth:</strong> 16th March</p>
+    </div>
+
+    <!-- About -->
+    <div class="card">
+        <h2>About Me</h2>
+        <p>
+            I am an aspiring web developer with a growing passion for designing and building websites. I have experience working with HTML and CSS, and I am continuously expanding my knowledge in web development. I enjoy creating simple, responsive designs and learning new technologies that improve user experience. I am motivated to develop my skills and become a professional developer in the tech industry.
+    </div>
+
+    <!-- Education -->
+    <div class="card">
+        <h2>Education</h2>
+        <ul>
+            <li><strong>University:</strong> Federal University of Technology Minna </li>
+            <li><strong>Secondary School:</strong> Peculiar International College</li>
+           
+        </ul>
+    </div>
+
+    <!-- Extra -->
+    <div class="card">
+        <h2>Additional Information</h2>
+        <p>
+            Skills: HTML, CSS, Basic JavaScript <br>
+            Hobbies: Coding, Reading, Gaming <br>
+            Goal: To become a full-stack web developer.
+        </p>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Magaji Daniel</p>
+    </footer>
+
+</div>
+
+</body>
+</html>

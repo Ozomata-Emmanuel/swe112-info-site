@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Abugh Terngu Caleb | Software Engineering Portfolio</title>
+  <!-- Professional Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: radial-gradient(circle at 10% 20%, #0c0718, #03010a);
+      font-family: 'Inter', 'Poppins', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      line-height: 1.5;
+      padding: 2rem 1.5rem;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      animation: fadeIn 0.8s ease-out;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .profile-wrapper {
+      max-width: 1280px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    .profile-card {
+      background: #13101e;
+      border-radius: 2rem;
+      box-shadow: 0 30px 40px -20px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(138, 92, 255, 0.25);
+      overflow: hidden;
+      transition: transform 0.25s ease, box-shadow 0.3s ease;
+    }
+
+    .profile-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 40px 50px -18px black, 0 0 0 2px rgba(156, 110, 255, 0.5);
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.8fr;
+      gap: 0;
+    }
+
+    /* LEFT SIDEBAR */
+    .sidebar {
+      background: #0b0818;
+      padding: 2rem 1.8rem;
+      border-right: 1px solid rgba(128, 90, 255, 0.3);
+      display: flex;
+      flex-direction: column;
+      gap: 1.8rem;
+    }
+
+    .photo-container {
+      text-align: center;
+    }
+
+    .profile-photo {
+      width: 180px;
+      height: 180px;
+      margin: 0 auto;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #2a1d4a, #1a1236);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      box-shadow: 0 12px 28px -8px black, 0 0 0 3px #5d3bcf, 0 0 0 6px rgba(93, 59, 207, 0.3);
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .profile-photo:hover {
+      transform: scale(1.02);
+      box-shadow: 0 20px 30px -10px black, 0 0 0 3px #9b77ff, 0 0 0 8px rgba(155, 119, 255, 0.4);
+    }
+
+    .profile-photo img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .photo-note {
+      font-size: 0.7rem;
+      color: #8a79bc;
+      margin-top: 0.8rem;
+      background: #110e22;
+      display: inline-block;
+      padding: 0.2rem 0.9rem;
+      border-radius: 30px;
+      font-weight: 400;
+    }
+
+    .badge {
+      background: linear-gradient(95deg, #3a2770, #251b47);
+      color: #e2d5ff;
+      font-size: 0.7rem;
+      font-weight: 600;
+      letter-spacing: 0.4px;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      display: inline-block;
+      margin-top: 0.6rem;
+      border: 1px solid #614faf;
+    }
+
+    .info-section {
+      background: #0c0820cc;
+      backdrop-filter: blur(2px);
+      border-radius: 1.5rem;
+      padding: 1.2rem 1.2rem;
+      border: 1px solid #2e2352;
+      transition: border-color 0.2s;
+    }
+
+    .info-section:hover {
+      border-color: #9470ff;
+    }
+
+    .info-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 0.9rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .info-item:last-child {
+      margin-bottom: 0;
+    }
+
+    .info-icon {
+      width: 28px;
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .info-content {
+      flex: 1;
+    }
+
+    .info-label {
+      font-size: 0.7rem;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: #a590ec;
+      font-weight: 600;
+    }
+
+    .info-value {
+      font-weight: 500;
+      color: #f2ecff;
+      font-size: 0.92rem;
+      word-break: break-word;
+    }
+
+    .info-value a {
+      color: #c5adff;
+      text-decoration: none;
+      border-bottom: 1px solid rgba(197, 173, 255, 0.4);
+      transition: color 0.2s, border-color 0.2s;
+    }
+
+    .info-value a:hover {
+      color: white;
+      border-bottom-color: #be9eff;
+    }
+
+    /* RIGHT CONTENT */
+    .main-content {
+      padding: 2.2rem 2.2rem;
+    }
+
+    .name-title h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      font-family: 'Poppins', 'Inter', sans-serif;
+      background: linear-gradient(130deg, #f2eaff, #cdb5ff);
+      background-clip: text;
+      -webkit-background-clip: text;
+      color: transparent;
+      margin-bottom: 0.3rem;
+      letter-spacing: -0.3px;
+    }
+
+    .matric-badge {
+      display: inline-block;
+      background: #1f193b;
+      padding: 0.25rem 1rem;
+      border-radius: 24px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: #cfbeff;
+      margin-bottom: 1.6rem;
+      border: 1px solid #4d3b8c;
+      backdrop-filter: blur(2px);
+    }
+
+    .section {
+      margin-bottom: 2.2rem;
+      animation: fadeSlideUp 0.5s ease-out backwards;
+    }
+
+    .section:nth-child(1) { animation-delay: 0.05s; }
+    .section:nth-child(2) { animation-delay: 0.1s; }
+    .section:nth-child(3) { animation-delay: 0.15s; }
+
+    @keyframes fadeSlideUp {
+      from { opacity: 0; transform: translateY(12px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      margin-bottom: 1rem;
+      border-left: 4px solid #9b74ff;
+      padding-left: 0.9rem;
+      transition: border-left-color 0.2s;
+    }
+
+    .section-header:hover {
+      border-left-color: #c6aeff;
+    }
+
+    .section-header h2 {
+      font-size: 1.3rem;
+      font-weight: 600;
+      color: #e4d6ff;
+      letter-spacing: -0.2px;
+    }
+
+    .about-text {
+      background: #0f0b1f;
+      padding: 1.2rem 1.4rem;
+      border-radius: 1.2rem;
+      color: #d6ccf5;
+      line-height: 1.65;
+      font-size: 0.94rem;
+      border: 1px solid #2d2353;
+      transition: border 0.2s, box-shadow 0.2s;
+    }
+
+    .about-text:hover {
+      border-color: #7d5be6;
+      box-shadow: 0 4px 14px rgba(109, 66, 255, 0.1);
+    }
+
+    .education-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    .edu-card {
+      display: flex;
+      gap: 1rem;
+      background: #0f0b1f;
+      border-radius: 1.2rem;
+      padding: 1rem 1.2rem;
+      border: 1px solid #2e2452;
+      transition: all 0.2s;
+    }
+
+    .edu-card:hover {
+      border-color: #8b67f0;
+      background: #13102a;
+      transform: translateX(6px);
+    }
+
+    .edu-details h3 {
+      font-size: 1rem;
+      font-weight: 600;
+      color: #ede3ff;
+      margin-bottom: 0.2rem;
+    }
+
+    .edu-details p {
+      font-size: 0.84rem;
+      color: #b2a2e0;
+    }
+
+    .additional-grid {
+      background: #0f0b1f;
+      border-radius: 1.2rem;
+      padding: 1.2rem 1.4rem;
+      border: 1px solid #2e2452;
+      transition: border 0.2s;
+    }
+
+    .additional-grid:hover {
+      border-color: #7d5be6;
+    }
+
+    .skillset {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-bottom: 1.2rem;
+    }
+
+    .skill-tag {
+      background: #1e183b;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      color: #d4c2ff;
+      letter-spacing: 0.2px;
+      transition: all 0.2s;
+    }
+
+    .skill-tag:hover {
+      background: #3e2b78;
+      transform: translateY(-2px);
+    }
+
+    .bio-line {
+      color: #c5b6f5;
+      font-size: 0.84rem;
+      margin-top: 0.6rem;
+      border-top: 1px solid #32275c;
+      padding-top: 0.8rem;
+    }
+
+    footer {
+      font-size: 0.68rem;
+      text-align: right;
+      color: #7b69ae;
+      margin-top: 1rem;
+      border-top: 1px solid #2f2554;
+      padding-top: 1rem;
+    }
+
+    @media (max-width: 860px) {
+      .card-grid {
+        grid-template-columns: 1fr;
+      }
+      .sidebar {
+        border-right: none;
+        border-bottom: 1px solid rgba(128, 90, 255, 0.3);
+        text-align: center;
+      }
+      .profile-photo {
+        width: 140px;
+        height: 140px;
+      }
+      .main-content {
+        padding: 1.8rem;
+      }
+      body {
+        padding: 1rem;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .name-title h1 {
+        font-size: 1.6rem;
+      }
+      .main-content {
+        padding: 1.2rem;
+      }
+    }
+
+    .svg-icon {
+      width: 20px;
+      height: 20px;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+<div class="profile-wrapper">
+  <div class="profile-card">
+    <div class="card-grid">
+      <!-- LEFT COLUMN: Photo placeholder + Necessary details -->
+      <aside class="sidebar">
+        <div class="photo-container">
+          <div class="profile-photo">
+            <!-- REPLACE THIS SRC WITH YOUR OWN IMAGE FILE (e.g., "caleb.jpg") -->
+            <img src="pfp.jpeg"
+                 alt="profilepic"
+                 style="width:100%; height:100%; object-fit:cover;">
+          </div>
+          <div class="badge">FUTMINNA · SOFTWARE ENGINEERING</div>
+        </div>
+
+        <!-- Necessary Information (exactly as required) -->
+        <div class="info-section">
+          <div class="info-item">
+            <div class="info-icon">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="#b59eff" stroke-width="1.5">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                <circle cx="12" cy="7" r="4" />
+              </svg>
+            </div>
+            <div class="info-content">
+              <div class="info-label">Full Name</div>
+              <div class="info-value">ABUGH TERNGU CALEB</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="#b59eff" stroke-width="1.5">
+                <rect x="3" y="4" width="18" height="16" rx="2" ry="2"></rect>
+                <line x1="8" y1="10" x2="16" y2="10"></line>
+                <line x1="8" y1="14" x2="12" y2="14"></line>
+              </svg>
+            </div>
+            <div class="info-content">
+              <div class="info-label">Matriculation Number</div>
+              <div class="info-value">2025/1/107626SW</div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="#b59eff" stroke-width="1.5">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+            <div class="info-content">
+              <div class="info-label">Email Address</div>
+              <div class="info-value"><a href="mailto:calebabugh7@gmail.com">calebabugh7@gmail.com</a></div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="#b59eff" stroke-width="1.5">
+                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.574 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>
+            </div>
+            <div class="info-content">
+              <div class="info-label">Phone Number</div>
+              <div class="info-value"><a href="tel:+2348150390863">08150390863</a></div>
+            </div>
+          </div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg class="svg-icon" viewBox="0 0 24 24" fill="none" stroke="#b59eff" stroke-width="1.5">
+                <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                <line x1="8" y1="2" x2="8" y2="6"></line>
+                <line x1="16" y1="2" x2="16" y2="6"></line>
+                <line x1="3" y1="10" x2="21" y2="10"></line>
+              </svg>
+            </div>
+            <div class="info-content">
+              <div class="info-label">Date of Birth</div>
+              <div class="info-value">July 12th</div>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- RIGHT COLUMN: About Me, Education, Additional Info -->
+      <main class="main-content">
+        <div class="name-title">
+          <h1>ABUGH TERNGU CALEB</h1>
+          <div class="matric-badge">2025/1/107626SW · Software Engineering (B.Eng)</div>
+        </div>
+
+        <!-- Short Write-up (About Me) -->
+        <div class="section">
+          <div class="section-header">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#be9eff" stroke-width="1.8">
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+              <circle cx="12" cy="7" r="4" />
+            </svg>
+            <h2>About Me</h2>
+          </div>
+          <div class="about-text">
+            I am ABUGH TERNGU CALEB — a dedicated Software Engineering student at the Federal University of Technology, Minna (FUTMINNA). 
+            My passion lies in building robust, user-centric web applications and solving real-world problems through clean, efficient code. 
+            I previously graduated from SORA International and completed my secondary education at SORA Heights, Gboko. 
+            I continuously expand my knowledge in modern frontend technologies, version control, and UI/UX principles. 
+            Outside of academics, I enjoy chess, technical writing, and contributing to open-source communities.
+          </div>
+        </div>
+
+        <!-- Education Details (Advised) -->
+        <div class="section">
+          <div class="section-header">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#be9eff" stroke-width="1.8">
+              <path d="M12 3L2 9l10 6 10-6-10-6z" />
+              <path d="M2 9v6l10 6 10-6V9" />
+              <path d="M12 15v6" />
+            </svg>
+            <h2>Education</h2>
+          </div>
+          <div class="education-list">
+            <div class="edu-card">
+              <div class="edu-icon-svg">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#bc9eff" stroke-width="1.5">
+                  <rect x="4" y="8" width="16" height="12" rx="1" />
+                  <path d="M12 4v4" />
+                </svg>
+              </div>
+              <div class="edu-details">
+                <h3>Federal University of Technology, Minna (FUTMINNA)</h3>
+                <p>B.Eng in Software Engineering (In view) · 2025 – Present<br>Coursework: Web Development, Data Structures, UI/UX, Database Systems, Agile Methodologies.</p>
+              </div>
+            </div>
+            <div class="edu-card">
+              <div class="edu-icon-svg">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#bc9eff" stroke-width="1.5">
+                  <path d="M4 6h16v12H4z" />
+                  <path d="M8 10h8" />
+                </svg>
+              </div>
+              <div class="edu-details">
+                <h3>SORA Heights, Gboko</h3>
+                <p>Senior Secondary Education · High School Diploma with Distinction in Sciences and Computer Studies.</p>
+              </div>
+            </div>
+            <div class="edu-card">
+              <div class="edu-icon-svg">
+                <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#bc9eff" stroke-width="1.5">
+                  <path d="M22 10v6a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-6a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z" />
+                  <circle cx="12" cy="14" r="2" />
+                </svg>
+              </div>
+              <div class="edu-details">
+                <h3>SORA International, Gboko</h3>
+                <p>Graduate (Secondary) · Former ICT Club Lead, Recipient of Academic Excellence Award.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Additional Information (Advised) -->
+        <div class="section">
+          <div class="section-header">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#be9eff" stroke-width="1.8">
+              <circle cx="12" cy="12" r="10" />
+              <path d="M12 8v4l2 2" />
+              <path d="M12 16h.01" />
+            </svg>
+            <h2>Additional Information</h2>
+          </div>
+          <div class="additional-grid">
+            <div class="skillset">
+              <span class="skill-tag">HTML5 / CSS3</span>
+              <span class="skill-tag">Responsive Design</span>
+              <span class="skill-tag">JavaScript (ES6+)</span>
+              <span class="skill-tag">Git & GitHub</span>
+              <span class="skill-tag">UI/UX Principles</span>
+              <span class="skill-tag">Problem Solving</span>
+            </div>
+            <div class="bio-line">
+              ▪ Aspiring Full-Stack Developer with a focus on accessible front-end architecture.<br>
+              ▪ Active member of tech communities and open-source contributor.<br>
+              ▪ Interests: Chess, Technical Writing, Human-Centered Design.<br>
+              ▪ Languages: English, Tiv, Basic French.<br>
+              ▪ Goal: Build scalable solutions that address local challenges.
+            </div>
+          </div>
+        </div>
+
+        <footer>
+          FUTM-SWE112 · HTML/CSS Assignment
+        </footer>
+      </main>
+    </div>
+  </div>
+</div>
+</body>
+</html>

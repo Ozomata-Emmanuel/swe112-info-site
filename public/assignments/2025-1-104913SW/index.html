@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>My Bio-Data</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: #f5f5f5;
+      }
+
+      .container {
+        display: flex;
+        min-height: 100vh;
+      }
+
+      .left {
+        flex: 1;
+        background: #ffd60a;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+
+      .left img {
+        width: 80%;
+        max-width: 400px;
+        height: auto;
+        border-radius: 12px;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      .right {
+        flex: 1;
+        padding: 50px;
+        background: white;
+      }
+
+      h1 {
+        margin-top: 0;
+        color: #222;
+      }
+
+      .students-name {
+        font-size: 32px;
+        font-weight: bold;
+        color: #ffb703;
+      }
+
+      p {
+        line-height: 1.6;
+        margin: 8px 0;
+      }
+
+      .section-title {
+        margin-top: 25px;
+        font-size: 20px;
+        font-weight: bold;
+        color: #ffb703;
+      }
+
+      @media (max-width: 768px) {
+        .container {
+          flex-direction: column;
+        }
+
+        .left {
+          padding: 20px;
+        }
+
+        .right {
+          padding: 25px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <div class="container">
+      <div class="left">
+        <img src="IMG20260216100450.jpg" alt="My picture" />
+      </div>
+
+      <div class="right">
+        <h1>Welcome to My Page</h1>
+
+        <p class="students-name">Akerkpev Luseter</p>
+
+        <p><strong>Matric Number:</strong> 2025/1/104913SW</p>
+        <p><strong>Email:</strong> akerkpevlubt251125@st.futminna.edu.ng</p>
+        <p><strong>Phone:</strong> 08085101580</p>
+        <p><strong>Date of Birth:</strong> 15th July</p>
+
+        <p class="section-title">About Me</p>
+        <p>
+          I am from Tse-Gundu, in Mbanatu, Mbaya, Buruku Local Government Area.
+          I am of Tiv origin.
+        </p>
+
+        <p class="section-title">Academic Qualifications</p>
+        <p>
+          Primary School Certificate – Towering Tots School, Makurdi<br />
+          Secondary School Certificate – Vaatia College School, Makurdi<br />
+          WAEC Certificate<br />
+          NECO Result
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

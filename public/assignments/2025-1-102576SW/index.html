@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Emmanuel King David Eniola - Web Developer Portfolio">
+    <meta name="author" content="Emmanuel King David Eniola">
+    <meta name="keywords" content="web developer, portfolio, HTML, CSS, JavaScript, Emmanuel Eniola">
+    <meta name="robots" content="index,follow">
+    <title>Emmanuel Eniola - Web Developer Portfolio</title>
+    <link rel="stylesheet" href="wallcraft.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>👨‍💻</text></svg>">
+</head>
+<body>
+    <header>
+        <div class="header-content">
+            <a href="#home" class="logo">Emmanuel King David Eniola</a>
+            <nav>
+                <ul>
+                    <li><a href="#prof">About</a></li>
+                    <li><a href="#prof">Skills</a></li>
+                    <li><a href="#prof">Projects</a></li>
+                    <li><a href="#prof">Contact</a></li>
+                    <li><a href="cv.html">CV</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section id="home">
+            <div id="title">
+                <h1 id="name">Emmanuel King David Eniola</h1>
+                <button onclick="toggleDarkMode()" title="Switch to Dark Mode">🌙</button>
+            </div>
+            <hr style="margin-bottom: 30px; border: none; height: 2px; background: linear-gradient(90deg, #667eea, #764ba2);">
+
+            <section id="prof">
+                <div id="imgpack">
+                    <img src="Snapchat-82637075.jpg" alt="Emmanuel King David Eniola - Web Developer">
+                </div>
+                <div id="container">
+            <div class="bio">
+            <h2>BIODATA</h2>
+            <p><strong>Name 👤</strong> Emmanuel King David Eniola &#128075</p>
+            <p><strong>DOB 👶</strong> 2009-08-16</p>
+            <p><strong>Matric 👨‍🎓</strong> 2025/1/102576SW</p>
+            <p><strong>Email 📧</strong> davidemmy006@gmail.com</p>
+            <p><strong>Phone 📞</strong> (+234)811-477-03367, (+234)8101334252</p>
+
+            <a class="whatsapp" href="https://wa.link/1gac29">Chat on Whatsapp</a>
+            </div>
+
+            <div class="bio">
+            <h2>CV / SCHOOLS ATTENDED</h2>
+            <p><strong>High School</strong> Primeville Preraratory School- 2022/2025</p>
+            <p><strong>College</strong> Federal University of Technology-Software Engineering-2026/2031</p>
+            <hr>
+            <p><strong><b>Achievements</b></strong>
+            <ul>
+                <li>Built my first personal portfolio website using HTML & CSS</li>
+                <li>Learned responsive web design</li>
+                <li>Completed basic JavaScript projects</li>
+                <li>Designed a biodata webpage</li>
+            </ul>
+            <hr>
+            <p><strong><b>Skills</b></strong></p>
+                <ul>
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript (Beginner and Progressing)</li>
+                <li>Responsive Design</li>
+                </ul>
+            </p>
+            </div>
+
+            <div class="bio">
+                <h2>PROJECTS</h2>
+                <ul>
+                    <li><p><a href="port.html" class="prods" title="MY 1st PROJECT">A Simple Personal Portfolio Website</a></p></li>
+                    <br>
+                    <li><p><a href="newcodehtml/new.html" class="prods" title="MY 2nd PROJECT - Coming Soon" onclick="alert('This project is currently in progress. Check back soon!')">A Health Based Company's Landing Page(In Progress)</a></p></li>
+                    <br>
+                    <li><p><a href="newcodehtml/project.html" class="prods" title="MY 3rd PROJECT">A Simple Login Page</a></p></li>
+                </ul>
+            </div>
+
+            <div class="bio">
+                <h2>ABOUT ME</h2>
+                <p style="font-size: large;"><strong>My name is Emmanuel King David Eniola and i ways born in the month of august year 2009. I am a passionate web developer with a strong foundation in HTML, CSS, and currently with basic knowledge JavaScript. I enjoy creating responsive and user-friendly websites that provide an excellent user experience, my goal is to use my gift to create website that help solve the prombles we face nowadays.</strong></p>
+                <br>
+                <p><strong><a href="https://github.com/davidemmy006-ai" style="color: #03407c;">Connect with me on GitHub</a></strong></p>
+            </div>
+
+            </div>
+
+        </section>
+
+
+        <footer style="text-align:center; margin-top:50px;">
+            <p>© 2026 Emmanuel King David Eniola</p>
+        </footer>
+
+        <script>
+            // Dark Mode Toggle Function
+            function toggleDarkMode() {
+                document.body.classList.toggle('dark');
+                // Save preference to localStorage
+                localStorage.setItem('darkMode', document.body.classList.contains('dark'));
+                
+                // Update button text/icon
+                const button = document.querySelector('button[onclick="toggleDarkMode()"]');
+                if (document.body.classList.contains('dark')) {
+                    button.innerHTML = '☀️';
+                    button.title = 'Switch to Light Mode';
+                } else {
+                    button.innerHTML = '🌙';
+                    button.title = 'Switch to Dark Mode';
+                }
+            }
+
+            // Load saved theme preference on page load
+            window.addEventListener('DOMContentLoaded', () => {
+                const savedTheme = localStorage.getItem('darkMode');
+                if (savedTheme === 'true') {
+                    document.body.classList.add('dark');
+                    const button = document.querySelector('button[onclick="toggleDarkMode()"]');
+                    button.innerHTML = '☀️';
+                    button.title = 'Switch to Light Mode';
+                } else {
+                    const button = document.querySelector('button[onclick="toggleDarkMode()"]');
+                    button.innerHTML = '🌙';
+                    button.title = 'Switch to Dark Mode';
+                }
+            });
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('nav a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        </script>
+</body>
+</html>

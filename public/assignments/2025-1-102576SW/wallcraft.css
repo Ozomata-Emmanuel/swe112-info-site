@@ -1,0 +1,411 @@
+/* ===== Universal & Body Styles ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+* {
+    transition: all 0.3s ease;
+}
+
+body {
+    background-color: #f5f7fa;
+    font-family: 'Roboto', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    color: #2c3e50;
+}
+
+/* ===== Dark Mode Styles ===== */
+body.dark {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+}
+
+body.dark header {
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+}
+
+body.dark .bio {
+    background: #2d2d2d;
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+body.dark .bio h2 {
+    border-bottom-color: #667eea;
+    color: #e0e0e0;
+}
+
+body.dark .project-item {
+    background: #333;
+}
+
+body.dark .skill-tag {
+    background: linear-gradient(135deg, #4a5568, #718096);
+}
+
+body.dark footer {
+    background: #2c3e50;
+    color: #e0e0e0;
+}
+
+body.dark strong {
+    color: #b8c5d6;
+}
+
+body.dark a {
+    color: #81a1c1;
+}
+
+body.dark a:hover {
+    color: #88c0d0;
+}
+
+body.dark .prods {
+    color: #e0e0e0;
+}
+
+body.dark .prods:hover {
+    color: #81a1c1;
+}
+
+section {
+    margin-bottom: 30px;
+}
+
+/* ===== Header Styles ===== */
+header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 20px 0;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.header-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8em;
+    font-weight: bold;
+    text-decoration: none;
+    color: white;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffd700;
+    transform: translateY(-2px);
+}
+
+/* ===== ID Selectors ===== */
+#title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#name {
+    font-size: 2.2em;
+    font-weight: 700;
+    color: #2c3e50;
+    margin: 0;
+}
+
+#prof {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+}
+
+#container {
+    flex: 1;
+    min-width: 300px;
+}
+
+#imgpack {
+    position: sticky;
+    top: 100px;
+}
+
+#imgpack img {
+    width: 250px;
+    height: 250px;
+    border-radius: 15px;
+    object-fit: cover;
+    background: linear-gradient(45deg, #f0f0f0, #e0e0e0);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+}
+
+#imgpack img:hover {
+    transform: scale(1.05) rotate(2deg);
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.2);
+}
+
+
+/* ===== Element Selectors ===== */
+h1, h2, h3 {
+    margin-bottom: 15px;
+    font-weight: 600;
+}
+
+p {
+    margin: 12px 0;
+    line-height: 1.7;
+}
+
+strong {
+    font-weight: 600;
+    color: #34495e;
+}
+
+a {
+    color: #3498db;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+a:hover {
+    color: #2980b9;
+    text-decoration: underline;
+}
+
+/* ===== Bio Class ===== */
+.bio {
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    margin-right: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.bio::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.bio:hover::before {
+    opacity: 1;
+}
+
+.bio:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.bio h2 {
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 10px;
+    color: #2c3e50;
+    font-size: 1.4em;
+    margin-bottom: 20px;
+}
+
+/* ===== Projects Section ===== */
+.project-item {
+    background: #f8f9fa;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    border-left: 4px solid #3498db;
+    transition: all 0.3s ease;
+}
+
+.project-item:hover {
+    background: #e9ecef;
+    transform: translateX(5px);
+}
+
+.project-item h3 {
+    margin-bottom: 8px;
+    color: #2c3e50;
+    font-size: 1.1em;
+}
+
+.project-item p {
+    color: #7f8c8d;
+    font-size: 0.95em;
+    margin: 0;
+}
+
+/* ===== Skills Section ===== */
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.skill-tag {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9em;
+    font-weight: 500;
+    display: inline-block;
+    transition: all 0.3s ease;
+}
+
+.skill-tag:hover {
+    transform: scale(1.05);
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+/* ===== Products Link Class ===== */
+.prods {
+    color: #2c3e50;
+    text-decoration: none;
+    font-size: 1.1em;
+    font-weight: 500;
+    display: block;
+    padding: 10px 0;
+    transition: all 0.3s ease;
+}
+
+.prods:hover {
+    color: #3498db;
+    transform: translateX(5px);
+}
+
+/* ===== Button & Button-like Classes ===== */
+button, .btn {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+button:hover, .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.4);
+}
+
+/* ===== WhatsApp Class ===== */
+.whatsapp {
+    background: #25D366 !important;
+    color: white !important;
+    text-decoration: none;
+    padding: 12px 20px;
+    display: inline-block;
+    border-radius: 8px;
+    margin-top: 15px;
+    font-weight: 600;
+    box-shadow: 0 4px 15px rgba(37, 211, 102, 0.3);
+    transition: all 0.3s ease;
+}
+
+.whatsapp:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+    background: #128C7E !important;
+}
+
+/* ===== Footer ===== */
+footer {
+    text-align: center;
+    padding: 30px 0;
+    background: #2c3e50;
+    color: white;
+    margin-top: 50px;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.95em;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    .header-content {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        gap: 20px;
+    }
+
+    #prof {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+
+    #imgpack {
+        position: static;
+    }
+
+    #imgpack img {
+        width: 200px;
+        height: 200px;
+    }
+
+    .bio {
+        padding: 20px;
+    }
+
+    .skill-tags {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        font-size: 14px;
+    }
+
+    #name {
+        font-size: 1.8em;
+    }
+
+    .bio h2 {
+        font-size: 1.2em;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

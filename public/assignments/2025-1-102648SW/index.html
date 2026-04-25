@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Profile Card</title>
+
+<style>
+body {
+    font-family: Arial, sans-serif;
+    background: #f2f2f2;
+    margin: 0;
+    padding: 15px;
+}
+
+/* TOP CARD */
+.card {
+    background: #ddd;
+    border-radius: 20px;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 900px;
+    margin: auto;
+    flex-wrap: wrap; /* allows stacking on small screens */
+    text-align: left;
+}
+
+.profile-img {
+    width: 130px;
+    height: 150px;
+    border-radius: 50%;
+    border: 5px solid #bbb;
+    object-fit: cover;
+}
+
+.card h1 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.subtitle {
+    font-style: italic;
+    color: #555;
+    font-size: 14px;
+}
+
+.icons {
+    margin-top: 10px;
+}
+
+.icons span {
+    display: inline-block;
+    width: 35px;
+    height: 35px;
+    background: #aaa;
+    border-radius: 50%;
+    margin-right: 10px;
+}
+
+/* SECOND SECTION */
+.container {
+    max-width: 900px;
+    margin: 20px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.section {
+    background: #ddd;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.section h2 {
+    border-bottom: 2px solid #999;
+    padding-bottom: 5px;
+    font-size: 18px;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+/* ========================= */
+/* 📱 MOBILE RESPONSIVENESS */
+/* ========================= */
+@media (max-width: 768px) {
+
+    body {
+        padding: 10px;
+    }
+
+    .card {
+        flex-direction: column; /* stack image + text */
+        text-align: center;
+    }
+
+    .profile-img {
+        width: 120px;
+        height: 155px;
+    }
+
+    .card h1 {
+        font-size: 20px;
+    }
+
+    .container {
+        grid-template-columns: 1fr; /* stack sections */
+    }
+
+    .section {
+        padding: 15px;
+    }
+
+    .section h2 {
+        font-size: 16px;
+    }
+    footer {text-align:center}
+}
+
+/* ========================= */
+/* 💻 LARGE SCREENS IMPROVEMENT */
+/* ========================= */
+@media (min-width: 1024px) {
+    .card {
+        padding: 30px;
+    }
+
+    .profile-img {
+        width: 150px;
+        height: 150px;
+    }
+
+    .card h1 {
+        font-size: 28px;
+    }
+ footer {text-align:center}
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP PROFILE -->
+<div class="card">
+    <img src="Cii.png" alt="Profile" class="profile-img">
+
+    <div>
+        <h1>Pila Mark Terungwa</h1>
+        <p class="subtitle">Software Engineering Student</p>
+        <p><i>Passionate about technology, problem solving and building solutions that make an impact.</i></p>
+    </div>
+</div>
+
+<!-- DETAILS -->
+<div class="container">
+
+    <div class="section">
+              <h2>PERSONAL PROFILE</h2>
+        <p>Personal Profile
+A dedicated and motivated Software Engineering student with a strong interest in building efficient, user-friendly applications. Passionate about problem-solving, learning new technologies, and applying theoretical knowledge to real-world projects. Eager to contribute fresh ideas, collaborate with teams, and grow into a well-rounded software developer.
+        
+ <h2>EDUCATION</h2>
+        <ul>
+            <li><strong>Federal University of Technology Minna</strong><br>B.Sc Software Engineering (2025 - present)</li>
+            <li><strong>F.t Dynasty International College Makurdi</strong><br>2022 - 2025</li>
+            <li><strong>Olive Tree Redeemer's High School</strong><br>2019 - 2022</li>
+            <li><strong>Fasells Nursery and Primary School</strong><br>2018 - 2019</li>
+            <li><strong>Wonderland Redeemer's School</strong><br>2009 - 2018</li>
+        </ul>
+
+        <h2>SKILLS</h2>
+        <ul>
+            <li>Basic coding</li>
+            <li>logical thinking</li>
+            <li>debugging</li>
+            <li>Adaptability</li>
+            <li>Eagerness to learn</li>
+        </ul>
+    </div>
+
+ 
+    <div class="section">
+        <h2>BIO-DATA</h2>
+        <p><strong>Name:</strong> Pila Mark Terungwa</p>
+        <p><strong>Matric Number:</strong> 2025/1/102648SW</p>
+        <p><strong>Date of Birth:</strong> 24th May, 2008</p>
+        <p><strong>Gender:</strong> Male</p>
+        <p><strong>State of Origin:</strong> Benue State</p>
+        <p><strong>Nationality:</strong> Nigerian</p>
+        <p><strong>Email:</strong> pilamarkterungwa@gmail.com</p>
+        <p><strong>Phone:</strong> 07086461120</p>
+        
+        </p>
+
+        <h2>INTEREST</h2>
+        <ul>  <li>Passionate about problem-solving</li>
+            <li>Building efficent software</li>
+            <li>Creating solutions that habe real-world impact</li>
+            <li>logical thinking</li>
+            <li>Learning new technologies</li>
+        </ul>
+       
+    </div>
+
+</div>
+<footer>© 2026 Pila Mark</footer>
+</body>
+</html>

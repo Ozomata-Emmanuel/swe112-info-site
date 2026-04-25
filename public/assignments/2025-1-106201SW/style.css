@@ -1,0 +1,60 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #060854;
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+}
+
+.card {
+    background: #074085;
+    width: 400px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px black;
+}
+
+.top {
+    text-align: center;
+}
+
+img {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+h2 {
+    margin: 10px 0 5px;
+}
+
+.section {
+    margin-top: 20px;
+}
+
+.section h3 {
+    border-bottom: 20px solid #eee;
+    padding-bottom: 5px;
+}
+
+.info p {
+    margin: 5px 0;
+}
+
+.label {
+    font-weight: bold;
+}
+
+ul {
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+.bio {
+    font-size: 14px;
+    color: #555;
+}

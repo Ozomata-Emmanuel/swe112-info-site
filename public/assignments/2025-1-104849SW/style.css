@@ -1,0 +1,279 @@
+* {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      background: linear-gradient(145deg, #eef2f9 0%, #e0e8f2 100%);
+      font-family: 'Inter', 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+      line-height: 1.5;
+      padding: 2rem 1.5rem;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* custom light blue scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #d9e2ec;
+      border-radius: 10px;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #5f9eff;
+      border-radius: 10px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #2f7be0;
+    }
+
+    .profile-container {
+      max-width: 1200px;
+      width: 100%;
+      margin: 0 auto;
+    }
+
+    /* main card: light, blue-filtered */
+    .profile-card {
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(0px);
+      border-radius: 2rem;
+      box-shadow: 0 20px 40px -12px rgba(0, 30, 60, 0.15), 0 0 0 1px rgba(79, 142, 247, 0.2);
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s;
+    }
+    .profile-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 30px 50px -18px rgba(0, 80, 150, 0.25), 0 0 0 1px #8bb9fe;
+    }
+
+    .card-inner {
+      display: grid;
+      grid-template-columns: 1fr 1.8fr;
+      gap: 0;
+    }
+
+    /* LEFT PANEL (light blue tint) */
+    .profile-left {
+      background: #f0f5fe;
+      padding: 2rem 1.8rem;
+      border-right: 1px solid #cde0fc;
+      text-align: center;
+    }
+
+    .avatar-wrapper {
+      margin-bottom: 1.5rem;
+      display: flex;
+      justify-content: center;
+    }
+
+    .profile-img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      background: #ffffff;
+      box-shadow: 0 12px 24px -8px rgba(0, 70, 150, 0.2), 0 0 0 4px #ffffff, 0 0 0 8px #a7c8ff;
+      transition: all 0.25s;
+    }
+    .profile-img:hover {
+      transform: scale(1.02);
+      box-shadow: 0 18px 28px -8px rgba(0, 100, 200, 0.3), 0 0 0 4px #ffffff, 0 0 0 12px #c2dcff;
+    }
+
+    .student-badge {
+      background: #ffffffcc;
+      backdrop-filter: blur(4px);
+      padding: 0.3rem 1rem;
+      border-radius: 60px;
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      color: #1f6392;
+      display: inline-block;
+      margin-bottom: 1.4rem;
+      border: 1px solid #bdd9ff;
+    }
+
+    .contact-details {
+      text-align: left;
+      background: #fafdff;
+      border-radius: 1.2rem;
+      padding: 1.2rem 1.4rem;
+      margin-top: 1rem;
+      border: 1px solid #cadeff;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.02);
+    }
+
+    .detail-item {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1rem;
+      font-size: 0.9rem;
+      color: #1d3a5c;
+      word-break: break-word;
+    }
+    .detail-item:last-child {
+      margin-bottom: 0;
+    }
+    .detail-icon {
+      width: 32px;
+      flex-shrink: 0;
+      text-align: center;
+    }
+    .detail-value {
+      flex: 1;
+      font-weight: 500;
+    }
+    .detail-value a {
+      color: #2f7be0;
+      text-decoration: none;
+      border-bottom: 1px dotted #95befd;
+    }
+    .detail-value a:hover {
+      color: #0e47a1;
+      border-bottom-color: #0e47a1;
+    }
+
+    /* RIGHT PANEL */
+    .profile-right {
+      padding: 2rem 2rem 2rem 2rem;
+      background: white;
+    }
+
+    .greeting h1 {
+      font-size: 2rem;
+      font-weight: 700;
+      color: #0b3b5f;
+      margin-bottom: 0.2rem;
+      letter-spacing: -0.3px;
+    }
+    .matric-line {
+      font-size: 0.8rem;
+      background: #e8f0fe;
+      display: inline-block;
+      padding: 0.2rem 1rem;
+      border-radius: 40px;
+      color: #1b6bb0;
+      font-weight: 500;
+      margin-bottom: 1.5rem;
+    }
+
+    .section {
+      margin-bottom: 2rem;
+    }
+    .section-title {
+      font-size: 1.25rem;
+      font-weight: 600;
+      color: #0f4c7a;
+      border-left: 5px solid #4188e8;
+      padding-left: 0.9rem;
+      margin-bottom: 1rem;
+    }
+
+    .about-text {
+      background: #f9fcff;
+      padding: 1rem 1.2rem;
+      border-radius: 1.2rem;
+      line-height: 1.65;
+      font-size: 0.94rem;
+      color: #1e4668;
+      border: 1px solid #d6e8ff;
+    }
+
+    .education-list {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .edu-item {
+      display: flex;
+      gap: 1rem;
+      background: #f9fcff;
+      padding: 0.9rem 1rem;
+      border-radius: 1.2rem;
+      border: 1px solid #d9eaff;
+      transition: 0.1s;
+    }
+    .edu-item:hover {
+      border-color: #8bbafe;
+      background: #ffffff;
+    }
+    .edu-icon {
+      flex-shrink: 0;
+    }
+    .edu-details h4 {
+      color: #165d91;
+      font-weight: 600;
+      font-size: 1rem;
+      margin-bottom: 0.2rem;
+    }
+    .edu-details p {
+      color: #3d6184;
+      font-size: 0.85rem;
+    }
+
+    .extra-info {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.7rem;
+      margin-top: 0.5rem;
+    }
+    .extra-tag {
+      background: #eef4ff;
+      color: #2266aa;
+      padding: 0.3rem 1rem;
+      border-radius: 40px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      border: 1px solid #c7ddff;
+    }
+
+    footer {
+      font-size: 0.7rem;
+      text-align: center;
+      margin-top: 1.2rem;
+      color: #7596c0;
+    }
+
+    /* responsive */
+    @media (max-width: 850px) {
+      .card-inner {
+        grid-template-columns: 1fr;
+      }
+      .profile-left {
+        border-right: none;
+        border-bottom: 1px solid #cadeff;
+        text-align: center;
+      }
+      .profile-img {
+        width: 140px;
+        height: 140px;
+      }
+      .profile-right {
+        padding: 1.5rem;
+      }
+      body {
+        padding: 1rem;
+      }
+    }
+    @media (max-width: 480px) {
+      .greeting h1 {
+        font-size: 1.6rem;
+      }
+      .detail-item {
+        font-size: 0.85rem;
+      }
+    }
+
+    /* simple SVG styling */
+    .svg-icon {
+      width: 20px;
+      height: 20px;
+      display: block;
+    }

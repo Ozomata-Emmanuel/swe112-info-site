@@ -1,0 +1,52 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #bfc4ca);
+    color: rgb(46, 16, 16);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 40px;
+}
+/*CENTER EVERYTHING*/
+.card {
+    background: #abafb9;
+    padding: 30px;
+    width: 800px;
+    border-radius: 15px;
+    text-align:center;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+
+/*PROFILE IMAGE*/
+.profile {
+    width: 90px;
+    height: 90px;
+    border-radius:50%;
+    border: 2px solid #141618;
+    margin-bottom: 20px;
+    border-radius: 75px; ;
+}
+h1 {
+    margin: 5px 0;
+    font-size: 40px;
+}
+.tag {
+    color: #76a5e7;
+    margin-bottom: 20px;
+    font-size: 20px;
+}
+.section {
+    margin-top: 10px;
+}
+.section h2 {
+    color: #111314;
+    margin-bottom: 10px;
+    font-size: 35px;
+}
+p {
+    margin: 3px 0;
+    font-size: 20px;
+}

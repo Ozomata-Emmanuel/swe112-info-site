@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Precious Zidyep Samari | Pink Edition</title>
+    <style>
+        :root {
+            --bg-black: #050505;
+            --neon-pink: #ff2d75; /* Vibrant Cyber Pink */
+            --glass: rgba(15, 15, 15, 0.9);
+            --pink-glow: 0 0 25px rgba(255, 45, 117, 0.3);
+            --radius: 20px;
+        }
+
+        * { box-sizing: border-box; }
+
+        body {
+            margin: 0;
+            background-color: var(--bg-black);
+            color: #fff;
+            font-family: 'Inter', 'Segoe UI', sans-serif;
+            display: flex;
+            justify-content: center;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 1100px;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 350px 1fr;
+            gap: 30px;
+        }
+
+        /* --- LEFT COLUMN: PROFILE CARD --- */
+        .profile-section {
+            position: sticky;
+            top: 40px;
+            height: fit-content;
+        }
+
+        .image-card {
+            width: 100%;
+            height: 450px;
+            background: #111;
+            border-radius: var(--radius);
+            overflow: hidden;
+            border: 2px solid var(--neon-pink);
+            box-shadow: var(--pink-glow);
+            position: relative;
+        }
+
+        .image-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            filter: grayscale(100%) contrast(1.1);
+            transition: 0.6s ease;
+        }
+
+        .image-card:hover img {
+            filter: grayscale(0%) contrast(1);
+            transform: scale(1.05);
+        }
+
+        /* --- RIGHT COLUMN: DASHBOARD GRID --- */
+        .dashboard {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+
+        .hero-box {
+            grid-column: span 2;
+            padding: 40px;
+            background: linear-gradient(135deg, #0a0a0a 0%, #1a050c 100%);
+            border-radius: var(--radius);
+            border: 1px solid rgba(255, 45, 117, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-box::before {
+            content: "";
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255, 45, 117, 0.05) 0%, transparent 70%);
+        }
+
+        h1 {
+            font-size: 2.8rem;
+            margin: 0;
+            background: linear-gradient(to right, #fff, var(--neon-pink));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            position: relative;
+        }
+
+        .subtitle {
+            color: var(--neon-pink);
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            font-size: 0.85rem;
+            font-weight: 800;
+            position: relative;
+        }
+
+        .glass-tile {
+            background: var(--glass);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: var(--radius);
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        .glass-tile:hover {
+            border-color: var(--neon-pink);
+            box-shadow: var(--pink-glow);
+            transform: translateY(-5px);
+        }
+
+        .full-width { grid-column: span 2; }
+
+        /* --- TYPOGRAPHY --- */
+        .label {
+            display: block;
+            color: var(--neon-pink);
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .value {
+            font-size: 1rem;
+            color: #efefef;
+            font-weight: 300;
+        }
+
+        h2 {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        h2::after {
+            content: "";
+            flex-grow: 1;
+            height: 1px;
+            background: linear-gradient(to right, rgba(255, 45, 117, 0.4), transparent);
+        }
+
+        .edu-entry {
+            margin-bottom: 15px;
+            padding-left: 15px;
+            border-left: 2px solid var(--neon-pink);
+        }
+
+        /* --- ANIMATION --- */
+        @keyframes neonPulse {
+            0% { box-shadow: 0 0 15px rgba(255, 45, 117, 0.2); }
+            50% { box-shadow: 0 0 30px rgba(255, 45, 117, 0.5); }
+            100% { box-shadow: 0 0 15px rgba(255, 45, 117, 0.2); }
+        }
+
+        .image-card { animation: neonPulse 4s infinite ease-in-out; }
+
+        @media (max-width: 850px) {
+            .container { grid-template-columns: 1fr; }
+            .profile-section { position: relative; top: 0; }
+            .dashboard { grid-template-columns: 1fr; }
+            .hero-box, .glass-tile { grid-column: span 1; }
+            h1 { font-size: 2.2rem; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <aside class="profile-section">
+            <div class="image-card">
+                <img src="samari.jpeg" alt="Precious Zidyep Samari">
+            </div>
+        </aside>
+
+        <main class="dashboard">
+            <div class="hero-box">
+                <span class="subtitle">Creative Technologist</span>
+                <h1>Precious Zidyep Samari</h1>
+            </div>
+
+            <div class="glass-tile">
+                <span class="label">Matric ID</span>
+                <span class="value">2025/1/102579SW</span>
+            </div>
+
+            <div class="glass-tile">
+                <span class="label">Timeline Entry</span>
+                <span class="value">30th September, 2008</span>
+            </div>
+
+            <div class="glass-tile full-width">
+                <span class="label">Network & Contact</span>
+                <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 15px;">
+                    <span class="value">📞 08073434868</span>
+                    <span class="value">✉️ samaripzubt251198@st.futminna.edu.ng</span>
+                </div>
+            </div>
+
+            <div class="glass-tile full-width">
+                <h2>Education</h2>
+                <div class="edu-entry">
+                    <span class="label">University</span>
+                    <span class="value">Federal University of Technology, Minna</span>
+                </div>
+                <div class="edu-entry">
+                    <span class="label">Secondary School</span>
+                    <span class="value">Nehemiah International Schools</span>
+                </div>
+                <div class="edu-entry" style="margin-bottom: 0;">
+                    <span class="label">Primary School</span>
+                    <span class="value">Nehemiah International Schools</span>
+                </div>
+            </div>
+
+            <div class="glass-tile full-width">
+                <h2>The Creative Mission</h2>
+                <p style="margin: 0; color: #bbb; line-height: 1.7; font-weight: 300;">
+                    I thrive at the intersection of high-impact design and technical logic. 
+                    I focus on building digital environments that are not only visually stunning 
+                    but intuitive and responsive to the user's needs. I believe in a future 
+                    where code and art are indistinguishable.
+                </p>
+            </div>
+        </main>
+    </div>
+
+</body>
+</html>
