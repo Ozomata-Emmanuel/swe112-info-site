@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio | David Adakole</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1e40af;
+            --secondary: #1e3a8a;
+            --bg-color: #ffffff;
+            --text-main: #000000;
+            --text-muted: #64748b;
+            --card-bg: #ffffff;
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Sans-Serif';
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.7;
+        }
+
+        /* --- Header / Hero --- */
+        header {
+            height: 70vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: rgb(255, 255, 255);
+            text-align: center;
+            padding: 0 20px;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0% 100%);
+        }
+
+        .profile-img {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            border: 5px solid rgba(255, 255, 255, 0.2);
+            object-fit: cover;
+            margin-bottom: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+        }
+
+        header h1 { font-size: 3rem; margin-bottom: 5px; }
+
+        /* --- Navigation --- */
+        nav {
+            position: sticky;
+            top: 0;
+            background: rgba(255, 255, 255, 0.85);
+            backdrop-filter: blur(12px);
+            z-index: 1000;
+            padding: 1.2rem 0;
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+            display: flex;
+            justify-content: center;
+        }
+
+        nav a {
+            color: var(--text-main);
+            margin: 0 20px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: var(--transition);
+        }
+
+        nav a:hover { color: var(--primary); }
+
+        /* --- Main Content --- */
+        .container { max-width: 1100px; margin: auto; padding: 0 20px; }
+
+        section { padding: 80px 0; }
+
+        h2 { font-size: 2rem; margin-bottom: 40px; position: relative; }
+        h2::after {
+            content: ''; position: absolute; left: 0; bottom: -8px;
+            width: 60px; height: 4px; background: var(--primary); border-radius: 2px;
+        }
+
+        /* --- Project Cards with Images --- */
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+        }
+
+        .project-card {
+            background: var(--card-bg);
+            border-radius: 20px;
+            overflow: hidden; /* Clips the image to the border radius */
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+            transition: var(--transition);
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .project-img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover; /* Ensures image covers area without stretching */
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .project-content { padding: 25px; }
+        .project-content h3 { margin-bottom: 10px; color: var(--primary); }
+
+        /* --- Education Items --- */
+        .education-item {
+            background: #f5f7ff;
+            padding: 20px;
+            margin-bottom: 20px;
+            border-left: 4px solid var(--primary);
+            border-radius: 8px;
+            transition: var(--transition);
+        }
+
+        .education-item:hover {
+            background: #eef2ff;
+            box-shadow: 0 4px 12px rgba(43, 45, 160, 0.1);
+        }
+
+        .education-item h3 {
+            color: var(--primary);
+            margin-bottom: 8px;
+            font-size: 1.2rem;
+        }
+
+        .education-item p {
+            margin: 5px 0;
+            color: var(--text-main);
+        }
+
+        /* --- Skills --- */
+        .skills-container { display: flex; flex-wrap: wrap; gap: 10px; }
+        .skill-tag {
+            background: #eef2ff; color: var(--primary);
+            padding: 8px 16px; border-radius: 50px; font-weight: 600; font-size: 0.8rem;
+        }
+
+        /* --- Footer --- */
+        footer { text-align: center; padding: 60px; color: var(--text-muted); font-size: 0.8rem; }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.2rem; }
+            .profile-img { width: 120px; height: 120px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="Profile 1.jpeg" alt="David's Portrait" class="profile-img">
+        <h1>David Adakole Okoh</h1>
+        <p>Software Engineering Student</p>
+        <p>Matric Number: 2025/1/102660SW</p>
+    </header>
+
+    <nav>
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="container">
+        <div class="container">
+        <section id="about">
+            <h2>About Me</h2>
+            <p>Born on 8th Decmeber 2007 in the outskirts of Abuja, I'm an aspiring Front-end Software Engineer with a passion for creating intuitive and visually appealing user interfaces. I am currently pursuing a degree in Software Engineering at the Federal University of Technology Minna, Niger State, where I've developed strong foundational skills in web development, UI/UX design, and full-stack technologies.</p>
+            <p><h2><strong>Interests & Passions:</strong></h2>
+                <p> Beyond coding, I'm passionate about music, gaming, and exploring innovative design patterns. I love collaborating on projects that challenge me to learn and grow as a developer.</p>
+            
+            </section>
+        </div>
+            <h2>Educational History</h2>
+  
+            <div class="education-item">
+                <h3>Primary School</h3>
+                <p><strong>Twins Academy</strong></p>
+                <p><strong>Bounadary road, Phase 4 Nyanya, Abuja|Completed 2024</strong></p>
+                <p><strong>Status: Graduated</strong></p>
+            </div>
+ 
+            <div class="education-item">
+                <h3>Secondary School</h3>
+                <p><strong>Government Science and Technical College</strong></p>
+                <p><strong>Area 3, Garki, Abuja | Completed 2024</strong></p>
+                <p><strong>Status: Graduated</strong></p>
+            </div>
+
+             <div class="education-item">
+                <h3>University</h3>
+                <p><strong>Federal University of Technology Minna (FUTMINNA)</strong></p>
+                <p>B.Sc. Software Engineering | Expected Graduation: 2031</p>
+                <p>Focus: Front-end Development, UI/UX Design, Web Technologies</p>
+            </div>
+            
+            
+
+        <section id="projects">
+            <h2>Projects</h2>
+            <div class="project-grid">
+                
+                <div class="project-card">
+                    <img src="My UI UX.jpeg"alt="Dashboard Project" class="project-img">
+                    <div class="project-content">
+                        <h3>KlickArt Mobile App</h3>
+                        <p>Bringng Everyday Appliances to your Doorstep</p>
+                    </div>
+                </div>
+
+                 <div class="project-card">
+                    <img src="C:\Users\Hp\Pictures\Screenshots\Screenshot 2026-03-26 001953.png"alt="Finance App" class="project-img">
+                    <div class="project-content">
+                        <h3>Whatsapp</h3>
+                        <p>Creating cross-platform Commmunication Platform.</p>
+                        </div>
+                </div>
+
+
+
+                <div class="project-card">
+                    <img src= "C:\Users\Hp\Pictures\Screenshots\Screenshot 2026-03-26 003224.png"alt="Finance App" class="project-img">
+                    <div class="project-content">
+                        <h3>Navigation User Interface</h3>
+                        <p>Creating a Seamless Transition Between App menu.</p>
+                        </div>
+                </div>
+
+
+            </div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <div class="skill-tag">
+               
+
+                <div class="project-card">
+                 <img src="My UI UX.jpeg" class="project-img">
+                    <div class="project-content">
+                        <h3>UI/UX Design</h3>
+                        <p>Designing intuitive user interfaces and experiences for web and mobile applications.</p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="python-computer-language-source-code-on-computer-monitor-screen.webp" class="project-img">
+                    <div class="project-content">
+                        <h3>Python Programming</h3>
+                        <p>Developing efficient and scalable Python applications with a focus on clean code and best practices.</p>
+                    </div>
+                </div>
+
+                <div class="project-card">
+                    <img src="mobile app.png" alt="Mobile" class="project-img">
+                    <div class="project-content">
+                        <h3>Mobile App Development</h3>
+                        <p>Creating cross-platform mobile applications using React Native and Flutter.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact">
+            <h2>Contact</h2>
+            <p><strong>Get in touch with me!</strong></p>
+            <div class="contact-info">
+                <p><strong>Email:</strong> <a href="mailto:adakoleokoh4@gmail.com">adakoleokoh4@gmail.com</a></p>
+                <p><strong>Phone:</strong> <a href="tel:+2340805289422">+234 (0) 80528-9422</a></p>
+                <p><strong>Facebook:</strong> <a href="https://www.facebook.com/DavidAdakole" target="_blank">David Adakole</a></p>
+                <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/david-adakole-4b5b5b1b4/" target="_blank">David Adakole</a></p>
+                <p><strong>GitHub:</strong> <a href="https://github.com/KvngDavid-Lab" target="_blank">KvngDavid-Lab</a></p>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Kings & co.</p>
+        <p> All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

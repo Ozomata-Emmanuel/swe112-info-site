@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Henry's Profile</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f4f6f8;
+        margin: 0;
+        padding: 20px;
+    }
+
+    h2 {
+        margin: 0;
+    }
+
+    .container {
+        max-width: 1000px;
+        margin: auto;
+    }
+
+    .title {
+        font-size: 24px;
+        margin-bottom: 20px;
+    }
+
+    .profile {
+        display: flex;
+        gap: 20px;
+    }
+
+    .image-box {
+        background: #fff;
+        margin: 10px;
+        padding: 15px;
+        border-radius: 10px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .image-box #profile {
+        width: 200px;
+        border-radius: 10px;
+        transform: translateY(105px);
+        animation-name: slidein;
+        animation-duration: 2s;
+    }
+
+    @keyframes slidein {
+        0%{
+            transform: translateY(-500px);
+        }
+
+        100%{
+            transform: translateY(105px);
+        }
+    }
+
+    .card {
+        background: #fff;
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        margin-bottom: 20px;
+    }
+
+    .card h3 {
+        border-bottom: 2px solid #ccc;
+        padding-bottom: 5px;
+        margin-bottom: 15px;
+    }
+
+    .info {
+        display: grid;
+        grid-template-columns: 120px 1fr;
+        row-gap: 10px;
+    }
+
+    .label {
+        font-weight: bold;
+    }
+
+    .section {
+        margin-top: 20px;
+    }
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <div class="title">Henry's Profile</div>
+
+    <div class="profile">
+
+        <!-- Image -->
+        <div class="image-box">
+            <img src="portrait.jpg" alt="Profile Pic" id="profile"> 
+        </div>
+
+        <!-- Biodata -->
+        <div style="flex: 1;">
+            <div class="card">
+                <h3>BIODATA</h3>
+
+                <div class="info">
+                    <div class="label">Name:</div>
+                    <div>Henry Opara</div>
+
+                    <div class="label">DOB:</div>
+                    <div>October 4, 2008</div>
+
+                    <div class="label">Matric:</div>
+                    <div>2025/1/104167SW</div>
+
+                    <div class="label">Email:</div>
+                    <div>henryopara860@gmail.com</div>
+
+                    <div class="label">Phone:</div>
+                    <div>09164258588</div>
+                </div>
+            </div>
+
+            <!-- School -->
+            <div class="card">
+                <h3>CV / SCHOOLS ATTENDED</h3>
+
+                <p><strong>High School:</strong> ENAL International Schools - 2025</p>
+                <p><strong>College:</strong> Federal University of Technology - Software Engineering - 2029</p>
+
+                <div class="section">
+                    <strong>Skills:</strong>
+                    <p>HTML,CSS,JAVA,REACT,PYTHON,FIGMA,APIs</p>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
