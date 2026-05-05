@@ -1,0 +1,108 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    background-color: #f2f4f5;
+}
+
+#header {
+    padding: 20px;
+    font-size: 12px;
+    color: #173861;
+}
+
+hr {
+    margin: 0 0 20px;
+    height: 2px;
+    border: none;
+    background-color: #173861;
+}
+
+#sub-section {
+    display: grid;
+    grid-template-columns: 30% 60%;
+}
+
+#info{
+    margin: 0 0 0 -40px;
+}
+.biodata-section {
+    background-color: #ffffff;
+    padding: 20px;
+    box-shadow: 0 0 6px rgba(0,0,0,0.2);
+    border-radius: 5px;
+}
+
+.biodata-section h2 {
+    color: #173861;
+    margin-bottom: 1.5%;
+}
+
+.biodata-section p {
+    padding: 0 0 8px 0;
+}
+
+p {
+    color: #232730;
+}
+
+p > span {
+    display: inline-block;
+}
+
+span.part1 {
+    width: 15%;
+}
+
+span.part2 {
+    width: 85%;
+}
+
+.CV-section {
+    background-color: #ffffff;
+    padding: 20px;
+    margin: 12px 0 0 0;
+    box-shadow: 0 0 6px rgba(0,0,0,0.2);
+    border-radius: 5px;
+}
+
+.CV-section h2 {
+    color: #173861;
+    margin-bottom: 1.5%;
+}
+
+.CV-section p {
+    padding: 0 0 8px 0;
+}
+.CV-section p:last-child {
+    padding: 0;
+}
+
+.img-container img {
+    width: 70%;
+    border: 15px solid #ffffff;
+    margin: 0 0 0 20px;
+    border-radius: 5px;
+}
+
+@media (max-width: 600px) {
+    #sub-section {
+        display: block;
+    }   
+    .biodata-section, .CV-section {
+        width: 90%;
+    }
+    #info{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+    }
+    .img-container {
+        display: flex;
+        justify-content: center;
+    }
+}
