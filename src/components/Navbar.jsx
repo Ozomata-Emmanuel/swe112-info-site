@@ -1,25 +1,109 @@
-import React from 'react';
+// components/Navbar.jsx
+import React, { useState, useEffect } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 
 function Navbar() {
+  const location = useLocation();
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  useEffect(() => {
+    const handleScroll = () => {
+      setScrolled(window.scrollY > 20);
+    };
+    window.addEventListener('scroll', handleScroll);
+    return () => window.removeEventListener('scroll', handleScroll);
+  }, []);
+
+  const navLinks = [
+    { path: '/', name: 'Course Home' },
+    { path: '/lecturer', name: 'Lecturer' },
+    { path: '/assignments', name: 'Assignments' },
+  ];
+
   return (
-    <nav className="bg-linear-to-r from-[#300030] to-purple-800 shadow-lg">
+    <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${
+      scrolled ? 'bg-[#e8e8e8]/10 backdrop-blur-md shadow-sm' : 'bg-[#efefef]'
+    }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <div className="flex items-center space-x-3">
-            {/* <div className="w-8 h-8 bg-white rounded-lg flex items-center justify-center">
-              <img src="https://eportal.futminna.edu.ng/ePortal_V2/img/logo.jpg" alt="" className="" />
-              <svg className="w-5 h-5 text-purple-900" fill="currentColor" viewBox="0 0 20 20">
-                <path d="M9 4.804A7.968 7.968 0 005.5 4c-1.255 0-2.443.434-3.5 1.196A7.968 7.968 0 005.5 4c1.255 0 2.443.434 3.5 1.196zM4 10.5A7.962 7.962 0 015.5 8.5c1.255 0 2.443.434 3.5 1.196A7.962 7.962 0 015.5 8.5c-1.255 0-2.443.434-3.5 1.196zM13 10.5A7.962 7.962 0 0114.5 8.5c1.255 0 2.443.434 3.5 1.196A7.962 7.962 0 0114.5 8.5c-1.255 0-2.443.434-3.5 1.196zM5.5 12c-1.255 0-2.443.434-3.5 1.196A7.968 7.968 0 005.5 12c1.255 0 2.443.434 3.5 1.196A7.968 7.968 0 005.5 12zM10 6.5c0 .854.235 1.662.648 2.364.32.545.764 1.01 1.276 1.365.505.35 1.078.62 1.688.8.588.174 1.21.271 1.838.271.628 0 1.25-.097 1.838-.271.61-.18 1.183-.45 1.688-.8.512-.355.956-.82 1.276-1.365.413-.702.648-1.51.648-2.364 0-.854-.235-1.662-.648-2.364-.32-.545-.764-1.01-1.276-1.365-.505-.35-1.078-.62-1.688-.8C15.75 2.097 15.128 2 14.5 2c-.628 0-1.25.097-1.838.271-.61.18-1.183.45-1.688.8-.512.355-.956.82-1.276 1.365-.413.702-.648 1.51-.648 2.364z" />
-              </svg>
-            </div> */}
-            <h1 className="text-white text-xl font-bold tracking-tight">
-              FUTMSWE-112 Assignment Portal
-            </h1>
+          {/* Logo/Brand */}
+          <Link to="https://futminna.edu.ng" className="flex items-center space-x-3 group">
+            <img src="https://futminna.edu.ng/wp-content/uploads/2022/11/AAAA-01.png" alt="" className='w-55 lg:w-75'/>
+          </Link>
+
+          {/* Desktop Navigation */}
+          <div className="hidden md:flex items-center space-x-1">
+            <Link
+              to={"/"}
+              className={`relative px-5 py-2 text-sm font-medium transition-all duration-300 rounded-lg text-[#5a5a5a] hover:text-[#2a2a2a] hover:bg-[#e0e0e0]
+              ${
+                location.pathname === "/" ? "hidden" : ""}`}
+            >
+              Course Home
+            </Link>
+            <Link
+              to={"lecturer"}
+              className={`relative px-5 py-2 text-sm font-medium transition-all duration-300 rounded-lg ${
+                location.pathname.includes("lecturer")
+                  ? 'text-[#2a2a2a] bg-[#d8d8d8]'
+                  : 'text-[#5a5a5a] hover:text-[#2a2a2a] hover:bg-[#e0e0e0]'
+              } `}
+            >
+              Lecturer
+              {location.pathname.includes("lecturer") && (
+                <span className="absolute bottom-1 left-1/2 transform -translate-x-1/2 w-10 h-0.5 bg-[#7a7a7a] rounded-full"></span>
+              )}
+            </Link>
+            <Link
+              to={"assignments"}
+              className={`relative px-5 py-2 text-sm font-medium transition-all duration-300 rounded-lg ${
+                location.pathname.includes("assignments")
+                  ? 'text-[#2a2a2a] bg-[#d8d8d8]'
+                  : 'text-[#5a5a5a] hover:text-[#2a2a2a] hover:bg-[#e0e0e0]'
+              } `}
+            >
+              Assignments
+              {location.pathname.includes("assignments") && (
+                <span className="absolute bottom-1 left-1/2 transform -translate-x-1/2 w-10 h-0.5 bg-[#7a7a7a] rounded-full"></span>
+              )}
+            </Link>
           </div>
-          <div className="hidden md:block">
-            <p className="text-purple-200 text-sm">Department of Software Engineering &nbsp;&nbsp; |&nbsp;&nbsp; 100 lvl</p>
-          </div>
+
+          {/* Mobile menu button */}
+          <button
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+            className="md:hidden text-[#4a4a4a] focus:outline-none p-2 rounded-lg hover:bg-[#e0e0e0] transition-colors"
+          >
+            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              {isMenuOpen ? (
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+              ) : (
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+              )}
+            </svg>
+          </button>
         </div>
+
+        {/* Mobile menu */}
+        {isMenuOpen && (
+          <div className="md:hidden py-4 border-t border-[#c8c8c8] animate-fadeIn">
+            {navLinks.map((link) => (
+              <Link
+                key={link.path}
+                to={link.path}
+                onClick={() => setIsMenuOpen(false)}
+                className={`block px-4 py-3 text-sm font-medium rounded-lg mb-1 ${
+                  location.pathname === link.path
+                    ? 'text-[#2a2a2a] bg-[#d8d8d8]'
+                    : 'text-[#5a5a5a] hover:text-[#2a2a2a] hover:bg-[#e0e0e0]'
+                }`}
+              >
+                {link.name}
+              </Link>
+            ))}
+          </div>
+        )}
       </div>
     </nav>
   );

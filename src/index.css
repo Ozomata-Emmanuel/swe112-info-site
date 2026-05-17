@@ -1,5 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,100..900&family=Space+Grotesk:wght@300..700&family=JetBrains+Mono:wght@400;500;600&family=Outfit:wght@100..900&display=swap');
 @import "tailwindcss";
 @import "tailwindcss/utilities";
+/* Font imports for unique typography */
+
+/* Apply to body */
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+/* For headings - using Space Grotesk */
+h1, h2, h3, .font-heading {
+  font-family: 'Space Grotesk', monospace;
+}
+
+/* For code/mono elements */
+.font-mono, .mono {
+  font-family: 'JetBrains Mono', monospace;
+}
+
+/* For accent text */
+.font-accent {
+  font-family: 'Outfit', sans-serif;
+}
 
 @keyframes fadeIn {
   from {
@@ -34,4 +56,43 @@
   .active\:scale-98:active {
     transform: scale(0.98);
   }
+}
+
+/* Add to index.css or App.css */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out;
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #d4d4d4;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #8a8a8a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #6a6a6a;
 }
