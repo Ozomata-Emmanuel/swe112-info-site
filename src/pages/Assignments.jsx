@@ -275,7 +275,7 @@ const Assignments = () => {
               </th>
               <th
                 onClick={() => requestSort("fullName")}
-                className="px-6 py-4 text-left text-xs font-medium text-gray-500 uppercase tracking-wider cursor-pointer hover:text-purple-600 transition-colors"
+                className="px-6 py-4 text-left text-xs font-medium text-gray-500 uppercase tracking-wider cursor-pointer hover:text-[#552c7d] transition-colors"
               >
                 <div className="flex items-center gap-1">
                   Full Name {getSortIcon("fullName")}
@@ -283,7 +283,7 @@ const Assignments = () => {
               </th>
               <th
                 onClick={() => requestSort("stuID")}
-                className="px-6 py-4 text-left text-xs font-medium text-gray-500 uppercase tracking-wider cursor-pointer hover:text-purple-600 transition-colors"
+                className="px-6 py-4 text-left text-xs font-medium text-gray-500 uppercase tracking-wider cursor-pointer hover:text-[#552c7d] transition-colors"
               >
                 <div className="flex items-center gap-1">
                   Student ID {getSortIcon("stuID")}
@@ -291,7 +291,7 @@ const Assignments = () => {
               </th>
               <th
                 onClick={() => requestSort("matricNo")}
-                className="px-6 py-4 text-left text-xs font-medium text-gray-500 uppercase tracking-wider cursor-pointer hover:text-purple-600 transition-colors"
+                className="px-6 py-4 text-left text-xs font-medium text-gray-500 uppercase tracking-wider cursor-pointer hover:text-[#552c7d] transition-colors"
               >
                 <div className="flex items-center gap-1">
                   Matric Number {getSortIcon("matricNo")}
@@ -321,7 +321,10 @@ const Assignments = () => {
                 </td>
                 <td className="px-6 py-4 whitespace-nowrap">
                   <div className="text-sm text-gray-600 font-mono">
-                    {student.stuID}
+                    {student.stuID.replace(
+                      /^(.{3}).*(.{1})$/,
+                      (_, first, last) => `${first}${"*".repeat(student.stuID.length - 5)}${last}`
+                    )}
                   </div>
                 </td>
                 <td className="px-6 py-4 whitespace-nowrap">
@@ -356,7 +359,7 @@ const Assignments = () => {
                       href={`/assignments/${student.matricNo}/index.html`}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center px-3 py-1 bg-purple-600 text-white text-sm font-medium rounded-md hover:bg-purple-700 transition-colors"
+                      className="inline-flex items-center px-3 py-1 bg-[#552c7d] text-white text-sm font-medium rounded-md hover:bg-purple-700 transition-colors"
                     >
                       View Assignment
                       <FaEye className="ml-1" size={14} />
@@ -653,7 +656,7 @@ const Assignments = () => {
                 href={`/assignments/${selectedStudent.matricNo}/index.html`}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2 bg-purple-600 text-white font-medium rounded-lg hover:bg-purple-700 transition-colors"
+                className="w-full inline-flex items-center justify-center gap-2 px-4 py-2 bg-[#552c7d] text-white font-medium rounded-lg hover:bg-purple-700 transition-colors"
                 onClick={closeModal}
               >
                 <FaEye size={16} />
@@ -720,7 +723,7 @@ const Assignments = () => {
                   onClick={() => setDisplayType(option.value)}
                   className={`flex items-center gap-2 px-3 py-2 rounded-lg transition-all ${
                     displayType === option.value
-                      ? "bg-purple-600 text-white shadow-md"
+                      ? "bg-[#552c7d] text-white shadow-md"
                       : "text-gray-600 hover:bg-gray-200"
                   }`}
                 >
@@ -825,7 +828,7 @@ const Assignments = () => {
                       onClick={() => goToPage(pageNum)}
                       className={`px-3 py-2 rounded-lg border transition-colors text-sm ${
                         currentPage === pageNum
-                          ? "bg-purple-600 text-white border-purple-600"
+                          ? "bg-[#552c7d] text-white border-[#552c7d]"
                           : "border-gray-300 bg-white text-gray-700 hover:bg-gray-50"
                       }`}
                     >
