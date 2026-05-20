@@ -46,7 +46,7 @@ function Footer() {
               <p className="text-[#4a4a4a] text-sm">Federal University of Technology</p>
               <p className="text-[#5a5a5a] text-sm">Minna, Niger State</p>
               <div className="pt-3 mt-2 border-t border-[#b0b0b0]">
-                <p className="text-[#6a6a6a] text-xs">&copy; {new Date().getFullYear()} SWE112 Cohort</p>
+                <p className="text-[#6a6a6a] text-xs">&copy; 2025/2026 SWE112 Unofficial</p>
               </div>
             </div>
           </div>

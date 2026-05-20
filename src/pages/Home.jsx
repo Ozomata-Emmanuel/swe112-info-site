@@ -61,6 +61,9 @@ function Home() {
                   VIEW ASSIGNMENTS
                 </Link>
               </div>
+              <p className='text-sm text-gray-500'>
+                This is an <b className='text-black'>unofficial</b> student-created informational webpage for SWE112 coursework.
+              </p>
             </div>
             
             {/* Right Column - Visual Element */}
