@@ -26,6 +26,9 @@ function Lecturer() {
               </div>
               
               <div className="p-6 text-center border-t border-[#c8c8c8]">
+                <p className='text-sm text-gray-700'>
+                  Course lecturer information page for SWE112
+                </p>
                 <h2 className="text-[#2a2a2a] text-xl font-bold">Dr. Solomon A. Adepoju</h2>
                 <p className="text-[#5a5a5a] text-sm mt-1">Associate Professor of Computer Science</p>
                 <p className="text-[#6a6a6a] text-xs mt-2">Pioneer Head, Department of Artificial Intelligence</p>
@@ -95,7 +98,7 @@ function Lecturer() {
             </div>
 
             {/* Stats Grid */}
-            <div className="grid md:grid-cols-2 gap-6">
+            <div className=" gap-6">
               <div className="bg-[#e8e8e8] p-6 rounded-xl shadow-sm">
                 <h3 className="text-[#2a2a2a] text-lg font-semibold mb-4">Professional Affiliations</h3>
                 <ul className="space-y-2">
@@ -113,7 +116,7 @@ function Lecturer() {
                 </ul>
               </div>
 
-              <div className="bg-[#e0e0e0] p-6 rounded-xl shadow-sm">
+              {/* <div className="bg-[#e0e0e0] p-6 rounded-xl shadow-sm">
                 <h3 className="text-[#2a2a2a] text-lg font-semibold mb-4">Academic Impact</h3>
                 <div className="grid grid-cols-2 gap-4">
                   <div className="text-center p-3 bg-[#ececec] rounded-lg">
@@ -133,10 +136,8 @@ function Lecturer() {
                     <p className="text-[#5a5a5a] text-xs mt-1">Masters Graduates</p>
                   </div>
                 </div>
-              </div>
+              </div> */}
             </div>
-
-            {/* Teaching */}
             <div className="bg-[#d8d8d8] p-6 rounded-xl shadow-sm">
               <h3 className="text-[#2a2a2a] text-lg font-semibold mb-4">Selected Courses Taught</h3>
               <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
@@ -157,6 +158,8 @@ function Lecturer() {
                 ))}
               </div>
             </div>
+
+            {/* Teaching */}
           </div>
         </div>
       </div>

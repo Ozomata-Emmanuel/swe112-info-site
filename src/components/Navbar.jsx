@@ -1,6 +1,6 @@
 // components/Navbar.jsx
-import React, { useState, useEffect } from 'react';
-import { Link, useLocation } from 'react-router-dom';
+import React, { useState, useEffect } from "react";
+import { Link, useLocation } from "react-router-dom";
 
 function Navbar() {
   const location = useLocation();
@@ -11,34 +11,41 @@ function Navbar() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 20);
     };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    window.addEventListener("scroll", handleScroll);
+    return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
   const navLinks = [
-    { path: '/', name: 'Course Home' },
-    { path: '/lecturer', name: 'Lecturer' },
-    { path: '/assignments', name: 'Assignments' },
+    { path: "/", name: "Course Home" },
+    { path: "/lecturer", name: "Lecturer" },
+    { path: "/assignments", name: "Assignments" },
   ];
 
   return (
-    <nav className={`fixed top-0 w-full z-50 transition-all duration-300 ${
-      scrolled ? 'bg-[#e8e8e8]/10 backdrop-blur-md shadow-sm' : 'bg-[#efefef]'
-    }`}>
+    <nav
+      className={`fixed top-0 w-full z-50 transition-all duration-300 ${
+        scrolled ? "bg-[#e8e8e8]/10 backdrop-blur-md shadow-sm" : "bg-[#efefef]"
+      }`}
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
           {/* Logo/Brand */}
-          <Link to="https://futminna.edu.ng" className="flex items-center space-x-3 group">
-            <img src="https://futminna.edu.ng/wp-content/uploads/2022/11/AAAA-01.png" alt="" className='w-55 lg:w-75'/>
-          </Link>
+          <div>
+            <h1 className="font-bold text-lg">
+              SWE112 2025/2026
+            </h1>
+
+            <p className="text-xs font-light text-gray-500">
+              Unofficial student-created informational website
+            </p>
+          </div>
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center space-x-1">
             <Link
               to={"/"}
               className={`relative px-5 py-2 text-sm font-medium transition-all duration-300 rounded-lg text-[#5a5a5a] hover:text-[#2a2a2a] hover:bg-[#e0e0e0]
-              ${
-                location.pathname === "/" ? "hidden" : ""}`}
+              ${location.pathname === "/" ? "hidden" : ""}`}
             >
               Course Home
             </Link>
@@ -46,8 +53,8 @@ function Navbar() {
               to={"lecturer"}
               className={`relative px-5 py-2 text-sm font-medium transition-all duration-300 rounded-lg ${
                 location.pathname.includes("lecturer")
-                  ? 'text-[#2a2a2a] bg-[#d8d8d8]'
-                  : 'text-[#5a5a5a] hover:text-[#2a2a2a] hover:bg-[#e0e0e0]'
+                  ? "text-[#2a2a2a] bg-[#d8d8d8]"
+                  : "text-[#5a5a5a] hover:text-[#2a2a2a] hover:bg-[#e0e0e0]"
               } `}
             >
               Lecturer
@@ -59,8 +66,8 @@ function Navbar() {
               to={"assignments"}
               className={`relative px-5 py-2 text-sm font-medium transition-all duration-300 rounded-lg ${
                 location.pathname.includes("assignments")
-                  ? 'text-[#2a2a2a] bg-[#d8d8d8]'
-                  : 'text-[#5a5a5a] hover:text-[#2a2a2a] hover:bg-[#e0e0e0]'
+                  ? "text-[#2a2a2a] bg-[#d8d8d8]"
+                  : "text-[#5a5a5a] hover:text-[#2a2a2a] hover:bg-[#e0e0e0]"
               } `}
             >
               Assignments
@@ -72,14 +79,30 @@ function Navbar() {
 
           {/* Mobile menu button */}
           <button
+            aria-label="Toggle navigation menu"
             onClick={() => setIsMenuOpen(!isMenuOpen)}
             className="md:hidden text-[#4a4a4a] focus:outline-none p-2 rounded-lg hover:bg-[#e0e0e0] transition-colors"
           >
-            <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+            <svg
+              className="w-6 h-6"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+            >
               {isMenuOpen ? (
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M6 18L18 6M6 6l12 12"
+                />
               ) : (
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 6h16M4 12h16M4 18h16" />
+                <path
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  strokeWidth={2}
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
               )}
             </svg>
           </button>
@@ -95,8 +118,8 @@ function Navbar() {
                 onClick={() => setIsMenuOpen(false)}
                 className={`block px-4 py-3 text-sm font-medium rounded-lg mb-1 ${
                   location.pathname === link.path
-                    ? 'text-[#2a2a2a] bg-[#d8d8d8]'
-                    : 'text-[#5a5a5a] hover:text-[#2a2a2a] hover:bg-[#e0e0e0]'
+                    ? "text-[#2a2a2a] bg-[#d8d8d8]"
+                    : "text-[#5a5a5a] hover:text-[#2a2a2a] hover:bg-[#e0e0e0]"
                 }`}
               >
                 {link.name}
