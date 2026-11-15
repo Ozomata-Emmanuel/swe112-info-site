@@ -1,7 +1,7 @@
 export const students = [
   { id: 1, stuID: "UBT251101", firstName: "ORZEKOR", lastName: "AONDOHEMBA", fullName: "ORZEKOR AONDOHEMBA", matricNo: "2025-1-102674SW", submitted: true, course: "Software Engineering", type: "Full Time" },
   { id: 2, stuID: "UBT251102", firstName: "OBAJE", lastName: "GIDEON", fullName: "OBAJE GIDEON", matricNo: "2025-1-102620SW", submitted: true, course: "Software Engineering", type: "Full Time" },
-  { id: 3, stuID: "UBT251103", firstName: "ANENDAH", lastName: "ANAM", fullName: "ANENDAH ANAM", matricNo: null, submitted: false, course: "Software Engineering", type: "Full Time" },
+  { id: 3, stuID: "UBT251103", firstName: "ANENDAH", lastName: "ANAM", fullName: "ANENDAH ANAM", matricNo: "2025-1-103873SW", submitted: false, course: "Software Engineering", type: "Full Time" },
   { id: 4, stuID: "UBT251104", firstName: "MUHAMMAD", lastName: "SOLIHU", fullName: "MUHAMMAD SOLIHU", matricNo: "2025-1-102960SW", submitted: false, course: "Software Engineering", type: "Full Time" },
   { id: 5, stuID: "UBT251105", firstName: "ADEROUNMU", lastName: "RAYHAN", fullName: "ADEROUNMU RAYHAN", matricNo: "2025-1-104087SW", submitted: true, course: "Software Engineering", type: "Full Time" },
   { id: 6, stuID: "UBT251106", firstName: "TERRUMUN", lastName: "TERKUMA", fullName: "TERRUMUN TERKUMA", matricNo: "2025-1-102531SW", submitted: false, course: "Software Engineering", type: "Full Time" },
@@ -168,5 +168,6 @@ export const students = [
   { id: 167, stuID: "UBT254307", firstName: "ENYI-SAMUEL", lastName: "EMMANUEL", fullName: "ENYI-SAMUEL EMMANUEL", matricNo: "2025-1-104249SW", submitted: true, course: "Software Engineering", type: "Full Time" },
   { id: 168, stuID: "UBT254308", firstName: "ABDULKADIR", lastName: "USMAN", fullName: "ABDULKADIR USMAN", matricNo: "2025-1-102997SW", submitted: true, course: "Software Engineering", type: "Full Time" },
   { id: 169, stuID: "UBT254838", firstName: "OLAYIWOLA", lastName: "ELIJAH", fullName: "OLAYIWOLA ELIJAH", matricNo: "2025-1-103560SW", submitted: true, course: "Software Engineering", type: "Full Time" },
-  { id: 170, stuID: "UBT255230", firstName: "GALLA", lastName: "THEOPHILUS", fullName: "GALLA THEOPHILUS", matricNo: "2025-1-104032SW", submitted: true, course: "Software Engineering", type: "Full Time" }
+  { id: 170, stuID: "UBT255230", firstName: "GALLA", lastName: "THEOPHILUS", fullName: "GALLA THEOPHILUS", matricNo: "2025-1-104032SW", submitted: true, course: "Software Engineering", type: "Full Time" },
+  { id: 171, stuID: "UBT******", firstName: "POPOOLA", lastName: "ABIODUN", fullName: "POPOOLA ABIODUN", matricNo: "2026-2-110301SW", submitted: false, course: "Software Engineering", type: "Full Time" }
 ];
